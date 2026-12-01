@@ -9,6 +9,7 @@ project:
     nla: https://nla.krueckeberg.org/
     ancestry: https://anc.krueckeberg.org/
     immanuel: https://imm.krueckeberg.org/
+    research: https://research.krueckeberg.org/
   plugins:
     - flat-table.mjs
     - link-images.mjs
