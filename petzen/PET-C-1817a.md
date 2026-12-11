@@ -11,7 +11,7 @@
   - Approx. Age
   - Approx. Birth Year
 * - Christine Philippine Krückeberg
-  - 6 April 1817 = Sonntag Quasimodogeniti
+  - 13 April 1817 = Sonntag Quasimodogeniti
   - No. 18 Bärenbusch
   - 14
   - 1802-1804
@@ -27,9 +27,7 @@ Transliteration of Header
 ```{div}
 :class: doc-text
 
-                                                          447
-                Verzeichnis
-der am Sonntag Quadimodogeniti 1817 konfirmierte Kinder
+Verzeichnis der am Sonntag Quadimodogeniti 1817 konfirmierte Kinder
 
 Knaben
 ```
@@ -39,9 +37,7 @@ Translation of Header
 ```{div}
 :class: doc-text
 
-                                                         447
-                Register
-of the children confirmed on Sunday Quadimodogeniti 1817
+Register of the children confirmed on Sunday Quadimodogeniti 1817
 
 Boys
 ```

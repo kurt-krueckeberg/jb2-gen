@@ -19,7 +19,7 @@ Quasimodogeniti Sunday in 1821 was on April 8th, 1821.
   - Approximate Birth Year
 * - Carl Friedrich Krückeberg
   - no. 14 Berenbusch
-  - 8 April 1821 = Quasimodogeniti Sunday
+  - 29 April 1821 = Quasimodogeniti Sunday
   - 14
   - 1806 to 1808
 ```
