@@ -35,7 +35,7 @@ On March 13, 1803 Carl Friedrich Gottlieb Krückeberg married Philippine Eleonor
   - 13 May 1838
 * - **Bride**
   - Philippine Eleonore Werkmeister
-  - [4 May 1783](PET-B-1783a.md)
+  - [4 May 1783](PET-B-1783c.md)
   - 16 Dec. 1840
 ```
 
