@@ -25,7 +25,7 @@
     2 p.m.
   - 24 Oct. 1822
   - no. 10 Bärenbusch
-  - Bärenbush
+  - Bärenbusch
   - Convulsions & Hemorrhanging
   - Petzen
   - Lutheran
