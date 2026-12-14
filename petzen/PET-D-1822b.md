@@ -41,7 +41,7 @@
 ```{list-table} Survivor Facts
 :header-rows: 1
 
-* - Surivors
+* - Survivors
 * - A wife, 3 daughters and one son
 ```
 
