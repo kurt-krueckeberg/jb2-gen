@@ -63,7 +63,7 @@ indicates she died in 1849.
 2. The abbreviation **Jfr** stands for Jungfrau or maiden.
 ```
 
-Transliteration
+## Transliteration
 
 ```{div}
 :class: doc-text
@@ -79,7 +79,7 @@ Translation
                        Married Couples 1790                                5
 ```
 
-Transliteration
+## Transliteration
 
 ```{div}
 :class: doc-text
