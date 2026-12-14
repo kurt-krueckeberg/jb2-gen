@@ -54,7 +54,7 @@ Confirmed year 1778 1st Sunday after Easter
 (PET-C-1778a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, *Archion* ([http:.md](http://www.archion.de/p/d45f414805/): 22 September
+with images, *Archion* (<http://www.archion.de/p/d45f414805/>: 22 September
 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 319 of 322

@@ -95,7 +95,7 @@ Female sponsors are [together?]
 (PET-B-1793a-1)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion*
-([http:.md](http://www.archion.de/p/f40c1c2ef5/) : 22 September 2023),
+(<http://www.archion.de/p/f40c1c2ef5/> : 22 September 2023),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen

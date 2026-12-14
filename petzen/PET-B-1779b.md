@@ -123,7 +123,7 @@ baptism record it appears as **aue**, **Höckersaue**.
 (PET-B-1779b)=
 
 "Archion Protestant Kirchenbücher Portal", database with
-images, *Archion* ([http:.md](http://www.archion.de/p/68d61bc772/): 31 October 2023),
+images, *Archion* (<http://www.archion.de/p/68d61bc772/>: 31 October 2023),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis
 der Getauften und Konfirmierten 1641-1784, image 264 of 322
