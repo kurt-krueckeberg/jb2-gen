@@ -68,43 +68,27 @@ indicates she died in 1849.
 ```{div}
 :class: doc-text
 
-                        Getraute       1790                               5
-```
-
-Translation
-
-```{div}
-:class: doc-text
-
-                       Married Couples 1790                                5
-```
-
-## Transliteration
-
-```{div}
-:class: doc-text
-
-13) d 12th October ist copulirt Jobst Heinrich Kruckeberg aus Berenbusch
-                                   gest. 21.10.22
-    No 10 ein Schuster mit Jfr Philippine Christine Eleonore
-        +1849
+13) d 12th October ist copulirt Jobst Heinrich Kruckeberg aus Berenbusch\
+                                   gest. 21.10.22\
+    No 10 ein Schuster mit Jfr Philippine Christine Eleonore\
+        †1849\
     Tegtmeyern aus Meissen[faded, ambiguous] N:41
 ```
 
 ```{note}
-The + or cross sign denotes a death date. The apparent death date of Jobst Heinrich
+The † dagger (or cross sign) denotes a death date. The apparent death date of Jobst Heinrich
 is denoted with the preceding gest., meaning **gestorben** (died).
 ```
 
-Translation
+## Translation
 
 ```{div}
 :class: doc-text
 
-13) On 12th October Jobst Heinrich Kruckeberg from Berenbusch
-                                   died 21.10.22
-    No 10, a shoemaker, was married to maiden Philippine Christine Eleonore
-        +1849
+13) On 12th October Jobst Heinrich Kruckeberg from Berenbusch\
+                                   died 21.10.22\
+    No 10, a shoemaker, was married to maiden Philippine Christine Eleonore\
+       †1849\
     Tegtmeyern aus Meissen[faded, ambiguous] N:41
 ```
 
@@ -112,6 +96,6 @@ Translation
 
 (PET-M-1790c)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* ([http:.md](http://www.archion.de/p/68ee336254/) : 22 September 2023), path: Niedersachsen > Niedersächsisches
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<http://www.archion.de/p/68ee336254/) : 22 September 2023>, path: Niedersachsen > Niedersächsisches
 Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 5 of 357
 
