@@ -147,7 +147,8 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
     cop. 13.3.03
   - Philippine Leonore
     geb. Bleeken aus
-    n. 11 in Evesen, Luth Conf.
+    n. 11 in Evesen, Luth Conf.\
+    get. 4.5.83
   - wohnen
     auf n. 18
     in Bärenbusch
@@ -216,7 +217,8 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
     married: 13.3.03
   - Philippine Leonore
     born Bleeke from
-    n. 11 in Evesen, Luth Conf.
+    n. 11 in Evesen, Luth Conf.\
+    baptized: 4/5/83
   - Living
     at n. 18
     in Bärenbusch
