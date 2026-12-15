@@ -1,4 +1,4 @@
-# 1812 Carloline Dorothee Krückeberg Baptism
+# 1812 Caroline Dorothee Krückeberg Baptism
 
 ## Family Relationship and Other Facts
 
