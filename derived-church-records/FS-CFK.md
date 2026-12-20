@@ -4,12 +4,12 @@
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
-```{code-block} text
+```{div}
+:class: doc-text
 
-Familienschein des Auswanderers Carl Friederich Krückeberg von N. 18
-in Beerenbusch, Deutschland.
+### Familienschein des Auswanderers Carl Friederich Krückeberg von n. 18 in Beerenbusch, Deutschland.
 
 Laut Angabe des hiesigen Kirchenbuchs wurde Carl Friederich
 Krückeberg (eheliches 2tes Kind und 1ster Sohn des Carl Friedrich
@@ -69,10 +69,12 @@ Fürstentum Schaumburg Lippe.
 L. Schwerdtmann von Bergkirchen.
 ```
 
-```{code-block} text
+## Translation
 
-Family Record of the Emigrant Carl Friederich Krückeberg from No. 18
-in Beerenbusch, Germany.
+```{div}
+:class: doc-text
+
+### Family Record of the Emigrant Carl Friederich Krückeberg from no. 18 in Beerenbusch, Germany.
 
 According to the information in the local church register, Carl
 Friederich Krückeberg (legitimate second child and first son of Carl
