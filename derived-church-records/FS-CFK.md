@@ -3,6 +3,23 @@
 ```{image} images/Familienschein-des-Auswanderers.jpg
 :class: image-override
 ```
+## Provenance
+
+I obtained my photocopy of the *family record of the emigrant Carl Friedrich Krückeberg of no.
+18 in Beerenbusch* from Melvin Krückeberg. Mel had obtained his copy from his first cousin Harry
+Frederick Krückeberg. He explained how he came into possession of it in "The Union
+Township Krueckebergs (Krückeberg) From Germany to Adams County, Indiana, 1850 to June 29,
+2008", by Melvin E. W.  Krueckeberg. This spiral bound volumet was distributed at
+the 2008 Krueckeberg reunion held in Adams county:
+
+> When I began doing research on the Krueckebergs I had no idea where they lived in German. In
+> 1999 Arlene and I were passing through Colorado and we stopped in to say hello to cousin
+> Harry in Fort Collins. I told him about my new hobby and that I did not know where in Germany
+> the Krueckebergs were located. Harry said: I have that information and gave me a copt of the
+> Certificate of the Emigrant which made me really happy.
+
+Harry told me this typewritten document was among his late father's effects. He believed his father
+typed it, although the original source is unknown.
 
 ## Transliteration
 
