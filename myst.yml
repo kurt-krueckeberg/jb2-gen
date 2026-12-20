@@ -546,10 +546,8 @@ project:
             - file: petzen/PET-M-1797a.md
             - file: petzen/PET-B-1798c.md
             - file: petzen/PET-B-1810a.md
-    - file: derived-church-records/index.md
+    - file: derived-church-records/FS-CFK.md
       title: Derived Church Records
-      children:
-        - file: derived-church-records/FS-CFK.md
     - file: records/index.md
       title: Civil, Land, Tax, and Emigration Records
       children:
