@@ -171,7 +171,7 @@ bound publication distributed at the 2008 Krueckeberg reunion in Adams county:
 > In 1999 Arlene and I were passing through Colorado and we stopped to say hello to cousin
 > Harry in Fort Collins. I told him about my new hobby an[sic] that I did not know where in
 > Germany the Kruekebergs were located. Harry said: I have that information and gave me as[sic]
-> copy of the Certificate of the Emigrant…​
+> copy of the Certificate of the Emigrant[^melvin-p4]
 >
 > --  Melvin E. W. Krueckeberg
 
@@ -181,11 +181,9 @@ Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familensche
 At the bottom of the document is the name of an official who is "von Bergkirchen" ("from Bergkirchen"). Bergkirchen is
 22 miles distant from Petzen.
 
-## Citations
+(FS-CHK-footnote)=
 
-(FS-CHK)=
-
-[FS-CHK] “Familienschein des Auswanderers Carl Heinrich Krückeberg,” derivative compilation of Lutheran
-church baptism, marriage, and children’s baptism and confirmation entries; creator and date unknown; copy held in
-the private collection of M. E. W. Krueckeberg, New Haven, Indiana, received through family possession.
-
+[^melvin-p4]: Melvin E. W. Krueckeberg, The Union Township Krueckebergs (Krückeberg) from Germany to Adams
+County, Indiana, 1850 to June 29, 2008 ([no place of publication]: privately printed, 2008), 4;
+spiral-bound volume made available at the Krueckeberg family reunion, Union Township Hall,
+Adams County, Indiana, 29 June 2008; copy held by Kurt Krueckeberg, Fort Wayne, Indiana, 2026 
