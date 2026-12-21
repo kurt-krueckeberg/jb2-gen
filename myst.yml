@@ -7,7 +7,7 @@ project:
   github: kurt-krueckeberg/jb2-gen
   references:
     nla: https://nla.krueckeberg.org/
-    ancestry: https://anc.krueckeberg.org/
+    ancestry: https://ancestry.krueckeberg.org/
     immanuel: https://imm.krueckeberg.org/
     research: https://research.krueckeberg.org/
   plugins:
