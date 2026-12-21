@@ -48,7 +48,7 @@ This marriage occurred on March 13, 1803. It is on {ref}`image 12, page 19, entr
 :class: image-override
 ```
 
-## Transliteration and Translation of Page 19, Entry 4
+## Transliteration of Page 19, Entry 4
 
 ```{list-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
 :header-rows: 1
@@ -73,6 +73,8 @@ This marriage occurred on March 13, 1803. It is on {ref}`image 12, page 19, entr
   - Evesen
   - 11
 ```
+
+## Translation of Page 19, Entry 4
 
 ```{list-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
 :header-rows: 1

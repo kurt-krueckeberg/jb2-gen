@@ -2,17 +2,17 @@
 
 ## Record
 
-The birth of a stillborn daughter of Heinrich Wilhelm Weiland is entry 17 on {ref}`image 133, pages 260-261 <PET-B-1815a>`.
+The birth of a stillborn daughter of Heinrich Wilhelm Weiland is entry 17 on {ref}`image 133,
+pages 260-261 <PET-B-1815a>`.
 
-## Image, Transliteration and Translation
 
 ```{figure} images/petzen-band2-img133.jpg
 :class: image-override
 ```
 
-Page header transliteration: **Geboren im Kirchspiele Petzen im Jahr 1815**.
+## Transliteration
 
-Page header trasnlations: **Births in the Petzen parish in 1815**.
+Page header transliteration: **Geboren im Kirchspiele Petzen im Jahr 1815**.
 
 ```{list-table} Pages 260-261 Stillborn Weiland
 :header-rows: 1
@@ -53,6 +53,10 @@ Page header trasnlations: **Births in the Petzen parish in 1815**.
     in Evesen
   - [empty of text]
 ```
+
+## Translation
+
+Page header translation: **Births in the Petzen parish in 1815**.
 
 ```{list-table} Pages 260-261 Stillborn Weiland
 :header-rows: 1
