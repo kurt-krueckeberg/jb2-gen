@@ -2,6 +2,30 @@
 
 ## Family Relationships and Other Facts
 
+
+```{list-table}
+:header-rows: 1
+
+* - Person 
+  - Father
+  - Mother
+  - Reside at
+* - stillborn daughter
+  - Friedrich Wilhelm Weiland 
+  - Anne Catharine born Drinckuth
+  - Evesen, #20
+```
+
+```{list-table}
+:header-rows: 1
+
+* - Person
+  - Fact
+* - Stillborn daughter
+  - 5{sup}`th` child\
+    4{sup}`th` daughter
+```
+
 ## Record
 
 The birth of a stillborn daughter of Heinrich Wilhelm Weiland is entry 17 on {ref}`image 133,
