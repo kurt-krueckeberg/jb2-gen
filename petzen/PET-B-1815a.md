@@ -2,7 +2,6 @@
 
 ## Family Relationships and Other Facts
 
-
 ```{list-table}
 :header-rows: 1
 
@@ -10,10 +9,12 @@
   - Father
   - Mother
   - Reside at
+  - Birth Date
 * - stillborn daughter
   - Friedrich Wilhelm Weiland 
   - Anne Catharine born Drinckuth
   - Evesen, #20
+  - 2 January 1815 
 ```
 
 ```{list-table}
