@@ -2,13 +2,10 @@
 
 ## Family Relationships and Other Facts
 
-**TODO**
-
 ## Record
 
 The birth of a stillborn daughter of Heinrich Wilhelm Weiland is entry 17 on {ref}`image 133,
 pages 260-261 <PET-B-1815a>`.
-
 
 ```{figure} images/petzen-band2-img133.jpg
 :class: image-override
