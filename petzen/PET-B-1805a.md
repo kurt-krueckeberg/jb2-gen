@@ -13,11 +13,14 @@
 * - Philippine Caroline 
   - Wilhelm Weiland, Evesen
   - Catharine Hahe,\
-    from Wülpke #1`*`
+    from Wülpke #1*
   - Evesen
   - Philippine Kuhlmannm,\
     Evesen #3
 ```
+
+
+* Wülpke §1 is the place of origin of the mother, not her current residence.
 
 ```{flat-table} Facts 
 :header-rows: 1
