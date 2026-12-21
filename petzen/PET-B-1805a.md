@@ -19,19 +19,19 @@
     Evesen #3
 ```
 
+\* Wülpke §1 is the place of origin of the mother, not her current residence.
 
-* Wülpke §1 is the place of origin of the mother, not her current residence.
-
-```{flat-table} Facts 
+```{flat-table} Facts about Philippine Caroline Weiland
 :header-rows: 1
 
-* - Fact
-* - Philippine Caroline Weiland
-* - Born: 17 Nov. 1805
-* - Baptized: 20 Nov. 1805
-* - 1{sup}`st` child
-* - 1{sup}`st` daughter
-  
+* - Birth Date
+  - Baptism Date
+  - Birth Order
+  - Sex Birth Order
+* - 17 Nov. 1805
+  - 20 Nov. 1805
+  - 1{sup}`st` child
+  - 1{sup}`st` daughter
 ```
 
 ## Record
