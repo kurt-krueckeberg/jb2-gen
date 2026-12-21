@@ -2,6 +2,32 @@
 
 ## Family Relationships and Other Facts
 
+```{flat-table} 
+:header-rows: 1
+
+* - Infant
+  - Father
+  - Mother
+  - Residence
+  - Sponsors
+* - Philippine Caroline 
+  - Wilhelm Weiland, Evesen
+  - Catharine Hahe, from Wülpke #1`*`
+  - Philippine Kuhlmannm, Evesen #3
+```
+
+```{flat-table} Facts 
+:header-rows: 1
+
+* - Fact
+* - Philippine Caroline Weiland
+* - Born: 17 Nov. 1805
+* - Baptized: 20 Nov. 1805
+* - 1{sup}`st` child
+* - 1{sup}`st` daughter
+  
+```
+
 ## Record
 
 The birth of Philippine Sophie Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the
@@ -29,14 +55,14 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - Wohnort der Eltern
   - Taufzeugen des Kindes
 * - 26
-  - Caroline Philippine Weiland
+  - Philippine Caroline Weiland
   - das 1te Kind u. 1te Tocher erster Ehe
   - ist geboren d. 17. Novbr Nachts 2. Uhr
   - wurde getauft d. 20. Novbr in der Kirche
   - Wilhelm Weiland, Lutherischer Confession, Hausherr aus Nro. in Evesen
   - Catharine Hahnen, Lutherischer Confesion, von Nro. 1 in Wülpe
-  - in Evesen aus Nro
-  - Philippine Kuhlmann aus Nro. 3. in Evesen
+  - in Evesen auf Nro.
+  - Philippine Kuhlmann auf Nro. 3. in Evesen
 ```
 
 ## Translation
