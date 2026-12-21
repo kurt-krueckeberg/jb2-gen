@@ -24,9 +24,8 @@ but not his siblings.  Also use Beverly Jenkins family document.
 - The "first" wife of Friderich Wilhelm Weiland, whom he married in 1804, has the
   surname of Drinkuth, but when their first daughter is born, her name is given as
   "Catharine Hahen" from "Wülpke". Thus this name appears to be a Hausname?
-- The first wife is never recorded as dying and being buried prior to 1827.
-- All three wives have the same surname.
-  - Are their places of origin the same, too?
+- Double check: The first wife is never recorded as having been buried prior to 1827.
+- All the births have the mother with the same surname or the same place of origin?
 - Is there enough time--a death and burial, a remarriage and then a nine month
   pregnancy--between the first child, the daughter, and the next child.
 - There are no sources attached to any of the facts/events of these individuals.
