@@ -32,12 +32,14 @@ but not his siblings.  Also use Beverly Jenkins family document.
 
 
 TODO: 
-- Name and place analysis of wifeÖ
+- Name and place analysis of wife:
   `rg 'Drinc?kuth' *.md`
   `rg 'Hahne' *.md`
   
 - time analysis: is there sufficient time for a 2nd child
-- contradictory facts: no burial, no 2nd or 3rd marraige.
+- negative findings:
+  - no burial of first wife
+  - no 2nd marriage of Friderich Wilhelm Weiland
 
 ## Sources
 
