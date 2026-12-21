@@ -9,7 +9,7 @@ Taufen 1763-1807, Beerdigungen 1763-1807, Konfirmationen 1763-1803 Band 2".
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
 ```{list-table}
 :header-rows: 1
@@ -26,6 +26,8 @@ Taufen 1763-1807, Beerdigungen 1763-1807, Konfirmationen 1763-1803 Band 2".
   - Ilsa Margretha Harting
     Diekmann[sche?] zu Ha[nna]
 ```
+
+## Translation
 
 ```{list-table}
 :header-rows: 1
