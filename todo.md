@@ -32,14 +32,22 @@ but not his siblings.  Also use Beverly Jenkins family document.
 
 
 TODO: 
+- negative findings:
+  - no burial of first wife
+  - no 2nd marriage of Friderich Wilhelm Weiland
+- Find all these children:
+  1. Philippine Caroline, born 17 Nov. 1805, baptized 20 Nov. 1805
+  2. Caroline Sophie, born 23 Jan. 1808, baptized 29 Jan. 1808
+  3. Louise Dorothee Weiland, born 2 January 1811, baptize 6 January 1811 
+  4. Stillborn Male Weiland 1813–1813
+  5. Stillborn Female Weiland 1815–1815
+  6. Heinrich Wilhelm "Henry" Weiland 1815–1874
+  7. Carl Friedrich Ernst Weiland 1819–1849
 - Name and place analysis of wife:
   `rg 'Drinc?kuth' *.md`
   `rg 'Hahne' *.md`
   
 - time analysis: is there sufficient time for a 2nd child
-- negative findings:
-  - no burial of first wife
-  - no 2nd marriage of Friderich Wilhelm Weiland
 
 ## Sources
 
