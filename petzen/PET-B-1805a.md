@@ -1,18 +1,18 @@
 # 1805 Philippine Caroline Weiland of Evesen Baptism
 
-
 ## Family Relationships and Other Facts
 
 ## Record
 
-The birth of Philippine Sophie Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the Petzen Kirchenbuch volume "Verzeichnis der Getauften,
-Konfirmierten, Getrauten und Gestorbenen 1785-1827."
+The birth of Philippine Sophie Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the
+Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
+1785-1827."
 
 ```{figure} images/petzen-band2-img88.jpg
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration 
 
 ```{list-table} Transliteration
 :header-rows: 1
@@ -38,6 +38,8 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827."
   - in Evesen aus Nro
   - Philippine Kuhlmann aus Nro. 3. in Evesen
 ```
+
+## Translation
 
 ```{list-table} Translation
 :header-rows: 1
