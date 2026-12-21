@@ -1,11 +1,5 @@
 # TODO
 
-## Hausname
-
-Note that the wife of Friderich Wilhelm Weiland, whome he married in 1804, has the
-surname of Drinkuth, but when their first daughter is born, her name is given as
-"Catharine Hahen" from "Wülpke". Thus this name appears to be a Hausname?
-
 ## Friderich Wilhelm Weiland 
 
 In the familysearch.org tree, Friderich Wilhelm Weiland, born in 1777, married in 1804, has
@@ -18,12 +12,30 @@ abbrevuated given names, like "Marg." instead of Margaretha.
 I probably should go all through the Petzen in last volume from 1785 to 1724 and double check
 all the baptisms to  Friderich Wilhelm Weiland and hus wife.
 
-then once I get clear in my mind the exact name of his wife and the children that were born to
+Then once I get clear in my mind the exact name of his wife and the children that were born to
 him after his marriage in 1804 up to the close of the last p e t z e n Church register, which
 ends in 1824, then I can alter the familysearch.org tree.
 
 Also use the Immanuel Lutheran bio of Heinrich Wilhelm Weiland, which should list his parents,
 but not his siblings.  Also use Beverly Jenkins family document. 
+
+### Preliminary Findings
+
+- The "first" wife of Friderich Wilhelm Weiland, whom he married in 1804, has the
+  surname of Drinkuth, but when their first daughter is born, her name is given as
+  "Catharine Hahen" from "Wülpke". Thus this name appears to be a Hausname?
+- The first wife is never recorded as dying and being buried prior to 1827.
+- All three wives have the same surname.
+  - Are their places of origin the same, too?
+- Is there enough time--a death and burial, a remarriage and then a nine month
+  pregnancy--between the first child, the daughter, and the next child.
+- There are no sources attached to any of the facts/events of these individuals.
+
+
+TODO: 
+- Name and place analysis of wife
+- time analysis: is there sufficient time for a 2nd child
+- contradictory facts: no burial, no 2nd or 3rd marraige.
 
 ## Sources
 
