@@ -1,4 +1,4 @@
-# 1815 Stillborn daughter of Friedrich Wilhelm Weiland of No. Evesen 
+# 1815 Stillborn daughter of Friedrich Wilhelm Weiland of No. 20 Evesen Born
 
 ## Family Relationships and Other Facts
 
