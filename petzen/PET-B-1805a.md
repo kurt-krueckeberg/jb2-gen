@@ -5,7 +5,6 @@
 The birth of Philippine Sophie Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the Petzen Kirchenbuch volume "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827."
 
-## Baptism Image
 ```{figure} images/petzen-band2-img88.jpg
 :class: image-override
 ```
