@@ -1,17 +1,17 @@
 # 1808 Caroline Sophie Weiland of No. 20 Evesen Baptism
 
+## Family Relationships and Other Facts
+
 ## Record
 
 The birth of Caroline Sophie Weiland is entry 4 on {ref}`image 99, pages 192-193 <PET-B-1808a>` of the Petzen Kirchenbuch volume "Verzeichnis der
 Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827."
 
-## Image, Transliteration and Translation
-
 ```{figure} images/petzen-band2-img99.jpg
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
 ```{note}
 - Hasufrau definition
@@ -64,6 +64,8 @@ Thode’s define Hausfrau as:
     landlady[wife] from n. 4. in
     Evesen
 ```
+
+## Translation
 
 ```{list-table} Birth and Baptism of Caroline Sophie Weiland, pages 192-193
 :header-rows: 1
