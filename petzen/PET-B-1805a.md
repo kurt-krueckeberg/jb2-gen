@@ -12,8 +12,11 @@
   - Sponsors
 * - Philippine Caroline 
   - Wilhelm Weiland, Evesen
-  - Catharine Hahe, from Wülpke #1`*`
-  - Philippine Kuhlmannm, Evesen #3
+  - Catharine Hahe,\
+    from Wülpke #1`*`
+  - Evesen
+  - Philippine Kuhlmannm,\
+    Evesen #3
 ```
 
 ```{flat-table} Facts 
