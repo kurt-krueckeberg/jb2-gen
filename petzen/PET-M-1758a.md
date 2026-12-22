@@ -43,7 +43,7 @@ Margarethe Röseners aus Evesen copuliert
 
 ```{div}
 :class: doc-text
-The 29th January was Johan Henr[ich] Krückeberg from Berenbusch married to
+On 29{sup}`th` January Johan Henr[ich] Krückeberg from Berenbusch was married to
 Ilse Margarethe Rösener from Evesen
 ```
 
