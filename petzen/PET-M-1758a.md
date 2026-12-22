@@ -21,7 +21,10 @@
   - Evesen
 ```
 
-## Marriage Record
+This is likely Johann Henrich Krückeberg who is buried on {ref}`26 December 1759 <petzen/pet-d-1759a>`
+at age 55.
+
+## Record
 
 The January 29, 1758, marriage of Johan Henirch Krückeberg to Ilse
 Margarethe Rösener is on {ref}`image 50 <PET-M-1758a>`, the right-hand
