@@ -22,7 +22,7 @@
 ```
 
 This is likely the same Johann Henrich Krückeberg who is buried on {ref}`26 December 1759 <pet-d-1759a>`
-at age 55.
+at age 55, and who daughter was {ref}`Ilse Margearethe born in September 1759 <pet-b-1759a>`.
 
 ## Record
 
