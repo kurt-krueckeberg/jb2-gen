@@ -11,8 +11,8 @@
     (For mother: Place or Origin)
 * - Johann Henrich Krückeberg
   - N. 19 Evesen
-  - - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch
-    - Christine Rösener, from Evesen
+  - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch\
+    Christine Rösener, from Evesen
 ```
 
 ```{flat-table} Decedent Facts
