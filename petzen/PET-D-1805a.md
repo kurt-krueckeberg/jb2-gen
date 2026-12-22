@@ -2,19 +2,6 @@
 
 ## Family Relationship and Other Facts
 
-```{flat-table} Family Relationships
-:header-rows: 1
-
-* - Deceased
-  - Residence
-  - Parents
-    (For mother: Place or Origin)
-* - Johann Henrich Krückeberg
-  - N. 19 Evesen
-  - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch\
-    Christine Rösener, from Evesen
-```
-
 ```{flat-table} Decedent Facts
 :header-rows: 1
 
@@ -28,6 +15,10 @@
   - no. 19 Evesen
 * - **Marital Status**
   - married
+* - Father
+  - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch\
+* - Mother
+  - Christine Rösener, from Evesen
 * - **Age**
   - 38 (as of Mar. 18, 1805)
 * - **Cause of Death**
