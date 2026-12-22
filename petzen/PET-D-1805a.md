@@ -37,12 +37,6 @@ The death of Johann Hen. Krückeberg in 1805 is recorded on
 [Archion .de](https://www.archion.de) Kirchenbücher database of digital images.
 
 
-```{figure} images/petzen-band2-img243-overview.jpg
-:class: image-override
-
-Overview of pages 512 and 513
-```
-
 ```{figure} images/petzen-band2-img243-512.jpg
 :class: image-override
 
@@ -53,16 +47,6 @@ Page 512 entry 8
 :class: image-override
 
 Page 513 entry 8
-```
-
-## Transliteration of Header for Pages 512 and 513
-
-```{div}
-:class: doc-text
-
-512   Gestorbene in Kirchspiel Petzen                                        Schumb. Lipp. [???] in Jahr the 1805
-
-(512   Deaths in the Petzen Parish                                            Schumb. Lipp. [???] in the year 1805)
 ```
 
 ## Transliteration of Pages 512 and 513
