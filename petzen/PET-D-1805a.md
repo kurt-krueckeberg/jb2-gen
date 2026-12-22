@@ -15,9 +15,9 @@
   - no. 19 Evesen
 * - **Marital Status**
   - married
-* - Father
+* - **Father**
   - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch\
-* - Mother
+* - **Mother**
   - Christine Rösener, from Evesen
 * - **Age**
   - 38 (as of Mar. 18, 1805)
