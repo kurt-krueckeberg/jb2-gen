@@ -2,11 +2,9 @@
 
 ## Record
 
-The death and burial of Friedrich Wilhelm Weiland appears on {ref}`image 247 <PET-D-1806a>` of the [Archion.de](https://archion.de) digital images of the Petzen
-church register *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
-1785-1827*.
-
-## Burial Image
+The death and burial of Friedrich Wilhelm Weiland appears on {ref}`image 247 <PET-D-1806a>` of
+the [Archion.de](https://archion.de) digital images of the Petzen church register *Verzeichnis
+der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img247-1.jpg
 :class: image-override
@@ -16,7 +14,7 @@ church register *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorb
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
 ```{list-table} Transliteration
 :header-rows: 1
@@ -40,6 +38,8 @@ church register *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorb
   - verheÿrathet seit 8 1/2 Jahr
   - Ein Wittver und 3. Kinder
 ```
+
+## Translation
 
 ```{list-table} Translation
 :header-rows: 1
