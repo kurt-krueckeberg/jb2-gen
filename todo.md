@@ -33,8 +33,8 @@ but not his siblings.  Also use Beverly Jenkins family document.
 
 TODO: 
 - negative findings:
-  - no burial of first wife
-    - Burials start on image ??
+  - no burial of first wife?
+    - Deaths in the year 1804 start on image 240.
   - no 2nd marriage of Friderich Wilhelm Weiland\
     I have examined the marriages up to image 30. After image 30, the marriages continue with\
     images 336-356.\

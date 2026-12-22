@@ -19,7 +19,7 @@
     Evesen #3
 ```
 
-\* Wülpke §1 is the place of origin of the mother, not her current residence.
+\* Wülpke #1 is the place of origin of the mother, not her current residence.
 
 ```{flat-table} Facts about Philippine Caroline Weiland
 :header-rows: 1
