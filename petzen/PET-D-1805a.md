@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationships
+```{flat-table} Family Relationships
 :header-rows: 1
 
 * - Deceased
@@ -15,7 +15,7 @@
     - Christine Rösener, from Evesen
 ```
 
-```{list-table} Decedent Facts
+```{flat-table} Decedent Facts
 :header-rows: 1
 
 * - Fact
@@ -76,7 +76,7 @@ Page 513 entry 8
 
 ## Transliteration of Pages 512 and 513
 
-```{list-table} entry 8 for Joh: Hen: Krickeberg
+```{flat-table} entry 8 for Joh: Hen: Krickeberg
 :header-rows: 1
 
 * - Zahl
@@ -104,7 +104,7 @@ What was the father’s occupation? The remarks — if the transliteration i
 
 ## Translation of Pages 512 and 513
 
-```{list-table} entry 8 for Joh: Hen: Krickeberg
+```{flat-table} entry 8 for Joh: Hen: Krickeberg
 :header-rows: 1
 
 * - No.
