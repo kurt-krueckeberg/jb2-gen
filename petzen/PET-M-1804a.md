@@ -1,5 +1,9 @@
 # 1804 Fridrich Wilhelm Weyland of Petzen No. 2 Marriage
 
+## Family and Other Relationships
+
+**TODO**
+
 ## Record
 
 The 22 April 1804 marriage of Fridrich Wilhem Weyland to Caroline Luise
@@ -7,7 +11,6 @@ Lauen is found on {ref}`image 13, page 20, entry 3, <PET-M-1804a>` of the Petzen
 Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827".
 
-## Marriage Image
 ```{figure} images/petzen-band2-img13-heading.jpg
 :class: image-override
 ```
@@ -16,9 +19,9 @@ Gestorbenen 1785-1827".
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
-```{list-table} Marriage entry 3
+```{flat-table} Marriage entry 3
 :header-rows: 1
 
 * - Zahl
@@ -28,6 +31,7 @@ Gestorbenen 1785-1827".
   - Name des Brauts
   - Ort
   - N
+* - {cspan}`7` am 2ten Decbr.
 * - 3
   - Jggs: Fridr: Wilhelm Weyland
   - Petzen
@@ -37,7 +41,9 @@ Gestorbenen 1785-1827".
   - 18
 ```
 
-```{list-table} Marriage entry 3
+## Translation 
+
+```{flat-table} Marriage entry 3
 :header-rows: 1
 
 * - Num.
@@ -47,6 +53,7 @@ Gestorbenen 1785-1827".
   - Name of Bride
   - Place
   - Num
+* - {cspan}`7` On Dec. 2nd
 * - 3
   - Bachelor Fridr: Wilhelm Weyland
   - Petzen
