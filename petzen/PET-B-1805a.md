@@ -93,7 +93,7 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - born on 17th Nov. 2 a.m.
   - was baptized the 20th Nov. in the church
   - Wilhelm Weiland, Lutheran Confession, head of household of No. [not given] in Evesen
-  - Catharine Hahnen, Lutheran Confesion, from no. 1 in Wülpe
+  - Catharine Hahne, Lutheran Confesion, from no. 1 in Wülpe
   - in Evesen at No. [not given]
   - Philippine Kuhlmann from No. 3. in Evesen
 ```
