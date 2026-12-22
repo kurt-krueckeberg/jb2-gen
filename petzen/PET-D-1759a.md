@@ -20,8 +20,6 @@
 The December 26, 1759, burial of Johan Henrich Krückeberg from Berenbusch appears on {ref}`image 183 <PET-D-1759a>`, on the right-hand page, of the Petzen
 "Verzeichnis der Getrauten und Gestorbenen, 1641-1784".
 
-## Image of Burial Record
-
 ```{figure} images/petzen-band1b-img183.jpg
 :class: image-override
 ```
