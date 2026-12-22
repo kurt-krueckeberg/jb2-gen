@@ -31,7 +31,6 @@ Gestorbenen 1785-1827".
   - Name des Brauts
   - Ort
   - N
-* - {cspan}`7` am 2ten Decbr.
 * - 3
   - Jggs: Fridr: Wilhelm Weyland
   - Petzen
@@ -53,7 +52,6 @@ Gestorbenen 1785-1827".
   - Name of Bride
   - Place
   - Num
-* - {cspan}`7` On Dec. 2nd
 * - 3
   - Bachelor Fridr: Wilhelm Weyland
   - Petzen

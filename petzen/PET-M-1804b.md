@@ -6,8 +6,6 @@ The 2 December 1804 marriage of Fridrich Weyland of Evesen no. 20 to
 Catharine Margaretha Drinkuth is found on {ref}`image 13, page 20, entry 7, <PET-M-1804b>` of the Petzen Kirchenbuch volume "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
-## Images
-
 ```{figure} images/petzen-band2-img13-heading.jpg
 :class: image-override
 ```
@@ -28,6 +26,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - Name des Braut
   - Ort
   - N
+* - {cspan}`6` am 2ten Decbr.
 * - 7
   - Jggs: Fridrich Weyland
   - Evesen
@@ -47,6 +46,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - Name of Bride
   - Place
   - Num.
+* - {cspan}`6` On Dec. 2nd
 * - 7
   - Bachelor Fridrich Weyland
   - Evesen
