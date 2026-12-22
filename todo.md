@@ -34,7 +34,8 @@ but not his siblings.  Also use Beverly Jenkins family document.
 TODO: 
 - negative findings:
   - no burial of first wife
-  - no 2nd marriage of Friderich Wilhelm Weiland
+  - no 2nd marriage of Friderich Wilhelm Weiland\
+    **TODO**: I have examine up to image 28 of the marriages for 1785-1827.
 - Find all these children:
   1. Philippine Caroline, born 17 Nov. 1805, baptized 20 Nov. 1805
   2. Caroline Sophie, born 23 Jan. 1808, baptized 29 Jan. 1808
