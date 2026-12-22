@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship and Other Facts
+```{list-table} Family Relationships
 :header-rows: 1
 
 * - Deceased
@@ -40,17 +40,31 @@
 
 ## Record
 
-The death of Johann Hen. Krückeberg in 1805 is recorded on {ref}`image 243, pages 512 and 513 <PET-D-1805a>`, entry 8, of the Petzen Kirchenbuch "Verzeichnis der Getauften,
-Konfirmierten, Getrauten und Gestorbenen 1785-1827" in the [Archion
-.de](https://www.archion.de) Kirchenbücher database of digital images.
+The death of Johann Hen. Krückeberg in 1805 is recorded on
+{ref}`image 243, pages 512 and 513 <PET-D-1805a>`, entry 8, of the Petzen Kirchenbuch
+"Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827" in the
+[Archion .de](https://www.archion.de) Kirchenbücher database of digital images.
 
-## Image of Pages 512 and 513
 
 ```{figure} images/petzen-band2-img243-overview.jpg
 :class: image-override
+
+Overview
 ```
 
-## Transliteration and Translation of Header for Pages 512 and 513
+```{figure} images/petzen-band2-img243-512.jpg
+:class: image-override
+
+Page 512 entry 8
+```
+
+```{figure} images/petzen-band2-img243-513.jpg
+:class: image-override
+
+Page 513 entry 8
+```
+
+## Transliteration of Header for Pages 512 and 513
 
 ```{div}
 :class: doc-text
@@ -58,25 +72,15 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827" in the [Archion
 512   Gestorbene in Kirchspiel Petzen                                        Schumb. Lipp. [???] in Jahr the 1805                    512
 ```
 
+## Translation of Header for Pages 512 and 513
+
 ```{div}
 :class: doc-text
 
 512   Deaths in the Petzen Parish                                            Schumb. Lipp. [???] in the year 1805                    512
 ```
 
-## Image of Page 512 Entry 8
-
-```{figure} images/petzen-band2-img243-512.jpg
-:class: image-override
-```
-
-## Image of Page 513 Entry 8
-
-```{figure} images/petzen-band2-img243-513.jpg
-:class: image-override
-```
-
-## Transliteration and Translation of Pages 512 and 513
+## Transliteration of Pages 512 and 513
 
 ```{note}
 What was the father’s occupation? The remarks — if transliterated accurately — say he was a **Maurer**, a mason, while the second column has **colon**,
@@ -109,6 +113,8 @@ farmer.
 - **Colon** = hereditary tenant farmer
 
 :::
+
+## Translation of Pages 512 and 513
 
 ```{list-table} entry 8 for Joh: Hen: Krickeberg
 :header-rows: 1
