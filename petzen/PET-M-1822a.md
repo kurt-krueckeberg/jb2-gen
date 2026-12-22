@@ -16,7 +16,7 @@ On 12 March 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Hein
 * - **Groom**
   - Widower Friedrich Wilhelm Drifftmeier
   - n. 19 Bärenbusch
-  - Taglöhner
+  - Taglöhner (day laborer) 
   - 42
   - Lutheran
 * - **Bride**
