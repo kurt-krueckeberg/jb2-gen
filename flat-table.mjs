@@ -156,6 +156,7 @@ const flatTableDirective = {
           if (y < headerRows || x < stubColumns) node.header = true;
           if (cell.rspan) node.rowspan = cell.rspan + 1;
           if (cell.cspan) node.colspan = cell.cspan + 1;
+          if (cell.cspan && cell.cspan + 1 === maxCols) node.align = 'center';
           if (colWidths) {
             const w = colWidths.slice(x, x + cell.cspan + 1).reduce((a, b) => a + b, 0);
             node.style = { width: `${Math.round(w * 100) / 100}%` };
