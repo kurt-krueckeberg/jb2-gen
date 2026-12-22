@@ -33,8 +33,6 @@
 The baptism of Ilse Margaretha Krückeberg is on {ref}`image 200, right page, first entry <PET-B-1759a>` from the
 "database with images (Register of Baptism and Confirmed of the Petzen Parish, 1641-1784)"
 
-## Image of Ilse Margaretha Krückeberg Baptism 1759
-
 ```{figure} images/petzen-band1a-img200.jpg
 :class: image-override
 ```
