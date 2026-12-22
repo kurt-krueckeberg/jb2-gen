@@ -11,8 +11,8 @@
     (For mother: Place or Origin)
 * - Johann Henrich Krückeberg
   - N. 19 Evesen
-  - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch
-    Christine Rösener, from Evesen
+  - - Joh[ann] Hen[rich] Kruckeberg, n. 10 Berenbusch
+    - Christine Rösener, from Evesen
 ```
 
 ```{list-table} Decedent Facts
@@ -49,7 +49,7 @@ The death of Johann Hen. Krückeberg in 1805 is recorded on
 ```{figure} images/petzen-band2-img243-overview.jpg
 :class: image-override
 
-Overview
+Overview of pages 512 and 513
 ```
 
 ```{figure} images/petzen-band2-img243-512.jpg
