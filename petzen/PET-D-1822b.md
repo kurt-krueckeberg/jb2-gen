@@ -5,29 +5,28 @@
 ```{list-table} Jobst Heinrich Krückeberg Facts
 :header-rows: 1
 
-* - Name
-  - Age
-  - Occupation
-  - Death
-    Date
-  - Burial
-    Date
-  - Residence
-  - Place of Death
-  - Cause of Death
-  - Place of Burial
-  - Religion
-* - Jobst Heinrich Krückeberg
+* - Fact
+  - Details
+* - Decedent
+  - Jobst Heinrich Krückeberg
+* - **Age**
   - 58
-  - Schusteramtsmeister
+* - **Occupation**
+  - Schusteramtsmeister\
     (Guild Master of the Shoemakers)
-  - 21 Oct. 1822
-    2 p.m.
-  - 24 Oct. 1822
+* - **Death Date**
+  - 21 OCt. 1822
+* - **Burial Date**
+  - 24 Oct. 1822 
+* - **Residence**
   - no. 10 Bärenbusch
-  - Bärenbusch
+* - **Place of Death**
+  - Bärenbusch 
+* - **Cause of Death**
   - Convulsions & Hemorrhanging
+* - **Place of Burial**
   - Petzen
+* - **Religion**
   - Lutheran
 ```
 
