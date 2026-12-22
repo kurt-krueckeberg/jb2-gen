@@ -69,23 +69,12 @@ Page 513 entry 8
 ```{div}
 :class: doc-text
 
-512   Gestorbene in Kirchspiel Petzen                                        Schumb. Lipp. [???] in Jahr the 1805                    512
-```
+512   Gestorbene in Kirchspiel Petzen                                        Schumb. Lipp. [???] in Jahr the 1805
 
-## Translation of Header for Pages 512 and 513
-
-```{div}
-:class: doc-text
-
-512   Deaths in the Petzen Parish                                            Schumb. Lipp. [???] in the year 1805                    512
+(512   Deaths in the Petzen Parish                                            Schumb. Lipp. [???] in the year 1805)
 ```
 
 ## Transliteration of Pages 512 and 513
-
-```{note}
-What was the father’s occupation? The remarks — if transliterated accurately — say he was a **Maurer**, a mason, while the second column has **colon**,
-farmer.
-```
 
 ```{list-table} entry 8 for Joh: Hen: Krickeberg
 :header-rows: 1
@@ -108,11 +97,10 @@ farmer.
   - Er war ein stiller treuer fleißiger [Mann] ein recht nützliches Mitglied der Gemeinde
 ```
 
-:::{admonition} Meaning of Colon
-
-- **Colon** = hereditary tenant farmer
-
-:::
+```{note}
+What was the father’s occupation? The remarks — if the transliteration is accurate — say he was a
+**Maurer**, a mason.
+```
 
 ## Translation of Pages 512 and 513
 
