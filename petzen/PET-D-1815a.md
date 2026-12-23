@@ -7,7 +7,7 @@ Weiland and his wife Anne Cathrine née Drinckuth is found on {ref}`image 290 <P
 the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch volume
 "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
-```{figure} images/petzen-band2-img290.jpg
+```{figure} images/petzen-band2-img290.png
 :class: image-override
 ```
 
