@@ -62,7 +62,7 @@ Page header transliteration: **Geboren im Kirchspiele Petzen im Jahr 1815**.
 * - 1.
   - Ein todtgeborene Töchterchen
   - des 5ten Kind
-    4teen Tochter
+    4ten Tochter
   - ist geboren d.
     2ten Jan. Nachmit-
     tags 4 Uhr in
@@ -128,5 +128,9 @@ Page header translation: **Births in the Petzen parish in 1815**.
 
 (PET-B-1815a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/858268aa41/> : 4 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv  Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 133 of 357
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/858268aa41/> : 4 November 2023), path: Niedersachsen >
+Niedersächsisches Landesarchiv  Kirchenbücher der Evangelisch-Lutherischen Landeskirche
+Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
+1785-1827 > Image 133 of 357
 
