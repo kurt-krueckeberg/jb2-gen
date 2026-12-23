@@ -2,7 +2,7 @@
 
 ## Record
 
-The Janeuary 2, 1815, death and burial record for the stillborn daughter of Friedrich Wilhlem
+The January 2, 1815, death and burial record for the stillborn daughter of Friedrich Wilhlem
 Weiland and his wife Anne Cathrine née Drinckuth is found on {ref}`image 290 <PET-D-1815a>` of
 the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch volume
 "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
