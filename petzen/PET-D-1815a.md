@@ -13,7 +13,7 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
 
 ## Transliteration
 
-```{list-table} 26 January 1814 Death and 31 Jnanuary Burial
+```{list-table} 2 January 1815 Death and 4 Jannuary Burial
 :header-rows: 1
 
 * - Zahl
@@ -35,7 +35,7 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
 
 ## Translation
 
-```{list-table} 26 January 1814 Death and 31 Jnanuary Burial
+```{list-table}  2 January 1815 Death and 4 Jannuary Burial
 :header-rows: 1
 
 * - Num.
