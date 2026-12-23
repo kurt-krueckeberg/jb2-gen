@@ -504,8 +504,8 @@ project:
             - file: petzen/PET-M-1811a.md
             - file: petzen/PET-B-1812b.md
             - file: petzen/PET-M-1812c.md
-            - file: petzen/PET-D-1815a.md
             - file: petzen/PET-B-1815a.md
+            - file: petzen/PET-D-1815a.md
             - file: petzen/PET-B-1815b.md
             - file: petzen/PET-B-1819a.md
         - file: petzen/weiland-family-groups/index.md
