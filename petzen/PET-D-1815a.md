@@ -1,4 +1,4 @@
-# 1815 Stillborn daugher of Friedrich Wilhelm Weiland and Anne Cathrine Drinckuth  Death
+# 1815 Stillborn daugher of Friedrich Wilhelm Weiland and Anne Cathrine Drinckuth Burial
 
 ## Record
 
