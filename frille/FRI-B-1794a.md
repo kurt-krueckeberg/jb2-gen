@@ -39,9 +39,9 @@ The birth and baptism of Carl Fridrich Bleeke is recorded on entry number
 ```{div}
 :class: doc-text
 
-38) [Pr.] d. 2ten Nov. Carl Frid. Bleecke in Leteln
-P. Christian Frid. Bleecke. M. Anne
-Margarethe Volckenings. Sp. Carl Frid.
+38) Pr[eußen] d. 2ten Nov. Carl Frid. Bleecke in Leteln\
+P. Christian Frid. Bleecke. M. Anne\
+Margarethe Volckenings. Sp. Carl Frid.\
 Bleecke u. Jobst Heinr. Adolph Volckening.
 ```
 
@@ -58,8 +58,7 @@ written immediately below the entry number to denote the state of subject of the
 ```{div}
 :class: doc-text
 
-38) [Pr.] On 2 November, Carl Friedrich Bleecke in Leteln.
-
+38) Pr[ussia] On 2 November, Carl Friedrich Bleecke in Leteln.
 Father: Christian Friedrich Bleecke.
 Mother: Anne Margarethe Volckening.
 Sponsors: Carl Friedrich Bleecke and Jobst Heinrich Adolph Volckening.
