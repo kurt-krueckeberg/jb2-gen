@@ -8,8 +8,8 @@ the Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
 is on {ref}`image 152 <FRI-B-1800a>`. The birth and baptism year appears on
 page 283. His birth and baptism is the 70th of the year.
 
-## Baptism Image
-The baptism year of 1800 is written on the top of page 275 (of the baptism pages), which on image 148:
+The baptism year of 1800 is written on the top of page 275 (of the baptism pages), which on
+image 148:
 
 ```{figure} images/frille-band2-img148-275.jpg
 :class: image-override
@@ -23,13 +23,17 @@ The baptism entry fo Christian Friderich Bleeke is on page 283 (of the baptism p
 
 ### Transliteration and Translation
 
-```text
+```{div}
+:class: doc-text
+
 70) d. 25tn/28ten Dec. Christian Friderich Bleeke aus
 Pr.    Leteln. P. Christian Friderich Bleeke. M. Anne
        Margarthe Volckenings. Sp[for godparent]. Carl Friderich Hartman
 ```
 
-```text
+```{div}
+:class: doc-text
+
 70) On 25th/28th Dec. Christian Friderich Bleeke from
 Pr.    Leteln. Father: Christian Friderich Bleeke. 
        Mother: Anne Margarthe Volckening. Sponsor: Carl Friderich Hartman
