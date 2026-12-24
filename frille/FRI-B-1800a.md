@@ -27,7 +27,7 @@ Margarthe Volckenings. Sp[for godparent]. Carl Friderich Hartman
 The parish of Frille had members from two different states, Peußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
-Each number baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
+Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
 written immediately below the entry number to denote the state of subject of the record.
 ```
 

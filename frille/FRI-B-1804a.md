@@ -18,11 +18,7 @@ The baptism entry for Marie Louise Bleeke is entry 44, on page 317 (of the bapti
 :class: image-override
 ```
 
-### Transliteration and Translation
-
-```{note}
-Pr is presumably Protestant
-```
+### Transliteration
 
 ```{record}
 43)  d 29ten Sept. Marie Louise Bleecken aus
@@ -30,6 +26,16 @@ Pr.  Leteln. P. Christian Fridrich Bleccke. M.
      Anne Margarethe Volckenings. Sp. Catherine
      Louise Volckenings.
 ```
+
+```{note} 
+The parish of Frille had members from two different states, Peußen (Prussia) and
+Schaumburg-Lippe, because the border ran straight through the middle of Frille.
+
+Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
+written immediately below the entry number to denote the state of subject of the record.
+```
+
+## Translation
 
 ```{record}
 43)  On 29th Sept. Marie Louise Bleecken from

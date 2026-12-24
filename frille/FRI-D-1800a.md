@@ -4,24 +4,27 @@
 
 The death of Carl Fridirch Bleecke occurred on 1 January 1800. It is {ref}`image 331, page 219 of the listing of deaths <FRI-D-1800a>`.
 
-## Images
-
 ```{figure} images/frille-band2-img331.jpg
 :class: image-override
 ```
 
-### Transliteration and Translation
-
-```{note}
-Many entries have written immediatly below that date what seems to be the abbrviation **Pr.**. Some entries have a longer abbreviation.
-What does it stand for? There is no key or legend to consult.
-```
+## Transliteration
 
 ```{record}
 1)    d 1ten Jan. Carl Friderich Bleecke
 Pr.   Schulmeister in Leteln, starb von der
       Schwindsucht, alt 60 Jar. maritus.
 ```
+
+```{note} 
+The parish of Frille had members from two different states, Peußen (Prussia) and
+Schaumburg-Lippe, because the border ran straight through the middle of Frille.
+
+Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
+written immediately below the entry number to denote the state of subject of the record.
+```
+
+## Translation
 
 ```{record}
 1)   On January 1st 1800 Carl Fridrich Bleecke
