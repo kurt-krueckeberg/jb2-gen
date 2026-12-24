@@ -6,7 +6,7 @@ You must clone the repo this way:
 
 `git clone --recurse-submodules https://github.com/kurt-krueckeberg/jb2-gen`
 
-## To switch the project to the latest jb2-extensions
+### To switch the project to the latest jb2-extensions
 
 To switch the project to the latest jb2-extensions, run these inside the project's folder:
 
