@@ -23,15 +23,15 @@ explanation is that **Pr.** = Prussian side and **Sch** = Schaumburg-Lippe
 side.
 ```
 
-```text
-17)    d 22ten April Joh. Frid. Bleecke
-Pr. P. Altermann in Frille, starb von Schlag[e]
-       alt 70 Jar. Man. maritus.
+```{record}
+17)  d 22ten April Joh. Frid. Bleecke
+Pr. P.  Altermann in Frille, starb von Schlag[e]
+alt 70 Jar. Man. maritus.
 ```
 
-```text
-17) On 22 April, Johann Friedrich Bleecke, [Pr. P.],
-an alderman/local judge in Frille, died of a stroke,
+```{record}
+17)  On 22 April, Johann Friedrich Bleecke,
+[Pr. P.]  an alderman/local judge in Frille, died of a stroke,
 aged 70 years; male, married.
 ```
 

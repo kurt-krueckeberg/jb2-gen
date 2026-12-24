@@ -17,13 +17,13 @@ Many entries have written immediatly below that date what seems to be the abbrvi
 What does it stand for? There is no key or legend to consult.
 ```
 
-```text
+```{record}
 1)    d 1ten Jan. Carl Friderich Bleecke
 Pr.   Schulmeister in Leteln, starb von der
       Schwindsucht, alt 60 Jar. maritus.
 ```
 
-```text
+```{record}
 1)   On January 1st 1800 Carl Fridrich Bleecke
 Pr.  schoolmaster in Letelen, died from consumption, at age 60 married
 ```
