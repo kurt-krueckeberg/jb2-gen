@@ -40,10 +40,9 @@ Johann Heinrich Philip Bleeke’s baptism is entry 46 on page 254 (of the baptis
 
 ```{div}
 :class: doc-text
-Pr[eußen].46) d. 5ten Nov. Joh. Henrich Philip Bleeke\
-          aus Leteln. P. Christian Frid. Bleeke n. 13\
-          M. Anne Margarethe Volckenings.\
-          Sp[onsor]. Joh. Frid. Volckening
+
+46)    d. 5ten Nov. Joh. Henrich Philip Bleeke aus Leteln. P. Christian Frid. Bleeke n. 13\
+Pr[eußen].M. Anne Margarethe Volckenings.  Sp[onsor]. Joh. Frid. Volckening
 ```
 
 ```{note} 
@@ -59,10 +58,9 @@ written immediately below the entry number to denote the state of subject of the
 ```{div}
 :class: doc-text
 
-Pr[ussia] .46) Baptized on 5th Nov. [was] Johoann Henrich Philip Bleeke\
-       from Leteln. Father: Christian Frid. Bleeke n. 13\
-       Mother: Anne Margarethe Volckenings.\
-       Sponsor: Johann Frid. Volckening
+Pr[ussia] .46) Baptized on 5th Nov. [was] Johoann Henrich Philip Bleeke from Leteln. Father:
+Christian Frid. Bleeke n. 13\ Mother: Anne Margarethe Volckenings. Sponsor: Johann Frid.
+Volckening
 ```
 
 ## Citation
