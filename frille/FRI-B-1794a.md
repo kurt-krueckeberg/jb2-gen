@@ -1,12 +1,31 @@
 # 1794 Carl Fridrich Bleeke Baptism
 
+## Family Relationships and Other Facts
+
+```{flat-table}
+:header-rows: 1
+:width: 50%
+
+* - Infant
+  - Carl Fridrich Bleeke
+* - **Baptism Date**
+  - 2 November 1794
+* - **Father**
+  - Christian Fridrich Bleeke
+* - **Mother**
+  - Anne Margarethe Volckening
+* - **Residence**
+  - no. 13 Leteln  
+* - **Sponsors**
+  - - Carl Fridrich Bleeke
+    - Jobst Heinrich Adolph Volckening
+```
+
 ## Record
 
 Carl Fridrich Bleeke’s birth and baptism is recorded on {ref}`page 229 <FRI-B-1794a>` of the Frille parish "Verzeichnis der Getauften, Getrauten,
 Gestorbenen (Register of Baptism, Marriages, Deaths) 1758-1804 ", on image
 123 of 388.
-
-## Images
 
 The birth and baptism of Carl Fridrich Bleeke is recorded on entry number
 38 on {ref}`page 229 <FRI-B-1794a>` (of the baptism pages).
@@ -15,16 +34,30 @@ The birth and baptism of Carl Fridrich Bleeke is recorded on entry number
 :class: image-override
 ```
 
-### Transliteration and Translation
+### Transliteration
 
-```text
+```{div}
+:class: doc-text
+
 38) [Pr.] d. 2ten Nov. Carl Frid. Bleecke in Leteln
 P. Christian Frid. Bleecke. M. Anne
 Margarethe Volckenings. Sp. Carl Frid.
 Bleecke u. Jobst Heinr. Adolph Volckening.
 ```
 
-```text
+```{note} 
+The parish of Frille had members from two different states, Peußen (Prussia) and
+Schaumburg-Lippe, because the border ran straight through the middle of Frille.
+
+Each number baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
+written immediately below the entry number to denote the state of subject of the record.
+```
+
+## Translation
+
+```{div}
+:class: doc-text
+
 38) [Pr.] On 2 November, Carl Friedrich Bleecke in Leteln.
 
 Father: Christian Friedrich Bleecke.
