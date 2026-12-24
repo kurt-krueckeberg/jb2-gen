@@ -17,11 +17,10 @@ on image 152:
 
 ### Transliteration
 
-```{div}
-:class: doc-text
-
-70) d. 25tn/28ten Dec. Christian Friderich Bleeke aus Pr[eußen] Leteln. P. Christian Friderich
-Bleeke. M. Anne Margarthe Volckenings. Sp[for godparent]. Carl Friderich Hartman
+```{record}
+70)  d. 25tn/28ten Dec. Christian Friderich Bleeke aus
+Pr[eußen]  Leteln. P. Christian Friderich Bleeke. M. Anne
+Margarthe Volckenings. Sp[for godparent]. Carl Friderich Hartman
 ```
 
 ```{note} 
@@ -34,11 +33,10 @@ written immediately below the entry number to denote the state of subject of the
 
 ## Translation
 
-```{div}
-:class: doc-text
-
-70) On 25th/28th Dec. Christian Friderich Bleeke from Pr[ussia] Leteln. Father: Christian
-Friderich Bleeke. Mother: Anne Margarthe Volckening. Sponsor: Carl Friderich Hartman
+```{record}
+70)  On 25th/28th Dec. Christian Friderich Bleeke from
+Pr[ussia]  Leteln. Father: Christian Friderich Bleeke. Mother: Anne
+Margarthe Volckening. Sponsor: Carl Friderich Hartman
 ```
 
 ## Citation

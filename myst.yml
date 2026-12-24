@@ -13,6 +13,7 @@ project:
   plugins:
     - jb2-extensions/flat-table.mjs
     - jb2-extensions/link-images.mjs
+    - jb2-extensions/record.mjs
   exclude:
     - README.md
     - todo.md

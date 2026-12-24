@@ -24,14 +24,14 @@ The baptism entry for Marie Louise Bleeke is entry 44, on page 317 (of the bapti
 Pr is presumably Protestant
 ```
 
-```text
+```{record}
 43)  d 29ten Sept. Marie Louise Bleecken aus
 Pr.  Leteln. P. Christian Fridrich Bleccke. M.
      Anne Margarethe Volckenings. Sp. Catherine
      Louise Volckenings.
 ```
 
-```text
+```{record}
 43)  On 29th Sept. Marie Louise Bleecken from
 Pr.  Leteln. Father: Christian Fridrich Bleecke. Mother:
      Anne Margarethe Volckenings. Sponsor: Catherine
