@@ -34,7 +34,7 @@ The birth and baptism of Carl Fridrich Bleeke is recorded on entry number
 :class: image-override
 ```
 
-### Transliteration
+## Transliteration
 
 ```{div}
 :class: doc-text
