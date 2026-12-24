@@ -1,22 +1,10 @@
 # Church Records (Jupyter Book 2)
 
-Jupyter Book 2 (MyST) version of the
-[sphinx-gen](https://github.com/kurt-krueckeberg/sphinx-gen) Jupyter Book 1 project:
-transcriptions and translations of Petzen, Frille and other church records.
+## Cloing
 
-All configuration, including the table of contents and the PDF export, is in `myst.yml`.
+You must clone the repo this way:
 
-## Plugins
-
-`myst.yml` loads two plugins from the repository root. They are the same files
-as in [jb2-nla](https://github.com/kurt-krueckeberg/jb2-nla).
-
-```yaml
-project:
-  plugins:
-    - flat-table.mjs
-    - link-images.mjs
-```
+`git clone --recurse-submodules https://github.com/kurt-krueckeberg/jb2-gen`
 
 ### flat-table
 
