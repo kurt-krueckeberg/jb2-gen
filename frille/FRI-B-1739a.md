@@ -6,13 +6,11 @@ The baptism/birth of Carl Friedrich Bleke[Bleeke] occurred on 18 March
 1739. It appears on {ref}`image 128, on the left page, entry #10 <FRI-B-1739a>` in the Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
 (Register of Baptism, Marriages, Deaths) 1664-1757.
 
-## Images
-
 ```{figure} images/frille-band1-img128.jpg
 :class: image-override
 ```
 
-### Transliteration and Translation
+## Transliteration
 
 ```{note}
 - The occupation given for the father Henrich Philipp Bleke is truncated. "Schulm" is most likely
@@ -23,23 +21,21 @@ The baptism/birth of Carl Friedrich Bleke[Bleeke] occurred on 18 March
 - **vulgo** means "commonly called" or "known as".
 ```
 
-```{div}
-:class: doc-text
-
-10.) d. 18ten Mart. Carl Friedrich Bleke. P. Henrich Philipp Bleke Schulm[eister].
-     zu Leteln. M. Catharina Margaretha Viehuß. S. 1.) Cord Henrich Bleke
-     hiesiger Brandenb. Schulmeister. 2.) Tönnies Bakenieger vulgo Rodenberg. 3.)
-     Henrich Volkening beÿde aus Leteln.
+```{record}
+10.)  d. 18ten Mart. Carl Friedrich Bleke. P. Henrich Philipp Bleke Schulm[eister].
+      zu Leteln. M. Catharina Margaretha Viehuß. S. 1.) Cord Henrich Bleke
+      hiesiger Brandenb. Schulmeister. 2.) Tönnies Bakenieger vulgo Rodenberg. 3.)
+      Henrich Volkening beÿde aus Leteln.
 ```
 
-```{div}
-:class: doc-text
+## Translation
 
-10.) On the 18th of March, Carl Friedrich Bleke was baptized. Father:
-     Henrich Philipp Bleke, schoolmaster at Leteln. Mother: Catharina Margaretha
-     Viehuß. Sponsors: 1.) Cord Henrich Bleke, local Brandenburg-side
-     schoolmaster. 2.) Tönnies Bakenieger, commonly called Rodenberg. 3.)
-     Henrich Volkening, both from Leteln.
+```{record}
+10.)  On the 18th of March, Carl Friedrich Bleke was baptized. Father:
+      Henrich Philipp Bleke, schoolmaster at Leteln. Mother: Catharina Margaretha
+      Viehuß. Sponsors: 1.) Cord Henrich Bleke, local Brandenburg-side
+      schoolmaster. 2.) Tönnies Bakenieger, commonly called Rodenberg. 3.)
+      Henrich Volkening, both from Leteln.
 ```
 
 ## Citation
