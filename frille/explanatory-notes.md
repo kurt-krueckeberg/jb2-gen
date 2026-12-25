@@ -26,8 +26,19 @@ each preceded by the following single-letter abbreviations:
 - P — Pater = father
 - M — Mater = mother
 - S — Sponsor
-- KriegesRätin - the wife or widow of a **Kriegsrat**, a war councillor.
 ```
+
+
+### Abbrevations used in Marriage Records -- Are there any used?
+
+### Abbrevations used in Death -- Are there any used?
+
+### Abbrevations used in Confirmation -- Are there any used?
+
+### "H." Abbrevitaion
+
+**TODO:** This explanotion is best left just in the markdown file in which it appears and not 
+in this file.
 
 ```{note}
 **H.** before the groom's name most likely stands for *Herr* (Mr.). At this time
@@ -46,15 +57,13 @@ This is {note} is found in:
 
 - fri-b-1798a
 
-```{note}
-**"Eodem"** means **"on the same days"** as the entry above, whose date is **13 Mai**.
+**"Eodem"** means **"on the same days"** as the entry above.
 
-Thus, the baptism date is **13 May 1798**.
-```
+## Latin Terms
 
-### Latin Terms
 
-```{important}
+**TOD:** Are these only found in marriage records?
+
 Each bride's name is followed by a Latin phrase, often abbreviated. The first
 word describes the groom, and the word after *cum* (with) describes the bride:
 
@@ -68,13 +77,8 @@ not been married before, in contrast to *viduus* (widower). *Virg.* stands for
 *virgine*, the form of *virgo* (maiden) used after *cum*. *Stuprata* literally
 means "defiled" or "violated". In marriage records it often implies that the
 bride was pregnant.
-```
 
 This is found in files:
 
 - fri-m-1792a.md
 - fir-m-1793a.md
-
-
-
-
