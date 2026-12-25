@@ -7,13 +7,11 @@ The death of Johann Fridirch Bleecke occurred on 22 April 1795. It is
 Frille parish Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804
 (Register of Baptism, Marriages and Deaths 1758-1804).
 
-## Images
-
 ```{figure} images/frille-band2-img313-185.jpg
 :class: image-override
 ```
 
-### Transliteration and Translation
+## Transliteration
 
 ```{note}
 Many entries have written immediatly below the entry number an
@@ -28,6 +26,8 @@ side.
 Pr. P.  Altermann in Frille, starb von Schlag[e]
 alt 70 Jar. Man. maritus.
 ```
+
+## Translation
 
 ```{record}
 17)  On 22 April, Johann Friedrich Bleecke,
