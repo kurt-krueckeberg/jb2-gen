@@ -45,9 +45,9 @@ Pr.  Schulmeister in Leteln mit Anne Marie
 
 ```{record}
 :class: doc-text
-15)       On 23 November, Carl Friedrich Bleecke,
-Pr[ussia] schoolmaster in Leteln, [was married] to Anne Marie
-         Riechmann from Leteln, a maiden, with the woman having been made pregnant.
+15)        On 23 November, Carl Friedrich Bleecke,
+Pr[ussia]  schoolmaster in Leteln, [was married] to Anne Marie
+           Riechmann from Leteln, a maiden, with the woman having been made pregnant.
 ```
 
 ## Citation
