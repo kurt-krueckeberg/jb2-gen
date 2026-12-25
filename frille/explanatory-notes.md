@@ -27,7 +27,7 @@ This practice started on the following dates for the following record types:
 
 * - Record Type
   - Date of First Record with State Abbreviation
-  - Image Number
+  - Archion Image Number
 * - Baptisms
   - 5 November 1769
   - 39
