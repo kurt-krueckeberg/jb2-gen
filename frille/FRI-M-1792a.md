@@ -51,7 +51,6 @@ standing. On this page only the schoolmaster in entry 15 and the *Freisaß*
 ## Translation
 
 ```{record}
-:class: doc-text
 15)        On 23 November, Herr Carl Friedrich Bleecke,
 Pr[ussia]  schoolmaster in Leteln, [was married] to Anne Marie
            Riechmann from Leteln, a maiden, with the woman having been made pregnant.

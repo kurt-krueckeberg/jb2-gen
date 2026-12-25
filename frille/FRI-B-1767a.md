@@ -15,14 +15,6 @@ of Baptism, Marriages, Deaths) 1758-1804 ".
 
 ### Transliteration and Translation
 
-```{note}
-After the infant’s name, followed by her place of birth, three names occur
-preceded, respecitvely, by the following single-letter abbreviations:
-
-- P — Pater = father
-- M — Mater = mother
-- S — Sponsor
-```
 
 ```{div}
 :class: doc-text

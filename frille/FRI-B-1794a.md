@@ -64,6 +64,8 @@ Sponsors: Carl Friedrich Bleecke and Jobst Heinrich Adolph Volckening.
 
 (FRI-B-1794a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/2c53c25219/> : 12 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille >
-Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image 123 of 388
-
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/2c53c25219/> : 12 November 2023), path: Niedersachsen >
+Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche
+Schaumburg-Lippe > Frille > Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image
+123 of 388
