@@ -1,13 +1,11 @@
 # Family Record of the Emigrant Carl Friedrich Krückeberg
 
-```{image} images/Familienschein-des-Auswanderers.jpg
-:class: image-override
-```
 ## Provenance
 
-This document originated from Harry Frederick Krueckeberg who believed it was among his late
-father’s papers; he believed his father had typed it from a now-unknown source. I obtained my
-copy from Melvin Krueckeberg several years ago.
+The "Family record of the emigrant Carl Friedrich Krückeberg" originated from
+Harry Frederick Krueckeberg who believed it was among his late father’s papers; he believed his
+father had typed it from a now-unknown source. I obtained my copy from Melvin Krueckeberg
+several years ago.
 
 Mel explained how he came into possession of it in "The Union Township Krueckebergs
 (Krückeberg) From Germany to Adams County, Indiana, 1850 to June 29, 2008", by Melvin E. W.
@@ -21,6 +19,10 @@ reunion held at the Union Township Hall, in Adams county Indiana:
 > copy of the Certificate of the Emigrant[^melvin-p4]
 >
 > --  Melvin E. W. Krueckeberg
+
+```{image} images/Familienschein-des-Auswanderers.jpg
+:class: image-override
+```
 
 ## Transliteration
 
