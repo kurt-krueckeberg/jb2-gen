@@ -1,13 +1,5 @@
 # Explantory Notes on Frille Church Records
 
-**TODO:** Extract common note's and important's and put them here.
-
-This {note} found in files:
-
-- fri-b-1760a
-- fri-b-1794a
-- fri-b-1797a
-
 Because the border of two different states, Peußen (Prussia) and Schaumburg-Lippe, ran straight
 through the middle of Frille, it had  members from each state. To denote which state a member
 lived in, abbrevations were written immediately below the record number. This practice started
@@ -21,6 +13,14 @@ Starting on ???, "Pr. P." is also seen, although the meaning of "P." is unclear?
 
 **TODO**: Check if only in the death records, staring 21 November 1758, these abbreviations
 appear?
+
+### TODO: Add links to the section above to these files
+
+The explantion above show have link to this page/section in these files:
+
+- fri-b-1760a
+- fri-b-1794a
+- fri-b-1797a
 
 ## Abbreviations Found in the Text of the Records
 
