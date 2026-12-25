@@ -23,7 +23,7 @@ This practice started on the following dates for the following record types:
   - 21 November 1769
 ```
 
-Here is an example of two 1768 Frille marriage records: 
+Here is an example of two 1769 Frille marriage records: 
 
 ```{figure} images/frille-kirchenbuch-1785-1804-two-marriages.png
 :class: image-override
