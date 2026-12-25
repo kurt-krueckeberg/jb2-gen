@@ -38,7 +38,7 @@ project:
             - file: petzen/PET-B-1677a.md
         - file: bleeke/bleeke-church-records.md
           children:
-            - file: frille/explantory-notes.md
+            - file: frille/explanatory-notes.md
             - file: frille/FRI-B-1739a.md
             - file: frille/FRI-B-1760a.md
             - file: frille/FRI-B-1767a.md
