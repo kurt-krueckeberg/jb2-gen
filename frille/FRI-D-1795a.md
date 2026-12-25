@@ -13,26 +13,23 @@ Frille parish Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804
 
 ## Transliteration
 
-```{note}
-Many entries have written immediatly below the entry number an
-abbreviation, which is either "Pr." or "Sch".  The border between
-Prussia/Brandenburg and Schaumburg-Lippe ran through Frille, so a likely
-explanation is that **Pr.** = Prussian side and **Sch** = Schaumburg-Lippe
-side.
+```{record}
+17)           d. 22st[en] April Joh. Frid. Bleecke
+Pr[ueßen] P.  Altarmann in Frille, starb am Schlag[e]
+              alt 70 Jar 1 Mon. maritus.
 ```
 
-```{record}
-17)  d 22ten April Joh. Frid. Bleecke
-Pr. P.  Altermann in Frille, starb von Schlag[e]
-alt 70 Jar. Man. maritus.
+```{note}
+*Altarmann* most likely means a churchwarden: a layman of the parish who helped
+look after the church and its property. The exact duties varied from place to place.
 ```
 
 ## Translation
 
 ```{record}
-17)  On 22 April, Johann Friedrich Bleecke,
-[Pr. P.]  an alderman/local judge in Frille, died of a stroke,
-aged 70 years; male, married.
+17)            On 22 April, Johann Friedrich Bleecke,
+Pr[ussia]. P.  a chruchwarden in Frille, died of a stroke,
+               aged 70 years 1 month; male, married.
 ```
 
 ## Citation

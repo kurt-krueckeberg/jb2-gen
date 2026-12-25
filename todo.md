@@ -1,8 +1,31 @@
 # TODO
 
+## The content of frille/explanatory-notes.md
+
+Some suggestions on tis content are:
+
+- **Keep a one-line link on each record page.** so readers who arrive from a search or a direct
+  link who won't have read the frille/explanaatory-notes.mds page, wee see a link to it:\
+  \
+  *For abbreviations and Latin terms, see the [explanatory notes](explanatory-notes.md).* 
+  \
+- **Leave record-specific notes where they are**, such as "H." for *Herr* in the 1792 marriages
+  or *Altarmann* in the 1795 burial. Move only what applies to several pages.
+- **Explain the different uses of "P."** It can be the father (*Pater*), a sponsor (probably
+  *Pate*)
+- **Say "in the death records"** beside 21 November 1769, since you haven't checked when the marks begin in the baptisms and marriages.
+
+I'd divide the page into three sections: marks below the entry number, abbreviations within the
+records, and Latin terms in the marriage records.
+
+Would you like me to draft it? I'd collect the notes already on your Frille pages, merge the
+repeats, and list which ones could then be removed. You could review the draft before anything
+in the repository changes. If so, please commit and push your current edits first, so that I
+work from your latest version.
+
 ## Review the frille folder
 
-Continue to review it.
+Continue to review the apparance/format of tis transliterations and transltations of the church records.
 
 ## Friderich Wilhelm Weiland 
 

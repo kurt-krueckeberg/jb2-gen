@@ -53,28 +53,28 @@ This is {note} is found in:
 Thus, the baptism date is **13 May 1798**.
 ```
 
-
 ### Latin Terms
 
-
 ```{important}
-All brides names are followed by a Latin phrase in which abbreviations are sometimes used.
-Examples of these Latin phrases are:
+Each bride's name is followed by a Latin phrase, often abbreviated. The first
+word describes the groom, and the word after *cum* (with) describes the bride:
 
-- viduus cum stuprata — widower (viduus) with (cum) pregnant out of wedlock (stuprata)
-- viduus cum virg — widower (viduus) with virgo (young woman; virgin; maiden)
-- juv. cum stuprata — young man (juvenculus; juvenca is young woman) with (cum) 
-  pregnant out of wedlock (stuprata)
-- juv. cum virg — young man (juv.) with (cum) maiden, virgin (virg)
+- *viduus cum stuprata*: a widower with a woman who had had relations before marriage
+- *viduus cum virg.*: a widower with a maiden
+- *juv. cum stuprata*: a young, unmarried man with a woman who had had relations before marriage
+- *juv. cum virg.*: a young, unmarried man with a maiden
 
-If the first latin word is abbreviated juv., then the possible meanings
-imply a youth, or youthful or unmarried youth.
+*Juv.* most likely stands for *juvenis* (young man). Here it means a man who had
+not been married before, in contrast to *viduus* (widower). *Virg.* stands for
+*virgine*, the form of *virgo* (maiden) used after *cum*. *Stuprata* literally
+means "defiled" or "violated". In marriage records it often implies that the
+bride was pregnant.
 ```
-
 
 This is found in files:
 
 - fri-m-1792a.md
+- fir-m-1793a.md
 
 
 
