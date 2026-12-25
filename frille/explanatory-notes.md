@@ -39,7 +39,8 @@ This practice started on the following dates for the following record types:
   - 249
 ```
 
-Here is an example of two 1769 Frille marriage records: 
+Here is an example of two 1769 Frille marriage records that show the abbreviations for the
+state in which the member lives:
 
 ```{figure} images/frille-kirchenbuch-1785-1804-two-marriages.png
 :class: image-override
