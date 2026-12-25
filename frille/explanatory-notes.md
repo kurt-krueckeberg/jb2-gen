@@ -1,10 +1,10 @@
-# Explantory Notes on Frille Church Records
+# Explanatory Notes on Frille Church Records
 
-## Abbrevivations Denoting the State in which the Meber Lived
+## Abbreviations Denoting the State in which the Member Lived
 
 Because the border of two different states, Preußen (Prussia) and Schaumburg-Lippe, ran
 straight through the middle of Frille, the Frille parish had  members from each state. To
-denote which state a member lived in, abbrevations were written immediately below the record 
+denote which state a member lived in, abbreviations were written immediately below the record 
 number or immediately before it to denote the state in which the member lived. 
 **"Pr."** was used for Preußen (Prussia) and **S.** or **Sch.** was used for Schaumburg-Lippe. 
 
@@ -29,7 +29,7 @@ Here is an example of two 1769 Frille marriage records:
 :class: image-override
 ```
 
-Their transliteraion:
+Their transliteration:
 
 ```{record}
 S. 5)  den 7ten Mai Johan Otto Kiel aus Kammer und
@@ -105,7 +105,7 @@ The groom was very probably the father, though the record does not say so.
 
 ### TODO: Add links to the section above to these files
 
-The explantion above show have link to this page/section in these files:
+The explanation above should have link to this page/section in these files:
 
 - fri-b-1760a
 - fri-b-1794a
@@ -135,15 +135,15 @@ each preceded by the following single-letter abbreviations:
   - Baptism Sponsor
 ```
 
-### Abbrevations used in Marriage Records -- Are there any used?
+### Abbreviations used in Marriage Records -- Are there any used?
 
-### Abbrevations used in Death -- Are there any used?
+### Abbreviations used in Death -- Are there any used?
 
-### Abbrevations used in Confirmation -- Are there any used?
+### Abbreviations used in Confirmation -- Are there any used?
 
-### "H." Abbrevitaion
+### "H." Abbreviation
 
-**TODO:** This explanotion is best left just in the markdown file in which it appears and not 
+**TODO:** This explanation is best left just in the markdown file in which it appears and not 
 in this file.
 
 ```{note}
@@ -168,7 +168,7 @@ This is {note} is found in:
 ## Latin Terms
 
 
-**TOD:** Are these only found in marriage records?
+**TODO:** Are these only found in marriage records?
 
 Each bride's name is followed by a Latin phrase, often abbreviated. The first
 word describes the groom, and the word after *cum* (with) describes the bride:
@@ -187,4 +187,4 @@ bride was pregnant.
 This is found in files:
 
 - fri-m-1792a.md
-- fir-m-1793a.md
+- fri-m-1793a.md
