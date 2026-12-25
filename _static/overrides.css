@@ -289,3 +289,20 @@ article.article-grid { --body-width: calc(60ch + 2rem + 7 * 0.75rem); }
 /* flat-table cells: a list that starts a cell gets no top margin, so it lines up
    with the text in the cells beside it (flat-table.mjs adds the flat-table class) */
 table.flat-table :is(td, th) > :is(ul, ol):first-child { margin-top: 0; }
+
+/* thin border and shadow for maps, as in jb2-ancestry */
+img.map-image,
+.map-image img {
+  border: 1px solid #999;
+  border-radius: 2px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  max-width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+
+.dark img.map-image,
+.dark .map-image img {
+  border-color: #666;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.7);
+}

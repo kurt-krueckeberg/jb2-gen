@@ -9,7 +9,7 @@ number or immediately before it to denote the state in which the member lived.
 **"Pr."** was used for Preußen (Prussia) and **S.** or **Sch.** was used for Schaumburg-Lippe. 
 
 ```{figure} images/frille-parish-border-map.jpg
-:class: image-override
+:class: map-image 
 
 Frille (highlighted), the site of the parish church, and the other villages of the parish
 (underlined): Wietersheim, Leteln, Aminghausen, Päpinghausen and Cammer. The red line is the
