@@ -46,7 +46,7 @@ stands for **Preußen**.
 (latin-terms-used-in-marriage-records)=
 ## Latin Terms Used in Marriage Records
 
-All brides names are followed by a Latin phrase in which Latin abbreviations are sometimes used as
+Each bride's name is followed by a Latin phrase in which Latin abbreviations are sometimes used as
 shown below:
 
 ```{flat-table} Latin terms used in Frille marriage records
@@ -64,18 +64,11 @@ shown below:
   - widow
 * - viduus
   - widower
+* - virg./virgina
+  - virgin; maiden
+* - virgo
+  - young woman; virgin; maiden
 ```
-
-Examples of these Latin phrases are:
-
-- viduus cum stuprata — widower (viduus) with (cum) pregnant out of wedlock (stuprata)
-- viduus cum virg — widower (viduus) with virgo (young woman; virgin; maiden)
-- juv. cum stuprata — young man (juvenculus; juvenca is young woman) with (cum) 
-  pregnant out of wedlock (stuprata)
-- juv. cum virg — young man (juv.) with (cum) maiden, virgin (virg)
-
-If the first latin word is abbreviated juv., then the possible meanings
-imply a youth, or youthful or unmarried youth.
 
 Here is an example:
 

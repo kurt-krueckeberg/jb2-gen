@@ -22,18 +22,6 @@ View of marriage of Christian Fridrich Bleeke, page 53 (of the pages of marriage
 
 ### Transliteration and Translation
 
-```{important}
-All brides names are followed by a Latin phrase in which abbreviations are often used.
-Example Latin phrases are:
-
-- viduus cum stuprata — widower (viduus) with (cum) pregnant out of wedlock (stuprata)
-- viduus cum virg — widower (viduus) with virgo (young woman; virgin; maiden)
-- juv. cum stuprata — young man (juvenculus; juvenca is young woman) with (cum) pregnant out of wedlock (stuprata)
-- juv. cum virg — young man with maiden, virgin
-
-If the first latin word is abbreviated juv., then the possible meaning
-implies a youth, or youthful or unmarried youth. 
-```
 
 ```{record}
 2)         d. 22 Febr. Christian Frid. Bleeke mit
