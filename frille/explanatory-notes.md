@@ -1,20 +1,114 @@
 # Explantory Notes on Frille Church Records
 
-Because the border of two different states, Peußen (Prussia) and Schaumburg-Lippe, ran straight
-through the middle of Frille, it had  members from each state. To denote which state a member
-lived in, abbrevations were written immediately below the record number. This practice started
-on 21 November 1758 (at least for the death/burial records, but what about the other records--
-baptism, confirmation, and marriage?)
+## Abbrevivations Denoting the State in which the Meber Lived
 
-Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
-written immediately below the entry number to denote the state of subject of the record.
+Because the border of two different states, Preußen (Prussia) and Schaumburg-Lippe, ran
+straight through the middle of Frille, the Frille parish had  members from each state. To
+denote which state a member lived in, abbrevations were written immediately below the record 
+number or immediately before it to denote the state in which the member lived. 
+**"Pr."** was used for Preußen (Prussia) and **S.** or **Sch.** was used for Schaumburg-Lippe. 
 
-Starting on ???, "Pr. P." is also seen, although the meaning of "P." is unclear?
+This practice started on the following dates for the following record types:
 
-**TODO:** Include examples text + images.
+```{list-table}
+:header-rows: 1
 
-**TODO**: Check if only in the death records, staring 21 November 1758, these abbreviations
-appear?
+* - Record Type
+  - Date of First Record with State Abbreviation
+* - Baptisms
+  - 5 November 1769
+* - Marriages
+  - 11 September 1769
+* - Deaths
+  - 21 November 1769
+```
+
+Here is an example of two 1768 Frille marriage records: 
+
+```{figure} images/frille-kirchenbuch-1785-1804-two-marriages.png
+:class: image-override
+```
+
+Their transliteraion:
+
+```{record}
+S. 5)  den 7ten Mai Johan Otto Kiel aus Kammer und
+       Anna Maria Scherings aus Päpinghausen
+
+Pr. 6)  den 28ten mai Johan Friedrich Frank und Cathrina
+        Elisabeth Rörkasten sel. Johan Heinrich Hagen in
+        Frille relicta, beide aus Frille.
+```
+
+In record number 5, **S.** stands for **Schaumburg-Lippe**, and in record number 6, **Pr.**
+stands for **Preußen**.
+
+(latin-terms-used-in-marriage-records)=
+## Latin Terms Used in Marriage Records
+
+All brides names are followed by a Latin phrase in which Latin abbreviations are sometimes used as
+shown below:
+
+```{flat-table} Latin terms used in Frille marriage records
+:header-rows: 1
+
+* - Latin Abbreviation/Term
+  - Meaning
+* - juv./juvenis
+  - abbr. for (Lat.) juvenis, meaning "young; youth" 
+* - cum
+  - with
+* - stuprat
+  - pregnant before marriage
+* - vidua
+  - widow
+* - viduus
+  - widower
+```
+
+Examples of these Latin phrases are:
+
+- viduus cum stuprata — widower (viduus) with (cum) pregnant out of wedlock (stuprata)
+- viduus cum virg — widower (viduus) with virgo (young woman; virgin; maiden)
+- juv. cum stuprata — young man (juvenculus; juvenca is young woman) with (cum) 
+  pregnant out of wedlock (stuprata)
+- juv. cum virg — young man (juv.) with (cum) maiden, virgin (virg)
+
+If the first latin word is abbreviated juv., then the possible meanings
+imply a youth, or youthful or unmarried youth.
+
+Here is an example:
+
+```{figure} images/frille-band2-img202-52.jpg
+:class: image-override
+```
+
+The transliteration is:
+
+```{record}
+15)  d. 23ten Nov. H. Carl Frid. Bleecke
+Pr.  Schulmeister in Leteln mit Anne Marie
+     Riechmanns aus Leteln. juv. cum stuprata
+```
+
+The phrase *juv. cum stuprata* describes each partner's status at the wedding. It follows the
+order of the record itself, which names the groom, then "mit", then the bride: the word before
+*cum* describes him, and the word after it describes her.
+
+***Juv.*** applies to the groom, Carl Friedrich Bleecke. It is the abbreviation for the Latin
+*juvenis*, "young; youth" (Thode, *German-English Genealogical Dictionary*). In a marriage
+record it means a young man not previously married.
+
+***Cum*** means "with" and joins the groom to the bride, like the German "mit" earlier in the
+record.
+
+***Stuprata*** applies to the bride, Anne Marie Riechmann, as the feminine ending *-a*
+confirms. It means that she was pregnant before marriage (Thode, under *stuprat*). The word
+comes from the Latin *stuprare*, "to defile", and reflects the church's disapproval of sexual
+relations before marriage.
+
+The whole phrase therefore means "a young unmarried man with a woman pregnant before marriage".
+The groom was very probably the father, though the record does not say so.
 
 ### TODO: Add links to the section above to these files
 

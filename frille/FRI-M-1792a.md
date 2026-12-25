@@ -36,9 +36,9 @@ imply a youth, or youthful or unmarried youth.
 ```
 
 ```{record}
-15)  d. 23ten Nov. H. Carl Frid. Bleecke
-Pr.  Schulmeister in Leteln mit Anne Marie
-     Riechmanns aus Leteln. juv. cum stuprata
+15)         d. 23ten Nov. H. Carl Frid. Bleecke
+Pr[eußen].  Schulmeister in Leteln mit Anne Marie
+            Riechmanns aus Leteln. juv. cum stuprata
 ```
 
 ```{note}
