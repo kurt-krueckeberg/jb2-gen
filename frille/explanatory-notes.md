@@ -15,12 +15,16 @@ This practice started on the following dates for the following record types:
 
 * - Record Type
   - Date of First Record with State Abbreviation
+  - Image Number
 * - Baptisms
   - 5 November 1769
+  - 39
 * - Marriages
   - 11 September 1768
+  - 185 
 * - Deaths
   - 21 November 1769
+  - 249
 ```
 
 Here is an example of two 1769 Frille marriage records: 
