@@ -28,26 +28,22 @@ preceded, respecitvely, by the following single-letter abbreviations:
 - Kriegesrätin - the wife or widow of a **Kriegsrat**, a war councillor.
 :::
 
-```{div}
-:class: doc-text
-
-33) On 18 July: Charlotte Loyse Henriette Bleke,
-from Frille. Father: the Prussian schoolmaster Daniel
-Heinrich Philip Bleke. Mother: Amalia Wilhelmina
-Dünker. Sponsor: Mrs. War Councillor Charlotte Loyse
-Henriette Meirre, geb. Delius.
+```{record}
+33)  den 18t. Jul: Charlotte Loyse Henriette Blecke,
+     aus Frille P der Preußischen Schulmeister Daniel
+     Heinrich Philip M Amalia Wilhelmina
+     Dünker. S. Frau KriegsRatin Charlotte Loyse
+     Henriette Meirre, geb. Delius.
 ```
 
 ## Translation
 
-```{div}
-:class: doc-text
-
-33) On 18 July: Charlotte Louise Henriette Bleke,
-    from Frille. Father: the Prussian schoolmaster Daniel
-    Heinrich Philip Bleke. Mother: Amalia Wilhelmina
-    Dünker. Sponsor: the War Councillor’s wife Charlotte Louise
-    Henriette Meirre, geb. Delius.
+```{record}
+33)  On 18 July: Charlotte Louise Henriette Bleke,
+     from Frille. Father: the Prussian schoolmaster Daniel
+     Heinrich Philip Bleke. Mother: Amalia Wilhelmina
+     Dünker. Sponsor: the War Councillor’s wife Charlotte Louise
+     Henriette Meirre, geb. Delius.
 ```
 
 ## Citation

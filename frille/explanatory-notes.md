@@ -27,7 +27,7 @@ preceded, respecitvely, by the following single-letter abbreviations:
 - P — Pater = father
 - M — Mater = mother
 - S — Sponsor
-- Kriegesrätin - the wife or widow of a **Kriegsrat**, a war councillor.
+- KriegesRätin - the wife or widow of a **Kriegsrat**, a war councillor.
 ```
 
 ### Eodem
