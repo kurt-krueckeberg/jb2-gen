@@ -16,13 +16,12 @@ Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaum
 written immediately below the entry number to denote the state of subject of the record.
 ```
 
-## General Notes
+## Abbreviations Found in the Text of the Records
 
-### Abbreviations
+### Abbreviations in Birth Record
 
-```{note}
 After the infant’s name, followed by her place of birth, three names occur
-preceded, respecitvely, by the following single-letter abbreviations:
+each preceded by the following single-letter abbreviations:
 
 - P — Pater = father
 - M — Mater = mother

@@ -19,13 +19,7 @@ pages).
 
 :::{admonition} Remarks on Entry 33
 
-After the infant’s name, followed by her place of birth, three names occur
-preceded, respecitvely, by the following single-letter abbreviations:
-
-- P — Pater = father
-- M — Mater =  mother
-- S — Sponsor/Gevatterin 
-- Kriegesrätin - the wife or widow of a **Kriegsrat**, a war councillor.
+**Kriegesrätin** is the or widow of a **Kriegsrat**, a war councillor.
 :::
 
 ```{record}
