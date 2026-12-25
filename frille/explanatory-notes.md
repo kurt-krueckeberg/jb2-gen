@@ -8,13 +8,19 @@ This {note} found in files:
 - fri-b-1794a
 - fri-b-1797a
 
-```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
-Schaumburg-Lippe, because the border ran straight through the middle of Frille.
+Because the border of two different states, Peußen (Prussia) and Schaumburg-Lippe, ran straight
+through the middle of Frille, it had  members from each state. To denote which state a member
+lived in, abbrevations were written immediately below the record number. This practice started
+on 21 November 1758 (at least for the death/burial records, but what about the other records--
+baptism, confirmation, and marriage?)
 
 Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
 written immediately below the entry number to denote the state of subject of the record.
-```
+
+Starting on ???, "Pr. P." is also seen, although the meaning of "P." is unclear?
+
+**TODO**: Check if only in the death records, staring 21 November 1758, these abbreviations
+appear?
 
 ## Abbreviations Found in the Text of the Records
 
