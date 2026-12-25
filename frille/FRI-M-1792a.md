@@ -37,17 +37,17 @@ If the first latin word is abbreviated juv., then the possible meanings
 imply a youth, or youthful or unmarried youth.
 ```
 
-```text
-15) d. 23ten Nov. Carl Frid. Bleecke
-Schulmeister in Leteln mit Anne Marie
-Riechmanns aus Leteln. juv. cum stuprata
+```{record}
+15)  d. 23ten Nov. Carl Frid. Bleecke
+Pr.  Schulmeister in Leteln mit Anne Marie
+     Riechmanns aus Leteln. juv. cum stuprata
 ```
 
-```text
-15) On 23 November, Carl Friedrich Bleecke,
-schoolmaster in Leteln, [was married] to Anne Marie
-Riechmann from Leteln, a maiden, with the woman having been deflowered
- / made pregnant.
+```{record}
+:class: doc-text
+15)       On 23 November, Carl Friedrich Bleecke,
+Pr[ussia] schoolmaster in Leteln, [was married] to Anne Marie
+         Riechmann from Leteln, a maiden, with the woman having been made pregnant.
 ```
 
 ## Citation
