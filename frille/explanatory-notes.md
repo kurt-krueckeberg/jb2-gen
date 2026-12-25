@@ -87,7 +87,7 @@ used. This table describes these Latin abbrevations and terms:
   - young woman; virgin; maiden
 ```
 
-Here is an example:
+Here is an example of amrriage record where these Latin terms are used:
 
 ```{figure} images/frille-band2-img202-52.jpg
 :class: image-override
