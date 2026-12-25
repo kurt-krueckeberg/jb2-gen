@@ -24,14 +24,18 @@ The baptism/birth of Carl Friedrich Bleke[Bleeke] occurred on 18 March
 
 ```
 
-```text
+```{div}
+:class: doc-text
+
 10.) d. 18ten Mart. Carl Friedrich Bleke. P. Henrich Philipp Bleke Schulm[eister].
 zu Leteln. M. Catharina Margaretha Viehuß. S. 1.) Cord Henrich Bleke
 hiesiger Brandenb. Schulmeister. 2.) Tönnies Bakenieger vulgo Rodenberg. 3.)
 Henrich Volkening beÿde aus Leteln.
 ```
 
-```text
+```{div}
+:class: doc-text
+
 10.) On the 18th of March, Carl Friedrich Bleke was baptized. Father:
 Henrich Philipp Bleke, schoolmaster at Leteln. Mother: Catharina Margaretha
 Viehuß. Sponsors: 1.) Cord Henrich Bleke, local Brandenburg-side
