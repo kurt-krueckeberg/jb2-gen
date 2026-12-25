@@ -63,8 +63,8 @@ stands for **Preußen**.
 (latin-terms-used-in-marriage-records)=
 ## Latin Terms Used in Marriage Records
 
-Each bride's name is followed by a Latin phrase in which Latin abbreviations are sometimes used as
-shown below:
+In many marriage records, each bride's name is followed by a Latin phrase in which Latin abbreviations are
+used. This table describes these Latin abbrevations and terms:
 
 ```{flat-table} Latin terms used in Frille marriage records
 :header-rows: 1
