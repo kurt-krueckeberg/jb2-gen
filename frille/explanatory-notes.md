@@ -28,7 +28,6 @@ each preceded by the following single-letter abbreviations:
 - S — Sponsor
 ```
 
-
 ### Abbrevations used in Marriage Records -- Are there any used?
 
 ### Abbrevations used in Death -- Are there any used?
