@@ -125,13 +125,13 @@ each preceded by the following single-letter abbreviations:
   - Complete Term
   - Meaning
 * - P 
-  — Pater
+  - Pater
   - Father
 * - M 
-  — Mater
+  - Mater
   - Mother
 * - S 
-  — Sponsor
+  - Sponsor
   - Baptism Sponsor
 ```
 
@@ -163,7 +163,7 @@ This is {note} is found in:
 
 - fri-b-1798a
 
-**"Eodem"** means **"on the same days"** as the entry above.
+**"Eodem"** means **"on the same day"** as the entry above.
 
 ## Latin Terms
 
