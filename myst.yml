@@ -92,6 +92,7 @@ project:
                 - file: frille/FRI-B-1843a.md
         - file: petzen/petzen-blecken.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1710a.md
             - file: petzen/PET-B-1712a.md
             - file: petzen/PET-B-1713a.md
@@ -123,15 +124,18 @@ project:
             - file: kleinenbremen/KLE-B-1778a.md
         - file: petzen/eggerding.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-M-1704a.md
         - file: petzen/kuhlmann.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1679a.md
         - file: buchholz/kleinschmidt.md
           children:
             - file: buchholz/BUC-B-1804a.md
         - file: petzen/krückeberg.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1696a.md
             - file: petzen/PET-M-1727a.md
             - file: petzen/PET-B-1728a.md
@@ -214,6 +218,7 @@ project:
             - file: wallensen/WAL-B-1822a.md
         - file: petzen/möller.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1741c.md
             - file: petzen/PET-C-1754a.md
             - file: petzen/PET-M-1770a-link.md
@@ -231,6 +236,7 @@ project:
             - file: frille/FRI-D-1757a.md
         - file: petzen/vahlsing.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-M-1700a.md
             - file: petzen/PET-B-1701a.md
             - file: petzen/PET-B-1703a.md
@@ -267,6 +273,7 @@ project:
             - file: petzen/PET-D-1814a.md
         - file: petzen/weiland.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1648a.md
             - file: petzen/PET-D-1650a.md
             - file: petzen/PET-B-1651a.md
@@ -543,6 +550,7 @@ project:
             - file: petzen/weiland-family-groups/1804-friedrich-wilhelm-lauen.md
         - file: petzen/wilharm.md
           children:
+            - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1760b.md
             - file: petzen/PET-M-1796a.md
             - file: petzen/PET-B-1797a.md
