@@ -11,6 +11,8 @@ written immediately below the entry number to denote the state of subject of the
 
 Starting on ???, "Pr. P." is also seen, although the meaning of "P." is unclear?
 
+**TODO:** Include examples text + images.
+
 **TODO**: Check if only in the death records, staring 21 November 1758, these abbreviations
 appear?
 
