@@ -19,7 +19,7 @@ of February 19 through February 28.
 
 ```{div}
 :class: doc-text
-[?aust] Wilhelm Beckers Tochter zu [uncertain?], Anna Elisabeth getauftt den
+[?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getauftt den
 2 Decemb: Gevatter des Kindes Mutters Schwester
 ```
 
@@ -27,7 +27,7 @@ of February 19 through February 28.
 
 ```{div}
 :class: doc-text
-[?aust] Wilhelm Becker's daughter at  [village name unreadable?], Anna Elisabeth baptized on December
+[?aust] Wilhelm Becker's daughter at Evesen, Anna Elisabeth baptized on December
 2nd. Baptism sponsor: the mother's sister. 
 ```
 
