@@ -26,6 +26,8 @@ Pr[eußen]  Schulmeister in Leteln mit Anne Marie
            Riechmanns aus Leteln. juv. cum stuprata
 ```
 
+For the Latin terms, see {ref}`Latin Terms Used in Marriage Records <latin-terms-used-in-marriage-records>`.
+
 ```{note}
 **H.** before the groom's name most likely stands for *Herr* (Mr.). At this time
 it was a title of respect, not given to everyone, and suggests a man of some

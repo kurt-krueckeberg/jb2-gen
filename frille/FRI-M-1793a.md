@@ -27,6 +27,8 @@ Pr[eußen]  Anne Margarethe Volckenings beide
            aus Leteln, juv. cum virg.
 ```
 
+For the Latin terms, see {ref}`Latin Terms Used in Marriage Records <latin-terms-used-in-marriage-records>`.
+
 ## Translation
 
 ```{record}
