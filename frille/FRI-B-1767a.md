@@ -44,5 +44,8 @@ preceded, respecitvely, by the following single-letter abbreviations:
 
 (FRI-B-1767a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/71cfb50d56/>: 15 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille > Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image 33 of 388
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/3868b012f0/>
+: 15 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv >
+Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille >
+Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image 33 of 388
 
