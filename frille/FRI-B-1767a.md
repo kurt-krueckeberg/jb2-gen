@@ -27,9 +27,9 @@ preceded, respecitvely, by the following single-letter abbreviations:
 ```{div}
 :class: doc-text
 64) den 24ten Nov: Maria Eleonore Blecke aus
-    Frille P. Joahn Friedrich Bleeke [?] Kütman M.
-    Anne Margreta Kerckhofs, S. Cathrina Ilse Maria
-    Läsi[??] 
+    Frille P. Joahn Friedrich Bleeke v. Küteman M.
+    Anna Margrete Kerckhofs, S. Cathrina Ilse Maria
+    Kläsing.
 ```
 
 ```{div}
@@ -37,7 +37,7 @@ preceded, respecitvely, by the following single-letter abbreviations:
 64) On 24th November Maria Eleonore Blecke from
     Frille. Father: Joahn Friedrich Bleeke [?] Kütman Mother:
     Anne Margreta Kerckhof, Sponsor: Cathrina Ilse Maria
-    [?äsiuff?]
+    Kläsing.
 ```
 
 ## Citation
