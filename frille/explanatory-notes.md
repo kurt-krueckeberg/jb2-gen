@@ -8,6 +8,20 @@ denote which state a member lived in, abbreviations were written immediately bel
 number or immediately before it to denote the state in which the member lived. 
 **"Pr."** was used for Preußen (Prussia) and **S.** or **Sch.** was used for Schaumburg-Lippe. 
 
+
+```{figure} images/
+:class: map-image
+
+
+Frille parish outlined on an excerpt from Reymann's *Special-Karte*, sheet 87, "Minden",
+1:200,000 (engraved 1821–25; this printing about 1847–55). Modified from the original. Source:
+[David Rumsey Map
+Collection](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333650~90101776), David
+Rumsey Map Center, Stanford Libraries. This modified version is licensed under [CC BY-NC-SA
+3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+``` 
+
+
 This practice started on the following dates for the following record types:
 
 ```{list-table}
