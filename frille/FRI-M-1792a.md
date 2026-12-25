@@ -4,7 +4,7 @@
 
 Carl Fridrich Bleeke’s marriage in 1792 to Anne Marie Riechmann is on
 {ref}`image 202, page 52 <FRI-M-1792a>` of the Frille parish Kirchenbuch "Verzeichnis der Getauften,
-Getrauten, Gestorbenen 1758-1804 ".
+Getrauten, Gestorbenen 1758-1804".
 
 Overview of pages 52 and 53 showing the marriages of two Bleekes:
 
