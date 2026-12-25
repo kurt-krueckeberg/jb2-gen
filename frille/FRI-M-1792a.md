@@ -2,10 +2,9 @@
 
 ## Record
 
-Carl Fridrich Bleeke’s marriage in 1792 to Anne Marie Rieckmann is on
-{ref}`image 202, page 52 <FRI-M-1792a>` (of the listing of Copulierte of
-the Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
-(Register of Baptism, Marriages, Deaths) 1758-1804 ".
+Carl Fridrich Bleeke’s marriage in 1792 to Anne Marie Riechmann is on
+{ref}`image 202, page 52 <FRI-M-1792a>` of the Frille parish Kirchenbuch "Verzeichnis der Getauften,
+Getrauten, Gestorbenen 1758-1804 ".
 
 Overview of pages 52 and 53 showing the marriages of two Bleekes:
 
@@ -13,18 +12,18 @@ Overview of pages 52 and 53 showing the marriages of two Bleekes:
 :class: image-override
 ```
 
-View of marriage of Carl Fridrich Bleeke, page 52 (of the pages devoted to listing marriages):
+The marriage record of Carl Fridrich Bleeke:
 
 ```{figure} images/frille-band2-img202-52.jpg
 :class: image-override
 ```
 
-### Transliteration
+## Transliteration
 
 ```{record}
-15)         d. 23ten Nov. H. Carl Frid. Bleecke
-Pr[eußen].  Schulmeister in Leteln mit Anne Marie
-            Riechmanns aus Leteln. juv. cum stuprata
+15)        d. 23ten Nov. H. Carl Frid. Bleecke
+Pr[eußen]  Schulmeister in Leteln mit Anne Marie
+           Riechmanns aus Leteln. juv. cum stuprata
 ```
 
 ```{note}
@@ -39,7 +38,7 @@ standing. On this page only the schoolmaster in entry 15 and the *Freisaß*
 ```{record}
 15)        On 23 November, Herr Carl Friedrich Bleecke,
 Pr[ussia]  schoolmaster in Leteln, [was married] to Anne Marie
-           Riechmann from Leteln, a young unmarried man with a woman pregnant before marriage.
+           Riechmann from Leteln; a young unmarried man with a woman pregnant before marriage.
 ```
 
 ## Citation

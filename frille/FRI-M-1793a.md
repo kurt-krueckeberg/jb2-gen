@@ -2,10 +2,9 @@
 
 ## Record
 
-Christian Fridrich Bleeke’s marriage in 1793 to Anne Margarthe Volckening
-is on {ref}`image 202, page 53 <FRI-M-1793a>` of the listing of Copulierte
-in the Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
-(Register of Baptism, Marriages, Deaths) 1758-1804 ".
+Christian Fridrich Bleeke’s marriage in 1793 to Anne Margarethe Volckening
+is on {ref}`image 202, page 53 <FRI-M-1793a>` of the in the Frille parish
+"Verzeichnis der Getauften, Getrauten, Gestorbenen  1758-1804".
 
 ## Marriage Image
 Overview of pages 52 and 53 showing the marriages of two Bleekes:
@@ -14,20 +13,21 @@ Overview of pages 52 and 53 showing the marriages of two Bleekes:
 :class: image-override
 ```
 
-View of marriage of Christian Fridrich Bleeke, page 53 (of the pages of marriage records):
+Marriage record of Christian Fridrich Bleeke:
 
 ```{figure} images/frille-band2-img202-53.jpg
 :class: image-override
 ```
 
-### Transliteration and Translation
-
+## Transliteration
 
 ```{record}
 2)         d. 22 Febr. Christian Frid. Bleeke mit
 Pr[eußen]  Anne Margarethe Volckenings beide
            aus Leteln, juv. cum virg.
 ```
+
+## Translation
 
 ```{record}
 2)          On 22 February Christian Fridrich Bleeke married
