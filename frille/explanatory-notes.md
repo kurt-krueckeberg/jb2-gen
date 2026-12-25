@@ -31,9 +31,21 @@ The explantion above show have link to this page/section in these files:
 After the infant’s name, followed by her place of birth, three names occur
 each preceded by the following single-letter abbreviations:
 
-- P — Pater = father
-- M — Mater = mother
-- S — Sponsor
+```{flat-table}
+:header-rows: 1
+
+* - Abbreviation
+  - Complete Term
+  - Meaning
+* - P 
+  — Pater
+  - Father
+* - M 
+  — Mater
+  - Mother
+* - S 
+  — Sponsor
+  - Baptism Sponsor
 ```
 
 ### Abbrevations used in Marriage Records -- Are there any used?
