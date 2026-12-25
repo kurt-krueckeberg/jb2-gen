@@ -24,16 +24,18 @@ preceded, respecitvely, by the following single-letter abbreviations:
 - S — Sponsor
 ```
 
-```text
+```{div}
+:class: doc-text
 64) den 24ten Nov: Maria Eleonore Blecke aus
-    Frille P. Joahn Friedrich Bleeke [?] Kütman/Kutman M.
+    Frille P. Joahn Friedrich Bleeke [?] Kütman M.
     Anne Margreta Kerckhofs, S. Cathrina Ilse Maria
     Läsi[??] 
 ```
 
-```text
+```{div}
+:class: doc-text
 64) On 24th November Maria Eleonore Blecke from
-    Frille. Father: Joahn Friedrich Bleeke [?] Kütman/Kutman Mother:
+    Frille. Father: Joahn Friedrich Bleeke [?] Kütman Mother:
     Anne Margreta Kerckhof, Sponsor: Cathrina Ilse Maria
     [?äsiuff?]
 ```
