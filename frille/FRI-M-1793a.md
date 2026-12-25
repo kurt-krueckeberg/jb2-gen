@@ -36,21 +36,22 @@ implies a youth, or youthful or unmarried youth.
 ```
 
 ```text
-2) d. 22 Febr. Christian Frid. Bleeke mit
-      Anne Margarethe Volckenings beide
-      aus Leteln, juv. cum virg.
+2)         d. 22 Febr. Christian Frid. Bleeke mit
+Pr[eußen]  Anne Margarethe Volckenings beide
+           aus Leteln, juv. cum virg.
 ```
 
 ```text
-2) On 22 February Christian Fridrich Bleeke married
-   Anne Margarethe Volckening both from Leteln, young man with
-   maiden (virgin)
+2)          On 22 February Christian Fridrich Bleeke married
+Pr[ussia]   Anne Margarethe Volckening both from Leteln, young man with
+            maiden (virgin)
 ```
 
 ## Citation
 
 (FRI-M-1793a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/f23f58a974/> : 15 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille >
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/cfb67f975e/>
+: 15 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille >
 Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image 202 of 388
 
