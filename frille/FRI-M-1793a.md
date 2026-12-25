@@ -35,13 +35,13 @@ If the first latin word is abbreviated juv., then the possible meaning
 implies a youth, or youthful or unmarried youth. 
 ```
 
-```text
+```{record}
 2)         d. 22 Febr. Christian Frid. Bleeke mit
 Pr[eußen]  Anne Margarethe Volckenings beide
            aus Leteln, juv. cum virg.
 ```
 
-```text
+```{record}
 2)          On 22 February Christian Fridrich Bleeke married
 Pr[ussia]   Anne Margarethe Volckening both from Leteln, young man with
             maiden (virgin)
