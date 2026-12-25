@@ -7,14 +7,11 @@ on {ref}`image 33, page 61 of the baptims entries1 <FRI-B-1767a>`, of the
 Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen (Register
 of Baptism, Marriages, Deaths) 1758-1804 ".
 
-## Images
-
 ```{figure} images/frille-band2-img33-61.jpg
 :class: image-override
 ```
 
-### Transliteration and Translation
-
+## Transliteration
 
 ```{div}
 :class: doc-text
@@ -23,6 +20,8 @@ of Baptism, Marriages, Deaths) 1758-1804 ".
     Anna Margrete Kerckhofs, S. Cathrina Ilse Maria
     Kläsing.
 ```
+
+## Translation
 
 ```{div}
 :class: doc-text
@@ -36,8 +35,8 @@ of Baptism, Marriages, Deaths) 1758-1804 ".
 
 (FRI-B-1767a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/3868b012f0/>
-: 15 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv >
-Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Frille >
-Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image 33 of 388
-
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/3868b012f0/> : 15 November 2023), path: Niedersachsen >
+Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche
+Schaumburg-Lippe > Frille > Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804, image
+33 of 388
