@@ -18,7 +18,7 @@ This practice started on the following dates for the following record types:
 * - Baptisms
   - 5 November 1769
 * - Marriages
-  - 11 September 1769
+  - 11 September 1768
 * - Deaths
   - 21 November 1769
 ```
