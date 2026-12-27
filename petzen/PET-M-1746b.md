@@ -2,7 +2,8 @@
 
 ## Record
 
-The 3 November 1746 marriage of Herman Henrich Weiland from Evesen is on {ref}`image 45 <PET-M-1746b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 3 November 1746 marriage of Herman Henrich Weiland from Evesen is on {ref}`image 45
+<PET-M-1746b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img45-weiland.png
 :class: image-override
@@ -14,8 +15,6 @@ The 3 November 1746 marriage of Herman Henrich Weiland from Evesen is on {ref}`i
 :class: doc-text
 d 3 Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabina Breiners aus Warber copuliret worden.
 ```
-
-
 
 ## Translation
 

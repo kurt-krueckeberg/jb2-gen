@@ -19,6 +19,10 @@ The 14 October 1761 death of Jobst Heinrich Weiland is found on
 {ref}`image 186 <PET-D-1761a>` of the Petzen Kirchenbuch "Verzeichnis der
 Getrauten und Gestorbenen 1641-1784".
 
+```{figure} images/petzen/band1b-img186-weiland1.png
+:class: image-override
+```
+
 ## Transliteration
 
 ```{div}
