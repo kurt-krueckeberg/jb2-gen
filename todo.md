@@ -30,7 +30,6 @@ folder.
 | Weiland | PET-C-1757b.md |
 | Weiland | PET-C-1760c.md |
 | Weiland | PET-C-1763a.md |
-| Weiland | PET-B-1764a.md |
 | Weiland | PET-C-1764b.md |
 | Weiland | PET-C-1766a.md |
 | Weiland | PET-C-1767a.md |
