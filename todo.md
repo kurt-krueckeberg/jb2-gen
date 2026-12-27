@@ -2,10 +2,9 @@
 
 ## petzen/explanatory-notes.md
 
-I asked claude jb-gen project to build a prospective petzen/explanotry-notes.md that has the
-content of {notes} that say essentailly the same thing in several PET-?-?????.md files.
-o
-Review what it created.
+Claude built petzen/explanotry-notes.md and added references in those files that contained
+the same common {note}. I approved this pull request. But haven't looked at the files
+affected yet. Do so.
 
 ## Supply Images for These Markdown Files
 
