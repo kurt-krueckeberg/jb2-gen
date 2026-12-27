@@ -19,8 +19,12 @@
 
 ## Record
 
-The 3 November 1746 marriage record is found on {ref}`image 45 <1746a>` of the
-"Verzeichnis der Getrauten und Gestorbenen 1641-1784". 
+The 3 November 1746 marriage record is found on {ref}`image 45 <1746a>` of the "Verzeichnis der
+Getrauten und Gestorbenen 1641-1784". 
+
+```{figure} images/petzen-band1b-img45-weiland.png
+:class: image-override
+```
 
 ## Transliteration
 
