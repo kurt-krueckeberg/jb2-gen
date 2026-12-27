@@ -18,7 +18,7 @@ Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/archivsuche?link=VER
 The Frille duplicate church registers in the Landesarchiv NRW Abteilung
 Ostwestfalen-Lippe have been examined for the marriage records for Carl
 Friedrich Bleeke (1794-1853), Johann Heinrich Philip Bleeke (1797-1883) and
-Christian Friedrich Bleeke (1880-1889). The birth records of their children
+Christian Friedrich Bleeke (1800-1889). The birth records of their children
 have also been examined.
 
 ### How to Navigate to Frille Church Register Duplicates in NRW Detmold Archive
@@ -40,5 +40,3 @@ Minden](https://www.archive.nrw.de/archivsuche?link=BESTAND-Best_9f7d2003-c149-4
 Minden](https://www.archive.nrw.de/archivsuche?link=KLASSIFIKATION-Klas_2b89c798-9570-4e76-bea3-1eab6f4b3e03)
   - [Zivilstandregister](https://www.archive.nrw.de/archivsuche?link=KLASSIFIKATION-Klas_68ffc783-c858-4ae3-909d-c58597fdc708)
   - [Kirchenbuchduplikate](https://www.archive.nrw.de/archivsuche?link=KLASSIFIKATION-Klas_2b647820-98c2-4c4c-9b86-03e1b356d9c8)
-
-## 

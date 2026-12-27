@@ -214,6 +214,11 @@ project:
             - file: petzen/PET-D-1822b.md
             - file: petzen/PET-M-1822a.md
             - file: petzen/PET-M-1826a.md
+        - file: frille/krückeberg.md
+          children:
+            - title: 1826 Marriage of Christian Friedrich Bleeke to Luise Eleonore Krückeberg
+              url: /frille/fri-m-1826a
+            - file: frille/FRI-M-1833a.md
         - file: wallensen/krückeberg.md
           title: Krückeberg (Söst/Immanuel)
           children:
