@@ -8,9 +8,14 @@ P 1 B-D / Kirchenbuchduplikate und Zivilstandsregister des Regierungsbezirks Min
 :class: image-override
 ```
 
-Transliteration of page header: **Aufgebotene und Getraute (Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1833.**
+## Transliteration
 
-Translation of page header: **Proclaimed (banns) and Married (couples whose banns were only read at one church and who were married elsewhere must be entered without a number) in the year 1833**.
+```{div} 
+:class: doc-text
+Aufgebotene und Getraute (Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1833.
+
+Transliteration of page header
+```
 
 ```{list-table} Transliteration of 1833 Marriage of Christian Friedrich Kellermeÿer to Sophie Luise Krückeberg
 :header-rows: 1
@@ -77,6 +82,15 @@ Translation of page header: **Proclaimed (banns) and Married (couples whose bann
   - Vier und zwanzigsten (24)
     Februar
   - Schütz
+```
+
+## Translation
+
+```{div} 
+:class: doc-text
+Proclaimed (banns) and Married (couples whose banns were only read at one church and who were married elsewhere must be entered without a number) in the year 1833.
+
+Translation of page header
 ```
 
 ```{list-table} Translation of 1833 Marriage of Christian Friedrich Kellermeyer to Sophie Luise Krückeberg
