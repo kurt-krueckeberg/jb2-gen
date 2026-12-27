@@ -16,15 +16,21 @@ the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-April d 4t Weiland; zu Peeten rusten Tochter hat und beÿ denen
-alten in der Leibzucht sich aushält ein töchterlein tauffen lassen
-Sophia Margareta genannt von der Hardtmanschen
-als der gevattern in Evesen
+April d 4t Weiland, zu Peetzen [rusten? probably a surname, possibly Rust]
+tochter hat und beÿ denen alten in der Leibzucht sich auffhält ein
+töchterlein tauffen laßen Sophia Margareta genannt von der Hardtmanschen
+als der gevatterin in Evesen
 ```
 
 ## Translation
 
-
+```{div}
+:class: doc-text
+April 4th: Weiland, at Peetzen, who has the daughter of [rusten? probably a
+surname, possibly Rust] [as his wife] and lives with the old people in the
+Leibzucht, had a little daughter baptized, named Sophia Margareta by
+Mrs. Hartmann of Evesen, as the godmother.
+```
 
 ## Citation
 
