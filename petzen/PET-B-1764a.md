@@ -32,7 +32,7 @@ The 2 February, 1764, baptism record for Anna Philippine Sophia Weiland is on
 {ref}`image 208 <PET-M-1764a>` of the Petzen *Verzeichnis
 der Getauften und Konfirmierten 1641-1784*.
 
-```{figure} images/petzen-band1a-img208-weiland2.png
+```{figure} images/petzen-band1a-img208-weiland2.jpg
 :class: image-override
 ```
 
