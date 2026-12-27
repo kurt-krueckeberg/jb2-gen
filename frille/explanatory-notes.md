@@ -28,7 +28,8 @@ This practice started on the following dates for the following record types:
 
 * - Record Type
   - Date of First Record with State Abbreviation
-  - Archion Image Number
+  - Archion Image Number for Frille\
+    Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804
 * - Baptisms
   - 5 November 1769
   - 39

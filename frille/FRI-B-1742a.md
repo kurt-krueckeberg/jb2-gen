@@ -13,11 +13,10 @@ Baptism, Marriages, Deaths) 1664-1757.
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
-Transliteration
-
-```{code-block} text
+```{div}
+:class: doc-text
 
 45.) d 9ten Oct. Anna Maria Elisabeth Schäkels. P. Friederich Wilhelm
 Schäkel. M. Anna Catherina Vahlsings beÿde aus Päpinghausen. S. Ilse
@@ -27,9 +26,10 @@ Margarethe Vahlsings, der Kindbetterin Bruders Tochter aus Päpinghausen
 **P.**, **M.** and **S.** introduce the father, the mother and the sponsors. For the full
 terms, see {ref}`abbreviations-in-birth-records`.
 
-Translation
+## Translation
 
-```{code-block} text
+```{div}
+:class: doc-text
 
 45.) On the 9th of October. Anna Maria Elisabeth Schäkel.
 F. Friederich Wilhelm Schäkel.
