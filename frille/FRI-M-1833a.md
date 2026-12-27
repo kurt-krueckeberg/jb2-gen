@@ -1,4 +1,4 @@
-# 1833 Sophie Luise Krückeberg Marriage
+# 1833 Christian Friedrich Kellermeÿer to Sophie Luise Krückeberg Marriage
 
 This record is from the
 [Landesarchiv NRW Abteilung Ostwestfalen-Lippe
@@ -12,7 +12,8 @@ P 1 B-D / Kirchenbuchduplikate und Zivilstandsregister des Regierungsbezirks Min
 
 ```{div} 
 :class: doc-text
-Aufgebotene und Getraute (Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1833.
+Aufgebotene und Getraute (Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten
+Paare müssen ohne Nummer eingetragen werden.) im Jahr 1833.
 
 Transliteration of page header
 ```
