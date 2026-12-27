@@ -27,7 +27,7 @@ Petzen baptisms in  [Verzeichnis der Getauften und Konfirmierten 1641-1784](http
 
 ## Review of Marriages 1641-1784
 
-**Review DONE but markdown  files not yet created.**
+**Review DONE but markdown files not yet created.**
 
 Marriage images reviewed in the Petzen Kirchenbuch
 [Verzeichnis der Getrauten und Gestorbenen 1641-1784](https://www.archion.de/de/viewer/churchRegister/329074?cHash=7d4de5d86cdc37d46ca50b1a9a9b1ad8)
