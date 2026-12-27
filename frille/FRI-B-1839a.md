@@ -52,7 +52,7 @@ Translation of page header: **Born and Baptized in the year 1839**.
   - Christian Friede-
     rich Bleeke E[in]
     beÿ No. 13 in Leeteln
-  - Christian Luise
+  - Christine Luise
     geb. Krücke-
     berg aus Beeren-
     busch
@@ -87,7 +87,7 @@ Translation of page header: **Born and Baptized in the year 1839**.
   - Eighteenth (18) July ten (10) p.m. in Leeteln
   - legitimate
   - Christian Friederich Bleeke Ein[lieger] at No. 13 in Leeteln
-  - Christian Luise geb. Krückeberg from Beerenbusch
+  - Christine Luise geb. Krückeberg from Beerenbusch
   - Leeteln
   - Twenty first (21) July
   - Schütz

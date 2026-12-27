@@ -1,8 +1,8 @@
-# 1710 Henrich Bleecke Baptism
+# 1710 Johann Henrich Bleecke Baptism
 
 ## Record
 
-The baptism of Henrich Bleecke is on [image 117](PET-B-1710a.md), left-hand
+The baptism of Johann Henrich Bleecke, son of Henrich Bleecke, is on [image 117](PET-B-1710a.md), left-hand
 page, 3rd entry from the top, of the Petzen "Verzeichnis der Getauften
 und Konfirmierten 1641-1784".
 

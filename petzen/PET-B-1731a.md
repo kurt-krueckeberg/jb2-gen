@@ -20,7 +20,7 @@
 
 * - Name
   - From
-* - Rudolpha Mönhkhoffs
+* - Rudolphina Mönckhoff
   - Berenbusch
 * - Margaretha Elisabeth Bormann
   - Berenbusch
@@ -46,8 +46,8 @@ last entry on the page, of the Petzen *Verzeichnis der Getauften und Konfirmiert
 ```{div}
 :class: doc-text
 13 Januarÿ ist Johann Heinrich Krückeberg aus Berenbusch Töchterl[ein]:
-Rudolphina Margaretha Elisabeth getauft. Gevatterin sind gewesen Rudolpha
-Mönhkhoffs, Margaretha Elisabeth Bormanns, Anna Elisabeth Weÿland, und
+Rudolphina Margaretha Elisabeth getauft. Gevatterin sind gewesen Rudolphina
+Mönckhoffs, Margaretha Elisabeth Bormanns, Anna Elisabeth Weÿland, und
 Anna Margareth Stedings aus Berenbusch
 ```
 
@@ -57,7 +57,7 @@ Anna Margareth Stedings aus Berenbusch
 :class: doc-text
 On 13 January Johann Heinrich Krückeberg from Berenbusch's little
 daughter Rudolphina Margaretha Elisabeth was baptized. Sponsors were
-Rudolphine Mönhkhoff, Margaretha Elisabeth Bormann, Anna Elisabeth
+Rudolphina Mönckhoff, Margaretha Elisabeth Bormann, Anna Elisabeth
 Weÿland, and Anna Margareth Steding from Berenbusch
 ```
 

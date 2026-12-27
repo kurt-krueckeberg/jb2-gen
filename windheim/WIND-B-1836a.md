@@ -5,78 +5,84 @@ born at Windheim 78.
 
 ## Record
 
-The baptism record is on {ref}`image 9, pages ?? <image9>`, of the Windheim Kirchenbuch Volume 5G: *Taufen 1816-1836,
-Beerdigungen 1816-1827, Beerdigungen 1827-1838, Trauungen 1816-1837, Konfirmationen 1816-1837, Trauungen 1837-1838
-Band 4*.
+The baptism record is on {ref}`image 9 <image9>` of the Windheim Kirchenbuch volume *Taufen für 1836 - 1850, Band 5*.
+The entry runs across the left and right pages.
 
-## Record
+Left page:
 
 ```{figure} images/windheim-band5-img9-left.jpg
 :class: image-override
 ```
 
-The transliteration of old German script into contemporary latin-based German is below.
+Right page:
 
-The translation follows below:
+```{figure} images/windheim-band5-img9-right.jpg
+:class: image-override
+```
 
-```{list-table} Baptism Entry No. 128
+## Transliteration
 
-* - [??]
-    No.
-  - Place of Residence
-    and
-    House Num.
-  - male
-  - female
-  - Month Day Hour
-    of Birth
-  - Month Day Hour
-    of Baptism
-  - Given and Last Name of the Father and
-    the Mother, Occupation, Type of work _ Age
-  - How long
-    the Parents
-    married?
-  - Baptism Sponsors[godparents]
-    [uncertain] of the
-    child born
-  - Sex und Family
-    Name of the baptized Child
-  - the
-    [number of?]
-    son[s]
-  - the
-    [number of?]
-    Daughters
-  - [Evidently: Total No. children]
-  - [uncertain]
-  - Remarks
-    Day of Death and
-    Year
-* - [??]
-    129
+The column headings of the register are not in the images. The headings below only describe what each column
+contains.
+
+```{list-table} Baptism Entry No. 136
+:header-rows: 1
+
+* - [uncertain]
+  - No.
+  - Child
+  - Birth
+  - Legitimate or illegitimate
+  - Father
+  - Mother
+  - Residence
+  - Baptism
+  - Sponsors
+* - 65
+  - 136
+  - Sophie Wilhelmine Luise
+  - zwei u. zwanzigsten
+    22 November 11 Uhr
+    Abends
+  - ehel.
+  - Ernst Dietrich Buuk Col.
+  - Christine Döhrmann
   - Windheim
-    109
-  - 68
-  - -
-  - [fourth]
-    4th Nov.
-    7 a.m.
-  - 10 Nov.
-  - Ernst Diedrich Buuck [?] 29
-    Christine Wilhelmine Dörmanns 22
-  - 28 Nov.
-    1830
-  - 18 January 1831
-    Conrad Dörmann 78.
-    Friedrich Buuck 47
-  - Ernst Friedrich Conrad
-    Buuck
-  - 1
-  - 1
-  - 2
-  - -
-  - [uncertain].
+    78
+  - November
+    27
+  - 1. Wilhelmine [uncertain] Lange
+    2. Sophie Döhrmann
+```
+
+## Translation
+
+```{list-table} Baptism Entry No. 136
+:header-rows: 1
+
+* - [uncertain]
+  - No.
+  - Child
+  - Birth
+  - Legitimate or illegitimate
+  - Father
+  - Mother
+  - Residence
+  - Baptism
+  - Sponsors
+* - 65
+  - 136
+  - Sophie Wilhelmine Luise
+  - twenty-second
+    22 November, 11 p.m.
+  - legitimate
+  - Ernst Dietrich Buuk, Colon
+  - Christine Döhrmann
+  - Windheim
+    78
+  - 27 November
+  - 1. Wilhelmine [uncertain] Lange
+    2. Sophie Döhrmann
 ```
 
 ## Citation

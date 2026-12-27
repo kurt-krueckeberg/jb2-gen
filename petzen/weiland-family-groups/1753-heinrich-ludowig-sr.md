@@ -20,7 +20,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-M-1753a](../PET-M-1753a.md), [PET-D-1761d](../PET-D-1761d.md)
 * - Mother (2nd)
   - Anna Maria Rösener of Meinsen
-  - m. 26 Apr 1763; bur. 12 Nov 1764, aged 35½
+  - m. 26 Apr 1763; bur. 11 Nov 1764, aged 35½
   - [PET-M-1763a](../PET-M-1763a.md), [PET-D-1764c](../PET-D-1764c.md)
 * - Mother (3rd)
   - Anna Christina Nerge of Petzen

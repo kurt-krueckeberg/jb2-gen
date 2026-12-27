@@ -74,7 +74,7 @@ The transliteration of old German script into contemporary latin-based German is
     Jahr**
 * - 129
   - Windheim
-    109
+    78
   - 68
   - -
   - [vierten?]
@@ -140,7 +140,7 @@ The translation follows below:
 * - [??]
     129
   - Windheim
-    109
+    78
   - 68
   - -
   - [fourth]

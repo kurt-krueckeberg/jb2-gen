@@ -24,8 +24,8 @@ of February 19 through February 28.
 ```{div}
 :class: doc-text
 
-15 Dom: Jub: den 29 Apr: hat der Schäfer in Papinghausen, Johann
-Vahlsing, seines Söhnlein Johann Heinrich taufen lassen
+15 Dom: Jub: den 29 Apr: hat der Schäfer in Papinghausen, Johan
+Vaelsing, seines Söhnlein Johan Hinrich taufen lassen
 ```
 
 ## Translation

@@ -51,7 +51,7 @@ Gestorbenen 1785-1827.
   - wohnen aus no. 11
     in Evesen
   - Christian Friedrich
-    Hartmann n. 10 und
+    Horstmann n. 10 und
     Joh. Heinrich Deerberg n. 6.
     in Evesen
 ```
@@ -94,7 +94,7 @@ Gestorbenen 1785-1827.
   - live at no. 11
     in Evesen
   - Christian Friedrich
-    Hartmann n. 10 and
+    Horstmann n. 10 and
     Joh. Heinrich Deerberg n. 6.
     in Evesen
 ```

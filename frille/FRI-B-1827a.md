@@ -53,7 +53,7 @@ Translation of page header: **Births and Baptisms in the year 1827**.
   - ehelich
   - Christian Friederich
     Bleeke, Einlieger beÿ
-    No. 11 in Leeteln
+    No. 16 in Leeteln
   - Christine Luise
     Leonore Krükkeberg aus Berenbusch
   - Leeteln
@@ -82,7 +82,7 @@ Translation of page header: **Births and Baptisms in the year 1827**.
   - Christine Luise Bleeke
   - nineteenth (19) Dec. five (5) p.m. at Leeteln
   - legitimate
-  - Christian Friederich Bleeke, Einlieger at No. 11 in Leeteln
+  - Christian Friederich Bleeke, Einlieger at No. 16 in Leeteln
   - Christine Luise Leonore Krükkeberg from Berenbusch
   - Leeteln
   - twenty third (23) December

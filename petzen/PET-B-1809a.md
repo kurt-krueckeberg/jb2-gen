@@ -53,7 +53,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
     auf n. 31
     in Röcke
   - Sophie Leonore
-    Hohts aus n. 1 in
+    Hoffs aus n. 1 in
     Röcke
 ```
 
@@ -99,7 +99,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
     at n. 31
     in Röcke
   - Sophie Leonore
-    Hohts from n. 1 in
+    Hoffs from n. 1 in
     Röcke
 ```
 

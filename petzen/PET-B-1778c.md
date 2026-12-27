@@ -12,7 +12,7 @@
   - Sponsor
 * - Sophia Eleonora Weiland 
   - Johann Heinrich Weiland
-  - Sophia Elisabeth geb. Astwehs
+  - Sophia Elisabeth geb. Aßwehs
   - Evesen No. 21
   - wife of Sickmeier
     of Evesen No. 2.
@@ -33,7 +33,7 @@ Petzen "Verzeichnis der Getaufte und Confirmirte, 1641-1784"
 :class: doc-text
 29) d. 4ten Octobr ist getaufft Sophia Eleonora Weilands
     des Johan Heinrich Weilands aus Evesen No 21 mit
-    seiner Ehefrau Sophia Elisabeth geb. Astwehs
+    seiner Ehefrau Sophia Elisabeth geb. Aßwehs
     erzeugte Tochter die Gevatterin war des
     Sickmeiers Ehefrau aus Evesen No 2.
 ```
@@ -43,7 +43,7 @@ Petzen "Verzeichnis der Getaufte und Confirmirte, 1641-1784"
 
 29) On 4 October, Sophia Eleonora Weiland was baptized, the daughter
     begotten by Johann Heinrich Weiland of Evesen No. 21 with his wife
-    Sophia Elisabeth, geb. Astwehs. The godmother was Sickmeier’s wife
+    Sophia Elisabeth, geb. Aßwehs. The godmother was Sickmeier’s wife
     of Evesen No. 2.
 ```
 

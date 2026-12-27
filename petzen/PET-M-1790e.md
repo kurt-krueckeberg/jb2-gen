@@ -1,8 +1,8 @@
-# 1790 Anna Maria Weiland Widow at No. 20 Evesen Marriage
+# 1791 Anna Maria Weiland Widow at No. 20 Evesen Marriage
 
 ## Record
 
-The marriage entry for  Anna Maria Weiland is on the [image 6, page 6, entry 8](#image6-page7) of Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
+The 20 November 1791 marriage entry for Anna Maria Weiland is on [image 6, page 7, entry 8](#image6-page7) of Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Marriage Image
 
@@ -15,16 +15,16 @@ The marriage entry for  Anna Maria Weiland is on the [image 6, page 6, entry 8](
 
 ```{div}
 :class: doc-text
-8) Eod em  ist copuliert Hans Heinrich Tellermann ein Wittver
-   und [bisheriger?] Leibzüchter in Eisbergen sub No 14 mit
-   der wittven Anna Maria Weiland aus Evesen sub No 20.
+8) Eodem ist copulirt Hans Heinrich Tellermann ein Wittver
+   und [bisheriger?] Leibzüchter in Eißbergen sub No 14 mit
+   der wittven Anna Maria Weilandts aus Evesen sub No 20.
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-8) On the same day[20th Nov.] Hans Heinrich Tellermann a widower
+8) On the same day [20th Nov. 1791] Hans Heinrich Tellermann a widower
    and up to now life annuitant in Eisbergen  No 14 with
    the widow Anna Maria Weiland from Evesen No. 20.
 ```

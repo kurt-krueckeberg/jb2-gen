@@ -58,7 +58,7 @@ Translation: **Born and Baptized in the year 1818**
   - Johann Heinrich
     Bleeke N: 13 in
     Leeteln
-  - Christian Marie
+  - Christine Marie
     Schwier auf
     N: 27 in Wieters-
     heim.
@@ -95,7 +95,7 @@ Translation: **Born and Baptized in the year 1818**
   - Johann Heinrich
     Bleeke N. 13 in
     Leeteln
-  - Christian Marie
+  - Christine Marie
     Schwier at
     N. 27 in Wietersheim.
   - Leeteln

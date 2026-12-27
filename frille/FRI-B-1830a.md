@@ -47,7 +47,7 @@ Translation of page header: **Births and Baptism in 1830**.
 * - 65
   - Johann Hartweg Gott-
     lieb Leberecht Bleeke
-  - Neunzehnten (9t) Decbr.
+  - Neunten (9t) Decbr.
     Abds neun (9) Uhr
     in Leeteln
   - Ehelich
@@ -78,8 +78,8 @@ Translation of page header: **Births and Baptism in 1830**.
   - Baptismal Sponsors
 * - 65
   - Johann Hartweg Gottlieb Leberecht Bleeke The manuscript reads **Hartweg** (clear **e** without tittle); however, **Hartweg** is unattested as a given name in contemporary sources, while **Hartwig** is standard in Westphalia. Indexed under **Hartwig**.
-  - Neunzehnten (9t) Decbr.
-    Abds neun (9) Uhr
+  - ninth (9) December
+    nine (9) p.m.
     in Leeteln
   - legitimate
   - Carl Friederich Bleeke, Colon of No. 13 in Leeteln

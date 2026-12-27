@@ -19,9 +19,9 @@ Transliteration of Baptism Record
 ```{div}
 :class: doc-text
 
-#24 d 4ten May: ist Philippina Eleonore Werkmeistern des Heinrich Tönnies
+#22 d 4ten May: ist Philippina Eleonore Werkmeistern des Heinrich Tönnies
 Werkmeisters aus Evesen No 11 mit seiner Ehefrau Ilse Maria geb. Mollern
-erzeugte Tochter getauft. die Gevatterin war Ilse Margarethe Brauns aus
+erzeugte Tochter getauft. die Gevatterin war Ilsa Margaretha Bruns aus
 Evesen
 ```
 
@@ -32,7 +32,7 @@ Translation of Baptism Record
 
 On 4th May Philippina Eleonore Werkmeister, the begotten daughter of
 Tönnies Werkmeister from Evesen No. 11 and his wife Ilse Maria geb. Moller,
-was baptized. The godmother was Margarethe Braun from Evesen
+was baptized. The godmother was Ilsa Margaretha Bruns from Evesen
 ```
 
 ```{note}

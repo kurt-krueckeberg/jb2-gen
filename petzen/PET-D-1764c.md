@@ -2,7 +2,7 @@
 
 ## Record
 
-The 12 November 1764 burial of Anna Maria Weiland from Röcke is on {ref}`image 191 <PET-D-1764c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 11 November 1764 burial of Anna Maria Weiland from Röcke is on {ref}`image 191 <PET-D-1764c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img191-weiland.png
 :class: image-override
@@ -12,7 +12,7 @@ The 12 November 1764 burial of Anna Maria Weiland from Röcke is on {ref}`image 
 
 ```{div}
 :class: doc-text
-d 12t Novembr Anna Maria Weilands Heinrich Ludewigs Weilands Einliegers und Schweinhirtens in Röcke 2ten Ehefrau. alt 35 1/2 Jahr
+d 11t Novembr Anna Maria Weilands Heinrich Ludewigs Weilands Einliegers und Schweinhirtens in Röcke 2ten Ehefrau. alt 35 1/2 Jahr
 ```
 
 
@@ -21,7 +21,7 @@ d 12t Novembr Anna Maria Weilands Heinrich Ludewigs Weilands Einliegers und Schw
 
 ```{div}
 :class: doc-text
-On November 12, Anna Maria Weiland, the second wife of Heinrich Ludwig Weiland, a lodger and swineherd in Röcke, aged 35½ years.
+On November 11, Anna Maria Weiland, the second wife of Heinrich Ludwig Weiland, a lodger and swineherd in Röcke, aged 35½ years.
 ```
 
 ## Citation

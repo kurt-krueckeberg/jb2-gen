@@ -1,4 +1,4 @@
-# 1753 Anna Maria Sophia Elisabeth Weiland of Evesen Baptism
+# 1753 Anna Sophia Elisabeth Weiland of Evesen Baptism
 
 ## Family and Other Relationships
 
@@ -8,7 +8,7 @@
 * - Infant
   - Father
   - Residence
-* - Anna Maria Sophia Elisabeth
+* - Anna Sophia Elisabeth
   - Herman Henrich Weiland junior
   - Evesen
 ```

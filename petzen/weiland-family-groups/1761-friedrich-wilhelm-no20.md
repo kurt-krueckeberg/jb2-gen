@@ -20,7 +20,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-M-1761b](../PET-M-1761b.md), [PET-D-1769a](../PET-D-1769a.md)
 * - Mother (2nd)
   - Anna Maria Weiland of Nordholz No. 6
-  - m. 16 Jul 1769; remarried as widow, 20 Nov 1790
+  - m. 16 Jul 1769; remarried as widow, 20 Nov 1791
   - [PET-M-1769a](../PET-M-1769a.md), [PET-M-1790e](../PET-M-1790e.md)
 * - Child (1st m.)
   - Friderich Wilhelm

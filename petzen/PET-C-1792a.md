@@ -25,7 +25,7 @@ Transliteration
 Confirmati\
 Dominica Quasimodogeniti 1792
 
-1) Johann Gottlieb Roefener aus Petzen
+1) Johann Gottlieb Roesener aus Petzen
 
 2) Carl Friedrich Gottlieb Kruckeberg aus Berenbusch
 ```
@@ -37,7 +37,7 @@ Translation
 Confirmed\
 1st Sunday after Easter 1792\
 
-1) Johann Gottlieb Roefener aus Petzen
+1) Johann Gottlieb Roesener aus Petzen
 
 2) Carl Friedrich Gottlieb Kruckeberg aus Berenbusch
 ```
