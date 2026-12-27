@@ -6,7 +6,6 @@ The June 19, 1712, baptism of Anthon Henrich Vahlsing is on {ref}`image 120 <PET
 first entry of the right-hand page in the Petzen "Verzeichnis der Getauften und Konfirmierten
 1641-1784" on [Archion.de](https://archion.de).
 
-
 ```{figure} images/petzen-band1a-img120-vahlsing.png
 :class: overrides.css
 ```
@@ -23,8 +22,8 @@ Transliteration
 ## Translation
 
 ```{record}
-17  the 19th June was Henrich Arendt Vahlsing's, shepherd at Hockersau,
-    little son, Anton Henrich, baptized. Sponsor Henrich Weitzenkorn.
+17  The 19th June was Henrich Arendt Vahlsing's, shepherd at Hockersau,
+    little son, Anton Henrich, baptized. Sponsor: Henrich Weitzenkorn.
 ```
 
 ## Citation

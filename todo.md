@@ -8,7 +8,6 @@ folder.
 
 | Surname | File name |
 |---|---|
-| Vahlsing | PET-B-1712b.md |
 | Fahlsing | PET-C-1746a.md |
 | Fahlsing | PET-C-1749a.md |
 | Fahlsing | PET-C-1758a.md |
