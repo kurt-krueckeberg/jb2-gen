@@ -7,6 +7,19 @@ The birth and baptism of Carl Friedrich Ernst Weiland is entry 2 on
 of Petzen Kichenbuch volume "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".
 
+```{figure} images/petzen-band2-img148-weiland-left.png
+:class: image-override
+
+left page
+```
+
+```{figure} images/petzen-band2-img148-weiland-right.png
+:class: image-override
+
+right page
+```
+
+
 ## Transliteration
 
 ```{flat-table} 
