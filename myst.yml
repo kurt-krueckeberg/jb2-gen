@@ -214,7 +214,6 @@ project:
             - file: petzen/PET-D-1822b.md
             - file: petzen/PET-M-1822a.md
             - file: petzen/PET-M-1826a.md
-            - file: frille/FRI-M-1833a.md
         - file: wallensen/krückeberg.md
           title: Krückeberg (Söst/Immanuel)
           children:
