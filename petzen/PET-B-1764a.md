@@ -21,7 +21,7 @@
 
 ```{important}
 Although this record lists the family of Philippine Sophia Weiland as
-living in Berenbusch, we know they do *not* have a place (Stätte)  of their own. The
+living in Berenbusch, we know they do *not* have a place (Stätte) of their own. The
 father is an **Einlieger**, a lodger who rents on another's holding, where he
 and his family live 
 ```
@@ -31,6 +31,10 @@ and his family live
 The 2 February, 1764, baptism record for Anna Philippine Sophia Weiland is on
 {ref}`image 208 <PET-M-1764a>` of the Petzen *Verzeichnis
 der Getauften und Konfirmierten 1641-1784*.
+
+```{figure} images/petzen-band1a-img208-weiland2.png
+:class: image-override
+```
 
 ## Transliteration
 
