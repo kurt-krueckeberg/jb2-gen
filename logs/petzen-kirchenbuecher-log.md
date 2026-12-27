@@ -22,6 +22,9 @@ Deaths in [Verzeichnis der Getrauten und Gestorbenen 1641-1784](https://www.arch
 
 **TODO:** re-review images 118 through 152.
 
+**TODO:** Revewi dather fromcirca 1815 looking for Friderich Wilhelm Weiland (born 1777)
+wife's , Anne Margaretha Drincktuh's, death, whic we will not find.
+
 I definitely have reviewed images 71-239 for burials and added the Weiland burials found to
 `results.yml`.
 
