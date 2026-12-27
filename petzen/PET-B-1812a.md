@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} December 1, 1812 Birth
+```{list-table} December 2, 1812 Birth
 :header-rows: 1
 
 * - Name
@@ -11,7 +11,7 @@
   - Birth Time
   - Birth Order
   - Sex Birth Order
-* - Caroline Dorothee Krüeckeberg
+* - Caroline Dorothee Krückeberg
   - Dec. 6 1812
   - Dec. 2 1812
   - 5 a.m.
@@ -29,17 +29,17 @@
   - Religion
 * - **Father**
   - Carl Friedrich Gottlieb Krückeberg
-  - no. 18 Bärebusch
-  - no. 18 Bärebusch
+  - no. 18 Bärenbusch
+  - no. 18 Bärenbusch
   - Lutheran
 * - **Mother**
   - Philippine Leonore geb. Bleeke
-  - no. 18 Bärebusch
+  - no. 18 Bärenbusch
   - no. 11 Evesen
   - Lutheran
 ```
 
-```{list-table} Nachträge for Carloline Dorothee Krückeberg
+```{list-table} Nachträge for Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Marriage Date
@@ -48,7 +48,7 @@
   - 14 Dec. 1869
 ```
 
-```{list-table} Nachträge for Carl Friedrich Gottlieb Krückeberg, father of Carloline Dorothee Krückeberg
+```{list-table} Nachträge for Carl Friedrich Gottlieb Krückeberg, father of Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Baptism
@@ -57,11 +57,11 @@
   - [13 Mar. 1803](PET-M-1803a.md)
 ```
 
-```{list-table} Nachträge for Philippine Leonore geb. Bleeke, mother of Carloline Dorothee Krückeberg
+```{list-table} Nachträge for Philippine Leonore geb. Bleeke, mother of Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Baptism
-* - [4 May 1783](PET-B-1783a.md)
+* - [4 May 1783](PET-B-1783c.md)
 ```
 
 ```{list-table} Baptismal Sponsors
@@ -71,7 +71,7 @@
   - Residence
 * - Marie Dorothee Deerberg
   - no. 6 Evesen
-* - Caroline Charlotte Sieckmeirer
+* - Caroline Charlotte Sieckmeier
   - no. 4 Evesen
 ```
 
@@ -104,7 +104,7 @@ Page 245:
 
 ```{important}
 The column **Name, Stand Religion u. Geburtsort des Vaters** (Name, Status, Religion and Birthplace of the Father)
-obviously has the current residence of the family. The family could not have been born at no. 18 Berenbusch
+obviously has the current residence of the family. The father could not have been born at no. 18 Berenbusch
 because it did not exist until circa 1810, when Jobst Heinrich Krückeberg was granted tenancy rights to the
 new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor Krückeberg in Evesen](xref:nla/146/doc1).
 ```
@@ -138,7 +138,7 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
   - ist geboren d.
     2ten Decbr. morgens
     5. Uhr in Bärenbusch
-  - u. wurde getaugt
+  - u. wurde getauft
     d. 6ten Decbr. in der
     Kirche zu Petzen
   - Carl Friedrich Gottlieb
@@ -153,7 +153,7 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
     auf n. 18
     in Bärenbusch
   - Marie Dorothee Deerbergs aus
-    n. 6 und Caroline Charolitte
+    n. 6 und Caroline Charlotte
     Sieckmeiern aus n. 4 in Evesen.
 * - 32
   - Ernst Heinrich Weiland
@@ -162,7 +162,7 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
   - ist geboren d. 15ten
     Decbr. Morgens 2 Uhr
     in Röcke
-  - u. wurde getaugt
+  - u. wurde getauft
     d. 20. Decbr. in der
     Kirche zu Petzen
   - Friedrich Wilhelm
@@ -223,7 +223,7 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
     at n. 18
     in Bärenbusch
   - Marie Dorothee Deerbergs from
-    n. 6 and Caroline Charolitte
+    n. 6 and Caroline Charlotte
     Sieckmeiern from n. 4 in Evesen.
 * - 32
   - Ernst Heinrich Weiland

@@ -2,8 +2,8 @@
 
 ## Record
 
-The 24 October 1728 burial record for the wife of Hermann Henrich Weÿland, Anna Catherina Piels, is
-of {ref}`image 144 <PET-D-1728a>` of the Petzen Kirchenbuch "Verzeichnis der
+The 14 October 1728 burial record for the wife of Hermann Henrich Weÿland, Anna Catherina Piels, is
+on {ref}`image 144 <PET-D-1728a>` of the Petzen Kirchenbuch "Verzeichnis der
 Getrauten und Gestorbenen 1641-1784". 
 
 ```{figure} images/petzen-band1b-img144.jpg

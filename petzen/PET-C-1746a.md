@@ -8,14 +8,14 @@ The 1746 confirmation of Johann Heinrich Fahlsing from Evesen is on {ref}`image 
 
 ```{div}
 :class: doc-text
-Johann Heinrich Fahlsing aus Evesem
+Johann Heinrich Fahlsing aus Evesen
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-Johann Heinrich Fahlsing of Evesem
+Johann Heinrich Fahlsing of Evesen
 ```
 
 ## Citation
@@ -24,4 +24,4 @@ Johann Heinrich Fahlsing of Evesem
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/61c7e65298/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 303 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 303 of 322

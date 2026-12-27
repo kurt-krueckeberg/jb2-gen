@@ -12,7 +12,7 @@ The 7 April 1747 burial of Unnamed Stillborn Weiland daughter from Evesen is on 
 
 ```{div}
 :class: doc-text
-Eodem dessen Sohn Harm Henrich Weiland ein todtgeborene Töchterlein beedigen lassen.
+Eodem dessen Sohn Harm Henrich Weiland ein todtgeborene Töchterlein beerdigen lassen.
 ```
 
 

@@ -44,7 +44,7 @@ Kiesen [Riesen?] Nahmens Anna
 :class: doc-text
 Wolter Weiland’s daughter, Anna Catharina Eleonora, was baptized on 27
 August. Sponsors were Johan Halvekop’s sister and a girl from the [Reisen?
-(the name of a farm of holding?)] named Anna.  
+(the name of a farm or holding?)] named Anna.  
 ```
 
 ## Citation
@@ -53,4 +53,4 @@ August. Sponsors were Johan Halvekop’s sister and a girl from the [Reisen?
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/6d83b6a5c9/> : 30 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 55 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 55 of 322

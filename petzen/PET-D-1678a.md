@@ -1,4 +1,4 @@
-# 1678 A small Weiland daughter of not specified Burial
+# 1678 Small Weiland Daughter Burial
 
 ## Family Relationship
 
@@ -13,7 +13,7 @@
 
 ## Record
 
-The 24 February 1678 burial of A small Weiland daughter from not specified is on {ref}`image 98 <PET-D-1678a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 24 February 1678 burial of a small Weiland daughter is on {ref}`image 98 <PET-D-1678a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img98-weiland.png
 :class: image-override

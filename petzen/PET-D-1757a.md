@@ -3,7 +3,7 @@
 ## Family Group and Other Facts
 
 This is prospectively [Anna Louisa Eleonore Kruekeberg who was born
-26 October 1746](PET-B-1746a.md). She would have been 10 years old by 26 January 1757.
+26 October 1746](PET-B-1746b.md). She would have been 10 years old by 26 January 1757.
 
 ```{list-table} Family Relationship Information
 :header-rows: 1

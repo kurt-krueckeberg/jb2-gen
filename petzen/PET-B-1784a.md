@@ -1,7 +1,5 @@
 # 1784 Philippine Eleonore Weiland of Peezen Baptism
 
-**TODO:** Complete
-
 ## Family Relationships and Other Facts
 
 ```{list-table} April 12, 1784, baptism of Philippine Eleonore Weiland of Peezen 
@@ -22,7 +20,7 @@
 
 * - Fact
 * - daughter begotten in fornication
-* - Father: Knecht = servant; farmhand; laborer; apprenctice
+* - Father: Knecht = servant; farmhand; laborer; apprentice
 ```
 
 ```{list-table} Baptism Sponsor 
@@ -36,7 +34,7 @@
 
 ## Record
 
-The , 1784, baptism record for Weiland of is on {ref}`image 291 <PET-B-1784a>` of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784".
+The April 12, 1784, baptism record for Philippine Eleonore Weiland of Peezen is on {ref}`image 291 <PET-B-1784a>` of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784".
 
 ```{figure} images/petzen-band1a-img291-weiland.jpg
 :class: image-override

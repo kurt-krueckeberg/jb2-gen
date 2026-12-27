@@ -24,7 +24,7 @@ Evesen und Jobst Heinrich Fahlsing aus Evesen.
 
 ```{div}
 :class: doc-text
-The 17tj July Heinrich Bleken in Evesen son baptized named Johann Heinrich.
+The 17th July Heinrich Bleken in Evesen son baptized named Johann Heinrich.
 Sponsors: Hans Heinrich [Meyer] from Nordholz, Johan Friedrich Hartman from
 Evesen and Jobst Heinrich Fahlsing from Evesen.
 ```

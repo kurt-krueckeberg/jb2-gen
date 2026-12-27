@@ -18,8 +18,8 @@ Dito [October 21] Johann Krückeberg von Behrenbusch sein Sohn Johann Friedrich 
 gleichfals (likewise) refers to the prior burial record, which is more legible and reads:
 > d 21t Friderich Engelking von Wülpkeberge sein Sohn Henrich Tönnis æt. 11. 2 monat an der roth ruhr gestorben.
 This translates as: 
-> On October 21, the son of Friderich Engelking of Wülpke mountains, Heinrich Tönnis, died age 11 years and 2 month of bloody dysentery.
-**"rothe ruhr"** or **"rote Ruhr"** translates a "bloody dysentery".   
+> On October 21, the son of Friderich Engelking of Wülpke mountains, Heinrich Tönnis, died age 11 years and 2 months of bloody dysentery.
+**"rothe ruhr"** or **"rote Ruhr"** translates as "bloody dysentery".   
 
 ## Translation
 

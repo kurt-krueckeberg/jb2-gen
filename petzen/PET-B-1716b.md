@@ -3,7 +3,7 @@
 ## Record
 
 The baptism of Johann Wilhelm Vahlsing is on {ref}`image 124 <PET-B-1716b>`,
-left-hand page, 3nd entry from the top, of the Petzen "Verzeichnis der
+left-hand page, 3rd entry from the top, of the Petzen "Verzeichnis der
 Getauften und Konfirmierten 1641-1784".
 
 ```{figure} images/petzen-band1a-img124.png

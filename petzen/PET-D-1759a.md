@@ -9,7 +9,7 @@
   - Age
   - Residence
   - Burial
-* - Johan Henirch Krückeberg
+* - Johan Henrich Krückeberg
   - 55
   - Berenbusch
   - Dec. 26, 1759

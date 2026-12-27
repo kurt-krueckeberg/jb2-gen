@@ -10,7 +10,7 @@
   - Groom's Residence
   - Bride's Name
   - Bride's Residence
-* - 3 November 1746  
+* - 7 June 1753  
   - Jobst Henrich Weiland
   - Berenbusch
   - Anna Ilse Margarethe Monchhof
@@ -19,7 +19,7 @@
 
 ## Record
 
-The June 7, 1753, marriage of Jobst Henrich Weiland from Berenbusch was married to Anna Ilse
+The June 7, 1753, marriage of Jobst Henrich Weiland from Berenbusch to Anna Ilse
 Margaretha Mönchhof of Jäger's place at Evesen is found on {ref}`image 48 <PET-M-1753b>` of
 the *Verzeichnis der Getrauten und Gestorbenen, 1641-1784*.
 
@@ -32,7 +32,7 @@ the *Verzeichnis der Getrauten und Gestorbenen, 1641-1784*.
 ```{div}
 :class: doc-text
 d 7t Junii Jobst Henrich Weiland aus Berenbusch mit Anna Ilse Margarethe
-Mönchhhofs von Jägerstatte zu Evesen copuliert
+Mönchhofs von Jägerstatte zu Evesen copuliert
 ```
 
 ## Translation

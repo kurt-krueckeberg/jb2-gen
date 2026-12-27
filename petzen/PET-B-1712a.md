@@ -21,14 +21,14 @@ Transliteration
 ```{div}
 :class: doc-text
 18 den 26 Junÿ ist Henrich Bleeck aus Evesen Töchterlein Maria
-Elisabeth getauftt. ge[v?]. des Vaters Mutter.
+Elisabeth getaufft. ge[v?]. des Vaters Mutter.
 ```
 
 Translation
 
 ```{div}
 :class: doc-text
-18 The 26th of June was Bleek from Evensen's little daughter Maria
+18 The 26th of June was Bleek from Evesen's little daughter Maria
 Elisabeth baptized. [???] the father's mother.
 ```
 

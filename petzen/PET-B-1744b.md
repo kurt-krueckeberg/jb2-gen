@@ -1,4 +1,4 @@
-# 1744 Catharina Margareta Weiland of Nordholz Baptsim
+# 1744 Catharina Margareta Weiland of Nordholz Baptism
 
 ## Family Relationship and Other Facts
 
@@ -39,12 +39,12 @@ The December 13, 1744, baptism of Catharina Margareta Weiland is found on {ref}`
 
 ```{note}
 The **sche** suffix seems to indicate this is the wife of the man whose
-surname precedes the **sche**. Thus **Bormanshce** equals Frau **Borman**.
+surname precedes the **sche**. Thus **Bormansche** equals Frau **Borman**.
 ```
 
 ```{div}
 :class: doc-text
-Decemb. d. 13. Wieland in Nordholtze auf Ostermeiers Stäte
+Decemb. d. 13. Weiland in Nordholtze auf Ostermeiers Stäte
 ein Töchterlein tauffen laßen. [uncertain surname]sche in Nordholtz, Brandsche in N.,
 Bormansche in Nordholtz Gevatterin. Catharina Margareta benahmet.
 ```

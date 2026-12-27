@@ -21,7 +21,7 @@ The 23 October 1778 burial of Sophia Eleonora Weiland from Evesen No. 21 is on {
 
 ```{div}
 :class: doc-text
-17) On 23 October, Sophia Eleonora Weiland, legitimate daughter of Johann Heinrich Weiland of Evesen No. 21, was buried. She died of a febrile illness. and was 3 weeks and 2 days old.
+17) On 23 October, Sophia Eleonora Weiland, legitimate daughter of Johann Heinrich Weiland of Evesen No. 21, was buried. She died of a febrile illness and was 3 weeks and 2 days old.
 ```
 
 ## Citation

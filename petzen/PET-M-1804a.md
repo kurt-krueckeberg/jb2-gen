@@ -6,7 +6,7 @@
 
 ## Record
 
-The 22 April 1804 marriage of Fridrich Wilhem Weyland to Caroline Luise
+The 22 April 1804 marriage of Fridrich Wilhelm Weyland to Caroline Luise
 Lauen is found on {ref}`image 13, page 20, entry 3, <PET-M-1804a>` of the Petzen
 Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827".
@@ -25,7 +25,7 @@ Gestorbenen 1785-1827".
 :header-rows: 1
 
 * - Zahl
-  - Name des Bräutigums
+  - Name des Bräutigams
   - Ort
   - N
   - Name des Brauts

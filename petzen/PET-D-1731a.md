@@ -2,7 +2,7 @@
 
 ## Record
 
-The 3 Jan. 1730 burial record of Heinrich (Arends) Vahlsing is found on
+The 3 Jan. 1731 burial record of Heinrich (Arends) Vahlsing is found on
 {ref}`image 147 <PET-D-1730a>` of the Petzen Kirchenbuch "Verzeichnis der
 Getrauten und Gestorbenen 1641-1784".
 

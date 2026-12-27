@@ -1,8 +1,8 @@
-# 1756 Herman Heinrich Weiland of Evesen of Evesen Burial
+# 1756 Herman Heinrich Weiland of Evesen Burial
 
 ## Record
 
-The 28 April 1756 burial of Herman Heinrich Weiland of Evesen from Evesen is on {ref}`image 177 <PET-D-1756a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 28 April 1756 burial of Herman Heinrich Weiland from Evesen is on {ref}`image 177 <PET-D-1756a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img177-weiland.png
 :class: image-override
@@ -12,7 +12,7 @@ The 28 April 1756 burial of Herman Heinrich Weiland of Evesen from Evesen is on 
 
 ```{div}
 :class: doc-text
-d 28t Apr Herman Henrich Weiland von Evesen begraben alt 12 Studen
+d 28t Apr Herman Henrich Weiland von Evesen begraben alt 12 Stunden
 ```
 
 
@@ -21,7 +21,7 @@ d 28t Apr Herman Henrich Weiland von Evesen begraben alt 12 Studen
 
 ```{div}
 :class: doc-text
-On April 28, Herman Henrich Weiland of Evesen buried age 12 hours
+On April 28, Herman Henrich Weiland of Evesen was buried, age 12 hours
 ```
 
 ## Citation

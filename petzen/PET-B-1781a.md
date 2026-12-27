@@ -28,7 +28,7 @@
 
 ## Baptism Record
 
-The March 6, 1781, baptism of Weiland is on {ref}`image 274 <PET-B-1781a>` of the Petzen
+The March 6, 1781, baptism of Ernestine Lowisa Weiland is on {ref}`image 274 <PET-B-1781a>` of the Petzen
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*. 
 
 ```{figure} images/petzen-band1a-img274-weiland.jpg
@@ -40,7 +40,7 @@ The March 6, 1781, baptism of Weiland is on {ref}`image 274 <PET-B-1781a>` of th
 ```{div}
 :class: doc-text
 14) d 6t Mart ist getauft Ernestina Lowisa Weilandts des Friederich Wilhelm Weilandts aus Evesen No 20 mit seiner
-Ehefrau Anna Maria geb. Weilandts erzeugte Tochter. Die Gevatterin war Anna Philippinea Margaretha Deerbergs aus
+Ehefrau Anna Maria geb. Weilandts erzeugte Tochter. Die Gevatterin war Anna Philippina Margaretha Deerbergs aus
 Evesen.
 ```
 ## Translation

@@ -43,15 +43,15 @@ Johann Heinrich Krückeberg was the holder of no. 10 Berenbusch and Johann
 Tönnies Eggerding was a prior holder.
 
 Apparently Friedrich Kuhlman had been the immediate prior holder and Johann
-Tönnnis Eggerding the holder before him. We learn this from the answer of
-Johann Heinrich Krücekberg to question #1 at
+Tönnis Eggerding the holder before him. We learn this from the answer of
+Johann Heinrich Krückeberg to question #1 at
 [Records of the questioning of the individual rural property holders in Evesen, Berenbusch, Nordholz, and Rusbend in the context of the General Land Survey (land measurement). (1743-1744)](xref:nla/2741).
 ```
 
 ## Baptism Record
 
-The baptism entry is found on {ref}`image 140 <PET-B-1728a>`. It is labled **18**, and it is the
-18th birth and baptims in 1728. **Anno 1728** appears at the top of the prior
+The baptism entry is found on {ref}`image 140 <PET-B-1728a>`. It is labeled **18**, and it is the
+18th birth and baptism in 1728. **Anno 1728** appears at the top of the prior
 page where the list of the baptisms for 1728 begin.
 
 
@@ -62,7 +62,7 @@ page where the list of the baptisms for 1728 begin.
 ```{note}
 The father’s name appears to come first with the surname ending in "s". In contemporary German, an "s"
 after someone’s name, usually the first name, signifies the genitive case (possessive case); for example,
-Paul’s Car would be Pauls Auto. Translation literally word-for-word without changing the grammer
+Paul’s Car would be Pauls Auto. Translation literally word-for-word without changing the grammar
 yields:
 
 7 July is Johann Heinrich Krückeberg’s

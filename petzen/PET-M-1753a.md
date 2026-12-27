@@ -10,7 +10,7 @@
   - Groom's Residence
   - Bride's Name
   - Bride's Residence
-* - 29 April 1755  
+* - 29 April 1753  
   - Henrich Ludow[ig] Weiland
   - Evesen
   - Anna Sophia Christina Steinman 

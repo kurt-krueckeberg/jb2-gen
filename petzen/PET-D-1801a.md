@@ -47,7 +47,7 @@ certainly Johann Heinrich Krückeberg (†1759).
 
 ## Record
 
-The death of Sophie Marie Krückeberg, March 17, 1801, {ref}`image 239, on page 504 <PET-D-1801a>`, of the Petzen Kirchenbuch "Verzeichnis der Getauften,
+The death of Sophie Marie Krückeberg, March 17, 1801, is on {ref}`image 239, on page 504 <PET-D-1801a>`, of the Petzen Kirchenbuch "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ### Pages 504 and 505

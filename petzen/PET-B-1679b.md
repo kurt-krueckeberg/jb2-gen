@@ -34,4 +34,4 @@ The sponsors were the innkeeper of Petzen, [?] Aldag’s eldest son, and the
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/f3c5c0d057/> : 30 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 58 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 58 of 322

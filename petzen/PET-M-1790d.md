@@ -11,7 +11,7 @@
   - Bride Locality
 * - Johann Heinrich Weiland
   - Evesen no. 21
-  - Anna Margarthea Harren 
+  - Anna Margaretha Harren 
   - Meisen [likely Meinsen] No 1
 ```
 
@@ -31,7 +31,7 @@ The marriage of Johann Heinrich Weiland shown occurred on 17 October 1790:
 ```{div}
 :class: doc-text
 14) d[en] 17ten October ist copuliert Johann Heinrich Weiland aus Evesen
-    No. 21 mit Jfr Anna Margarthea Harren aus Meisen No 1
+    No. 21 mit Jfr Anna Margaretha Harren aus Meisen No 1
 ```
 
 ```{note}
@@ -49,7 +49,7 @@ Nevertheless, Meinsen remains the more likely identification because:
 ```{div}
 :class: doc-text
 14) the 17th October Johann Heinrich Weiland from Evesen
-     No. 21 was married to maiden Anna Margarthea [H?]arren aus Meissen No. 1
+     No. 21 was married to maiden Anna Margaretha [H?]arren aus Meissen No. 1
 ```
 
 ## Citation

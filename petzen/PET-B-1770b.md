@@ -1,4 +1,4 @@
-# 1770 Johann Heinrich Weiland of Berenbsuch Baptism
+# 1770 Johann Heinrich Weiland of Berenbusch Baptism
 
 ## Family Relationships and Other Facts
 
@@ -39,7 +39,7 @@ The January 28, 1770, baptism of Johann Heinrich Weiland is on {ref}`image 229 <
 
 ```{div}
 :class: doc-text
-**von der Kammer** might mean "of the fiscal chamber" 9of Schaumburg-Lippe and not refer to a
+**von der Kammer** might mean "of the fiscal chamber" of Schaumburg-Lippe and not refer to a
 locality called Kammer.
 ```
 
@@ -63,7 +63,7 @@ Mönckhoff of/from Kammer.
 (PET-B-1770b)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/7d41b04caf/> : 2 Feb.
-2026), path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > Kirchenbü¼cher
+2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 229 of 322
 

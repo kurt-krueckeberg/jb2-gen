@@ -1,4 +1,4 @@
-# Create Family Group Sheet for Fridirich Wilhelm Weiland, born 1777
+# Create Family Group Sheet for Fridrich Wilhelm Weiland, born 1777
 
 In the [Weiland FamilySearch.org
 tree](https://www.familysearch.org/en/tree/pedigree/portrait/GSBH-MC5),
@@ -10,11 +10,11 @@ Friderich Wilhelm Weiland, born in 1777, married in 1804, has three wives
 The three "identical" individuals as wives of Friderich Wilhelm Weiland
 ```
 
-in the family search tree, although he was only married once--I belive. 
+in the family search tree, although he was only married once--I believe. 
 
 In the family search tree, two of the wives have practically the same name
 and probably should be merged. The only difference appears to be in form
-and spelling of  their names. One has abbrevuated given names, like "Marg."
+and spelling of  their names. One has abbreviated given names, like "Marg."
 instead of Margaretha.
 
 I probably should go all through the Petzen register baptisms for 1785-1724
@@ -25,11 +25,11 @@ Next I can compare the perspective family group for Friderich Wilhelm
 Weiland to the PDF that Steve put together which is listed below under
 Sources.
 
-Steve put together this prospective family group for Friderich Wilhalm Weiland:
+Steve put together this prospective family group for Friderich Wilhelm Weiland:
 
-**TODO:** Rather than use this table, extract the MyST markdown table sectsion from the actaul
-church records and add a captain explaining the event; for example; "11 Nov
-1805 birth of Caroline Philippine Weiland, of first daughter, first child, of first marraige".
+**TODO:** Rather than use this table, extract the MyST markdown table section from the actual
+church records and add a caption explaining the event; for example; "11 Nov
+1805 birth of Caroline Philippine Weiland, of first daughter, first child, of first marriage".
 
 Simply display them chronologically in timeline form.
 
@@ -55,11 +55,11 @@ Simply display them chronologically in timeline form.
   - Evesen Nr. 20
   - ?
 * - Caroline Sophie
-  - 1808 – 2nd, daughter
+  - [1808 – 2nd, daughter](../petzen/PET-B-1808a.md)
   - Evesen Nr. 20
   - Cath. Elisabeth Döpking, Wülpke Nr. 1
 * - Louise Dorothee
-  - [1811 – 3rd, daughter](../petzen/PET-B-1808a.md)
+  - [1811 – 3rd, daughter](../petzen/PET-B-1811a.md)
   - Evesen Nr. 20
   - Anne Catharine Drinkuth
 * - Stillborn Male
@@ -87,7 +87,7 @@ In connection with this table, Steve posed these questions in an email some time
 - Was Anne Catharine Drinkuth (above) from the Ober-Hahne farm as suggested by Reiner Eberhardt?
 - Was Heinrich Wilhelm illegitimate as suggested by the Petzen church record at Archion.de?
 
-See also the Lutheran is [bio for his son, Heinrich Wilehlm Weÿland](xref:immanuel/immanuel/dec-bio-weiland).
+See also the Lutheran is [bio for his son, Heinrich Wilhelm Weÿland](xref:immanuel/immanuel/dec-bio-weiland).
 
 I can also use  Beverly Jenkins family document, which is also listed under
 Sources below.
@@ -96,7 +96,7 @@ Sources below.
 
 ### Beverly Jenkins Booklet 
 
-[Berverly Jenkin's Weiland Family History](family-history-of-weilands-beverly-jenkins.pdf).
+[Beverly Jenkin's Weiland Family History](family-history-of-weilands-beverly-jenkins.pdf).
 
 
 ### An email from Steve
@@ -109,7 +109,7 @@ Sources below.
 
 > I’ve highlighted sections in Bev's booklet showing additional connections between the Weilands, Krueckebergs and Bleekes. Many of the connections are baptismal sponsors from the time they were together at St Cosmos St Damian in Petzen, Germany.
 
-> The pedigree diagrams show “Henry’s” parents as Friedrich Wilhelm Weiland and Katharina Hahn — however these two are not mentioned in Beverly’s booklet. Beverly does mention Louise Dorthea Weiland (Carl Friedrich Krückeberg’s wife) and her parents (Fr Wm Weiland and Anna Drinckuth), but she wasn’t able to confirm how the three of them were connected to her line. Beverly also mention Caroline Sophie Weiland (married to Johann Heinrich Krückeberg).
+> The pedigree diagrams show “Henry’s” parents as Friedrich Wilhelm Weiland and Katharina Hahn — however these two are not mentioned in Beverly’s booklet. Beverly does mention Louise Dorothea Weiland (Carl Friedrich Krückeberg’s wife) and her parents (Fr Wm Weiland and Anna Drinckuth), but she wasn’t able to confirm how the three of them were connected to her line. Beverly also mention Caroline Sophie Weiland (married to Johann Heinrich Krückeberg).
 
 > Mel and I have speculated that there was one Fr Wm Weiland and that he had two wives (Hahn and Drinkuth). One more mystery — Carl Friedrich Krückeberg’s "Certificate of the Emigrant" states that his wife Louise Dorothea Weiland was the third of three daughters.
 
@@ -118,7 +118,7 @@ Sources below.
 - [Questions concerning Friedrich Wilhelm Weiland, of Evesen Nr. 20](friedrich-wilhelm-weiland-evesen-no-20.pdf)
 - [Other questions](friedrich-wilhelm-weiland-pedigree.pdf)
 
-### Email Conversations re Weiland Ancesry
+### Email Conversations re Weiland Ancestry
 
 Here are links to email conversations concerning the ancestry of the Weiland family:
 

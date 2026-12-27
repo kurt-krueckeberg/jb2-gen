@@ -11,7 +11,7 @@
   - Approx Age
   - Approx. Birth Year
 * - Sophie Wilhelmine Krückebergs
-  - 31 March 1816 = Sonntag Quasimodogeniti
+  - 21 April 1816 = Sonntag Quasimodogeniti
   - no. 10 Bärenbusch
   - 14
   - 1801-1802
@@ -20,13 +20,13 @@
 ## Record
 
 The confirmation of Sophie Wilhelmine Krückeberg on 21 April 1816, on Sonntag
-Quadsimodogeniti (the 1st Sunday After Easter), appears on [image 211](PET-C-1816a.md), on page 446, entry 16, of the "Verzeichnis der Getauften,
+Quasimodogeniti (the 1st Sunday After Easter), appears on [image 211](PET-C-1816a.md), on page 446, entry 9, of the "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827"
 
 ## Page 446, Header Transliteration and Translation
 
 Below is the page header and the start of the list of Knaben (boys) confirmed on Sunday
-Quadimodogeniti (the 1st Sunday After Easter), 1816.
+Quasimodogeniti (the 1st Sunday After Easter), 1816.
 
 ```{figure} images/petzen-band2-img211-446-header.jpg
 :class: image-override
@@ -39,7 +39,7 @@ Transliteration of Header
 
 446
                 Verzeichnis
-der am Sonntag Quadimodogeniti 1816 konfirmierte Kinder
+der am Sonntag Quasimodogeniti 1816 konfirmierte Kinder
 
 Knaben
 ```
@@ -51,14 +51,14 @@ Translation of Header
 
 446
                 Register
-of the children confirmed on Quadimodogeniti Sunday 1816
+of the children confirmed on Quasimodogeniti Sunday 1816
 
 Boys
 ```
 
 ## Confirmation Record
 
-Sophie Wilhelmine Krückeberg is the 9th Mädchen (girl) listed onm page 446.
+Sophie Wilhelmine Krückeberg is the 9th Mädchen (girl) listed on page 446.
 
 ```{figure} images/petzen-band2-img211-446.jpg
 :class: image-override

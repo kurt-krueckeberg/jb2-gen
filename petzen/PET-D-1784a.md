@@ -1,8 +1,8 @@
-# 1784 Johann Heinrich Weilandt of Notdholtz Burial
+# 1784 Johann Heinrich Weilandt of Nordholtz Burial
 
 ## Record
 
-The 7 March 1784 burial of Johann Heinrich Weilandt from Notdholtz is on {ref}`image 234 <PET-D-1784a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 7 March 1784 burial of Johann Heinrich Weilandt from Nordholtz is on {ref}`image 234 <PET-D-1784a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img234-weiland.png
 :class: image-override

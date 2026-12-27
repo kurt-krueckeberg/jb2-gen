@@ -1,15 +1,15 @@
-# 1784 Johann Friderich Wilhelmn Bünte-Weiland of No. 30 Nammen Marriage
+# 1784 Johann Friderich Wilhelm Bünte-Weiland of No. 30 Nammen Marriage
 
 ## Family and Other Facts
 
-```{list-table} July 25, 1784, marriage of Johann Friderich Wilhelmn Bünte-Weiland 
+```{list-table} July 25, 1784, marriage of Johann Friderich Wilhelm Bünte-Weiland 
 :header-rows: 1
 
 * - Groom
   - Groom Locality
   - Bride
   - Bride Locality
-* - Johann Friderich Wilhelmn Bünte-Weiland 
+* - Johann Friderich Wilhelm Bünte-Weiland 
   - Nammen 
   - Anna Catharine Else Prange 
   - Meisen No. 3
@@ -35,7 +35,7 @@ possible explanation is that the family had become associated with a Bünte
 household or farm in Nammen and that *Bünte* was therefore being used as a
 *Hausname* in addition to, or in place of, the hereditary surname
 *Weiland*. This remains a hypothesis. A potentially relevant earlier record
-is the [1745 marriage](PET-B-1783a.md) of Heinrich Weiland to Sophia Elisabeth Bünte, née
+is the [1745 marriage](PET-M-1745a.md) of Heinrich Weiland to Sophia Elisabeth Bünte, née
 Rüser, the widow of a Bünte of Nammen, but it has not yet been established
 that the couple subsequently lived at the Bünte property or that the groom
 in this 1784 record was their son.

@@ -10,11 +10,11 @@
   - Family Residence
   - Father
   - Mother
-* - Anna Maria Phlippina
+* - Anna Maria Philippina
   - [11 July 1773](PET-B-1773a.md)
   - no. 11 Evesen
   - Johann Heinrich Blecken
-  - Anna Maarie Elisabeth Möller
+  - Anna Maria Elisabeth Möller
 ```
 
 ```{list-table} Sponsors
@@ -22,7 +22,7 @@
 
 * - Name
   - Residence
-* - Annne Engel Möller
+* - Anne Engel Möller
   - Heßen
 * - Christine Hartman
   - no. 9 Evesen
@@ -30,7 +30,7 @@
 
 ## Record
 
-The July 11, 1773, baptism record for Anna Philippine Maria Blecken appears on
+The July 11, 1773, baptism record for Anna Maria Philippina Blecken appears on
 {ref}`image 238 <PET-B-1773a>` of the Petzen "Verzeichnis der Getauften und Konfirmierten
 1641-1784" on [Archion.de](https://archion.de).
 

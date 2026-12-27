@@ -21,7 +21,7 @@ Wolter Weilandt zu Petzen den 5 Julij begraben
 
 ```{div}
 :class: doc-text
-
+Wolter Weilandt of Petzen, buried 5 July.
 ```
 
 ## Citation

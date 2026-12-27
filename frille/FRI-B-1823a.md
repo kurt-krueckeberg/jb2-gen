@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1823**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1823**.
 
-Translation of page header: **Births and Baptims in 1823**.
+Translation of page header: **Births and Baptism in 1823**.
 
 ```{list-table} Transliteration of Carl Friederich Bleeke 1823 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1823**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -78,9 +78,9 @@ Translation of page header: **Births and Baptims in 1823**.
   - Baptismal Sponsors
 * - 39
   - Carl Fried: Bleeke
-  - twelfeth (12) October
+  - twelfth (12) October
     eleven (11) p.m. at Leeteln
-  - legitimage
+  - legitimate
   - Carl Fried: Bleeke No. 13 Leeteln
   - Marie Luise Niemann
   - Leeteln No. 13

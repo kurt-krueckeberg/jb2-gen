@@ -1,4 +1,4 @@
-# 1745 Johann Henirch Weiland of Evesen Baptism
+# 1745 Johann Henrich Weiland of Evesen Baptism
 
 ## Family and Other Facts
 
@@ -7,7 +7,7 @@
 
 * - Infant
   - Father
-  - Locaility
+  - Locality
   - Occupation
 * - Johann Henrich
   - Hermann Henrich Weiland
@@ -30,7 +30,7 @@
 
 ## Record
 
-The October 17, 1745, baptism of Johann Henirch Weiland of Peetzen is on [image 170](PET-B-1745a.md) of
+The October 17, 1745, baptism of Johann Henrich Weiland of Evesen is on [image 171](PET-B-1745b.md) of
 the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img171-weiland.jpg
@@ -42,7 +42,7 @@ the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 ```{div}
 :class: doc-text
 Octob d 17t Hermann Henrich Weiland, Zimmermeister in Evesen
-ein Söhnlein tauffen laßen, Nahmens Johann Henirch.
+ein Söhnlein tauffen laßen, Nahmens Johann Henrich.
 Die Gevattern waren Johann Henrich Ahldag aus Evesen,
 Jobst Henrich Vahlsing aus Evesen, und Wilhelm Rödemeister
 aus Nordholz

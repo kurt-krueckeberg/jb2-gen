@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1820**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1820**.
 
-Translation of page header: **Births and Baptims in 1820**.
+Translation of page header: **Births and Baptism in 1820**.
 
 ```{list-table} Transliteration of Christine Louise Bleeke 1820 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1820**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

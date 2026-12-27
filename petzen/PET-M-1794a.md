@@ -61,13 +61,13 @@ Page 49 portion
     der Kopulation
   - der kopu
     lirende
-    Prädiger
+    Prediger
   - Kopulations
     Zeugen
   - Bemerkungen
 * - 3.
   - Junggeselle Friedrich Wilhelm Raulfing, [Sohn] des verstorbenen Albert Raulfing n. 13
-    in Bärenbusch hinlerlaßener
+    in Bärenbusch hinterlaßener
     Sohn und Anerbe Luth. Conf.
     und jetzt 23 Jahre alt
     geb. 13.7.88 gestr. 5.12.59
@@ -82,7 +82,7 @@ Page 49 portion
   - u. Kopuliert d. 10ten
     Maÿ
   - von dem zeitigen
-    Prädiger Stille
+    Prediger Stille
   - in Gegenwart
     der Beichentende
     des Küster
@@ -111,9 +111,9 @@ terms, see {ref}`petzen-hinterlassen-anerbe`.
     Albert Raulfing n. 13 in Bärenbusch. Luth. Conf.  and now 23 years old
     born 7/13/88 died 12/5/59
   - Maiden Marie Philippine Krückeberg daughter of Johann Heinrich Krückeberg on life estate
-    from.10 in Bärenbusch. Luth. Conf. and now 18 years old. **born. 1794 in Steinbergen**
+    from no. 10 in Bärenbusch. Luth. Conf. and now 18 years old. **born. 1794 in Steinbergen**
     died 14.2.66
-  - Were announced in the church at Petzen proclamiert d. 8th, 15thn 28th March
+  - Were announced in the church at Petzen on the 8th, 15th, 28th March
   - and married the 10th May
   - by the current pastor Stille
   - in presence of the Confessing

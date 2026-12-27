@@ -19,7 +19,7 @@
 
 ## Record
 
-The death of Heinrich Töns Werkmeister, October 17, 1801, {ref}`image 236 <PET-D-1798a>`, of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten,
+The death of Heinrich Töns Werkmeister, October 7, 1798, is on {ref}`image 236 <PET-D-1798a>`, of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".
 
 ## Burial Image

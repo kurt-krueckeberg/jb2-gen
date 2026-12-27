@@ -1,7 +1,7 @@
-# What is Nachträge?
+# What are Nachträge?
 
 In German archival practice, there is a general term for
-later-added notes to an ortiginal record of a ceremony: they are called
+later-added notes to an original record of a ceremony: they are called
 "Nachträge" (singular: Nachtrag), which translates to "addenda" or "later
 additions."
 
@@ -16,9 +16,9 @@ In the context of Kirchenbücher (church books), a Nachtrag might include:
 
 ## Example Marriage Record with Nachträge
 
-Below is excerpt from a Petzen 1812 marriage record. It shows the column for
+Below is an excerpt from a Petzen 1812 marriage record. It shows the column for
 the name of the bride, Marie Philippine Krückeberg. At the bottom, written
-in a smaller hand, is still the Nachträge (addendum):
+in a smaller hand, is the Nachtrag (addendum):
 
 - `geb[oren]. 1794 in Steinbergen` ("born in 1794 in Steinbergen")
 - `gest[orben] 14.2.66` ("died on February 14, 1866"). 
@@ -29,8 +29,8 @@ in a smaller hand, is still the Nachträge (addendum):
 ```
 ## Example Baptism Record with Nachträge
 
-This is excerpt from a Petzen 1792 baptism record for Philippine Caroline Christine Kruckeberg.
-Written in a smaller hand in the left margin is Nachträge that shows
+This is an excerpt from a Petzen 1792 baptism record for Philippine Caroline Christine Kruckeberg.
+Written in a smaller hand in the left margin are Nachträge that show
 then-future marriages and the date of her death:
 
 - `1 cop[uliert] 23.2.1812` ("First marriage February 2, 1812")

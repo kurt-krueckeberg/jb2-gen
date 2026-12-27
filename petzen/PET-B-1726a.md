@@ -1,9 +1,9 @@
-# 1726 Annna Maria Elisabeth Bleek[e] Baptism
+# 1726 Anna Maria Elisabeth Bleek[e] Baptism
 
 ## Record
 
-The baptism of Annna Maria Elisabeth Bleek[e] is on {ref}`image 132 <image136>`, right hand page, 5th entry from the top, of the "Verzeichnis der
-Getauften und Konfirmierten (Register of Baptism and Confirmed of the
+The baptism of Anna Maria Elisabeth Bleek[e] is on {ref}`image 136 <image136>`, right hand page, 5th entry from the top, of the "Verzeichnis der
+Getauften und Konfirmierten (Register of Baptisms and Confirmations of the
 Petzen Parish) 1641-1784".
 
 ## Baptism Image
@@ -27,7 +27,7 @@ The last **Ehefrau**--if that is the correct word is smeared and
 appears intended to come after: "Hans Herman Winsen"?
 ```
 
-Translationn
+Translation
 
 ```{div}
 :class: doc-text

@@ -9,7 +9,7 @@
   - Name or Place
   - Baptism Date
 * - **Father**
-  - Johann Heinrich Krückberg
+  - Johann Heinrich Krückeberg
   - 
 * - **Infant Daughter**
   - Ilse Margaretha Krückeberg
@@ -31,7 +31,7 @@
 ## Record
 
 The baptism of Ilse Margaretha Krückeberg is on {ref}`image 200, right page, first entry <PET-B-1759a>` from the
-"database with images (Register of Baptism and Confirmed of the Petzen Parish, 1641-1784)"
+"database with images (Register of Baptisms and Confirmations of the Petzen Parish, 1641-1784)"
 
 ```{figure} images/petzen-band1a-img200.jpg
 :class: image-override
@@ -42,8 +42,8 @@ The baptism of Ilse Margaretha Krückeberg is on {ref}`image 200, right page, fi
 ```{div}
 :class: doc-text
 d 16t Sept. Ilse Margaretha Krückebergs
-des Johann Henirch Krückebergs zu Bernbusch
-Tochter getauft. Gav. 3 Mädgens Wiese, Engelking, and [third name omitted in the original].
+des Johann Henrich Krückebergs zu Bernbusch
+Tochter getauft. Gav. 3 Mädgens Wiese, Engelking, und [third name omitted in the original].
 ```
 
 ## Translation

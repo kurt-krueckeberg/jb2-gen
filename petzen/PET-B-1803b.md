@@ -40,7 +40,7 @@
 
 ## Record
 
-The birth is  on {ref}`image 82 <PET-B-1803b>` pages 158 and 159 of the Petzen 
+The birth is on {ref}`image 82 <PET-B-1803b>` pages 158 and 159 of the Petzen 
 *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img82-entry23-158.jpg

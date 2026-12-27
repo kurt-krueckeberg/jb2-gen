@@ -64,8 +64,8 @@ Page 245:
 ```
 
 ```{important}
-The date following the name of the father, his address and religion is apparently **18.4.79** (March 18, 1879)
-This seems to be the date of his death, and it is likely prefixed with **ges** for *getstorben(deceased)*.
+The date following the name of the father, his address and religion is apparently **18.4.79** (April 18, 1779).
+This is the date of his [baptism](PET-B-1779b.md), and it is likely prefixed with **get** for *getauft* (baptized).
 ```
 
 ```{flat-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245
@@ -99,7 +99,7 @@ This seems to be the date of his death, and it is likely prefixed with **ges** f
   - ist geboren d.
     2ten Decbr. morgens
     5. Uhr in Bärenbusch
-  - u. wurde getaugt
+  - u. wurde getauft
     d. 6ten Decbr. in der
     Kirche zu Petzen
   - Carl Friedrich Gottlieb
@@ -112,7 +112,7 @@ This seems to be the date of his death, and it is likely prefixed with **ges** f
     auf n. 18
     in Bärenbusch
   - Marie Dorothee Deerbergs aus
-    n. 6 und Caroline Charolitte
+    n. 6 und Caroline Charlotte
     Sieckmeiern aus n. 4 in Evesen.
 * - 32
   - Ernst Heinrich Weiland
@@ -121,7 +121,7 @@ This seems to be the date of his death, and it is likely prefixed with **ges** f
   - ist geboren d. 15ten
     Decbr. Morgens 2 Uhr
     in Röcke
-  - u. wurde getaugt
+  - u. wurde getauft
     d. 20. Decbr. in der
     Kirche zu Petzen
   - Friedrich Wilhelm
@@ -181,7 +181,7 @@ This seems to be the date of his death, and it is likely prefixed with **ges** f
     at n. 18
     in Bärenbusch
   - Marie Dorothee Deerbergs from
-    n. 6 and Caroline Charolitte
+    n. 6 and Caroline Charlotte
     Sieckmeiern from n. 4 in Evesen.
 * - 32
   - Ernst Heinrich Weiland

@@ -2,7 +2,7 @@
 
 ## Record
 
-The Spetember 7, 1755, baptism record of Henrich Wilhelm Weiland is found on
+The September 7, 1755, baptism record of Henrich Wilhelm Weiland is found on
 [image 192](PET-B-1755c.md) of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img192.jpg

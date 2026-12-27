@@ -2,8 +2,8 @@
 
 ## Record
 
-The confirmation of Anna MAria Vahlsing is on
-{ref}`image 103 <PET-C-1716a>` of the Petzen *Verzeichnis der Getauften und
+The confirmation of Anna Maria Vahlsing is on
+{ref}`image 299 <PET-C-1716a>` of the Petzen *Verzeichnis der Getauften und
 Konfirmierten 1641-1784*. 
 
 ## Confirmation Image

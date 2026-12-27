@@ -29,7 +29,7 @@ The baptism of Friderich Wilhelm Weiland of Nordholz occurred 15 May, 1738, and 
 ```{div}
 :class: doc-text
 Dito Weiland von Nordholtz auf Ostermeiers Stäte ein
-Söhnl. tauffen laßen Friderich. Wilhelm gettatter
+Söhnl. tauffen laßen Friderich. Wilhelm gevatter
 Sanders Sohn von Behrenbusch, sein Bruder von N. und
 [einer über den Berg her?]
 ```

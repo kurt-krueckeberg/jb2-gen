@@ -14,7 +14,7 @@
   - Friderich Wilhelm Weiland
   - Evesen No. 20
   - Anna Maria Weiland
-  - Pezen 
+  - Nordholz No. 6
 ```
 
 ## Record

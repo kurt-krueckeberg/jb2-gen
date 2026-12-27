@@ -112,7 +112,7 @@ Page 49 portion:
     der Kopulation
   - der kopu
     lirende
-    Prädiger
+    Prediger
   - Kopulations
     Zeugen
   - Bemerkungen
@@ -120,7 +120,7 @@ Page 49 portion:
   - Junggeselle Friedrich Wil-
     helm Raulfing, [Sohn] des verstor-
     benen Albert Raulfing n. 13
-    in Bärenbusch hinlerlaßener
+    in Bärenbusch hinterlaßener
     Sohn und Anerbe Luth. Conf.
     und jetzt 23 Jahre alt
     geb. 13.7.88 gestr. 5.12.59
@@ -137,7 +137,7 @@ Page 49 portion:
   - u. Kopuliert d. 10ten
     Maÿ
   - von dem zeitigen
-    Prädiger Stille
+    Prediger Stille
   - in Gegenwart
     der Beichentende
     des Küster
@@ -155,7 +155,7 @@ terms, see {ref}`petzen-hinterlassen-anerbe`.
 
 * - No.
   - Name, Occupation, Religion,
-    Parents des Bräutigums
+    Parents des Bräutigams
   - Name, Religion
     Birthplace and Residence
     of the Bride
@@ -177,13 +177,13 @@ terms, see {ref}`petzen-hinterlassen-anerbe`.
   - Maiden Marie Phi- 
     lippine Krückeberg daughter of Johann Hein-
     rich Krückeberg on life estate
-    from.10 in Bären
+    from no. 10 in Bären
     busch. Luth. Conf. and now
     18 years old. born. 1794 in Steinbergen
     died 14.2.66
   - Were announced in the church at
-    Petzen proclamiert
-    d. 8th, 15thn 28th March
+    Petzen on the
+    8th, 15th, 28th March
   - and married the 10th
     May
   - by the current

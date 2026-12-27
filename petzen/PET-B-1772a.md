@@ -1,6 +1,6 @@
 # 1772 Ilsa Margaretha Weiland of Petzen Baptism
 
-## Family Relationship and and Other Facts
+## Family Relationship and Other Facts
 
 ```{flat-table} February 9, 1772, Baptism
 :header-rows: 1
@@ -39,7 +39,7 @@ of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 :class: doc-text
 d 9t Febr ist getauft Ilsa Margaretha Weilands des Johann Christian
 Weilands Einliegers in Peezen mit seiner Ehefrau Christina Ilsabei geb.
-Stedings erzeugtes Töchterlein. Die Gevattern waren Möllers Tocther aus
+Stedings erzeugtes Töchterlein. Die Gevattern waren Möllers Tochter aus
 Peezen und Stedings Tochter aus Berenbusch.
 ```
 
@@ -57,6 +57,6 @@ daughter from Petzen and Steding’s daughter from Berenbusch.
 (PET-B-1772a)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/5e94042032/>: 21 Aug.  2026),
-path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > Kirchenbü¼cher
+path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 235 of 322

@@ -19,7 +19,7 @@
 
 ## Record 
 
-This baptism of Christine Maria Weiland is on {ref}`image 46 <PET-B-1789a>` of the
+This baptism of Christine Maria Weiland is on {ref}`image 46 <PET-B-1789c>` of the
 Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img46-87.jpg
@@ -30,7 +30,7 @@ Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785
 
 ```{div}
 :class: doc-text
-19) d 24zen May: ist getauft Christina Maria Weilands
+19) d 24ten May: ist getauft Christina Maria Weilands
     des Johann Heinrich Weiland aus Evesen No 21
     mit seiner Ehefrau Catherine Elisabeth geb.
     Bornemans erzeugte Tochter. Gavatterin war Maria
@@ -41,7 +41,7 @@ Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785
 
 ```{div}
 :class: doc-text
-19) d 24th May: Christina Maria Weilands was baptized
+19) d 24th May: Christina Maria Weiland was baptized
     the begotten daughter of Johann Heinrich Weiland
     from Evesen No 21 and his wife Catherine Elisabeth
     born Bornemans. Godmother was Maria
@@ -50,7 +50,7 @@ Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785
 
 ## Citation
 
-(PET-B-1789b)=
+(PET-B-1789c)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, **Archion**
 ([<https://www.archion.de/p/ed0ebd924b/>](https://www.archion.de/p/ed0ebd924b/) : 22 September 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen

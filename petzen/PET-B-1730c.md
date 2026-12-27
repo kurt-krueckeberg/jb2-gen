@@ -14,7 +14,7 @@
   - Berenbusch
   - Ilse Maria Vahlsing\
     from Evesen 
-  - Margarthe Elisabet Weÿland 
+  - Margarethe Elisabet Weÿland 
   - Bleecke's oldest daughter
 ```
 
@@ -27,7 +27,7 @@
 
 ## Record
 
-The 7 February 1730 baptism of Margarthe Elisabet Weiland is found on
+The 7 February 1730 baptism of Margarethe Elisabet Weiland is found on
 {ref}`image 142 <PET-B-1730c>`, the left page, of the "Verzeichnis der
 Getauften und Konfirmierten 1641-1784".
 
@@ -44,7 +44,7 @@ Vahlsings auß Eversen in Unzucht erzeugtes Töchterl[ein]. Margaretha
 Elisabeth Gevt. Bleecke älteste Tochter
 ```
 
-## Transliteration
+## Translation
 
 ```{div}
 :class: doc-text

@@ -42,7 +42,7 @@ The January 13, 1782, baptism of Johanna Sophie Charlotte Krückeberg {ref}`imag
 
 ## Transliteration
 
-Transliteration of 1782 Baptsim of Johanna Sophie Charolotte Krückeberg
+Transliteration of 1782 Baptism of Johanna Sophie Charlotte Krückeberg
 
 ```{div}
 :class: doc-text
@@ -53,7 +53,7 @@ waren Johanna Sophie Margdelena Wilkeningen von der Hockers Aue u. Sophie Charlo
 
 :::{admonition} Meaning of **-aue** Suffix
 
-Thode’s German-Enlgish Genealogical Dictionary defines **-aue** as a suffix
+Thode’s German-English Genealogical Dictionary defines **-aue** as a suffix
 meaning **meadow**.  [dict.cc](https://www.dict.cc/?s=Aue) define **Aue**
 as a poetic, old regional word meaning: **meadow[piece of low ground near a
 river]**.
@@ -70,7 +70,7 @@ it appears as **au**, **Höckersau**.
 :class: doc-text
 
 1781,1782      Baptisms
-2) on Jan 13th [of 1782] Johanna Sophie Charlotte Krückenberg was baptized, the begotten daughter of
+2) on Jan 13th [of 1782] Johanna Sophie Charlotte Krückeberg was baptized, the begotten daughter of
 Johann Heinrich Krückeberg, by his wife Anna Maria Elisabeth born Schäkel. The godmothers were Johanna
 Sophie Margdelena Wilkening from the Hockers Aue and Sophie Charlotte Rösener from Petzen.
 ```

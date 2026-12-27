@@ -33,11 +33,11 @@
 
 ## Record
 
-The 29 Aug 1760 baptism record for Hans Heinrich Wilharm is on
-{ref}`image 202 <PET-M-1760b>` of the Petzen Kirchenbuch volume " Verzeichnis
+The 27 Aug 1760 baptism record for Hans Heinrich Wilharm is on
+{ref}`image 202 <PET-M-1760b>` of the Petzen Kirchenbuch volume "Verzeichnis
 der Getauften und Konfirmierten 1641-1784".
 
-## Images of Marriage Record
+## Image of Baptism Record
 
 ```{figure} images/petzen-band1a-img202.jpg
 :class: image-override
@@ -76,6 +76,6 @@ Died: 2 May 1843.
 with images, *Archion* (<https://www.archion.de/p/544eb615a5/> : 12 January
 2025), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 202
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 202
 of 322
 

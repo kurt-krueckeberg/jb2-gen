@@ -10,7 +10,7 @@
   - Child
   - Residence
 * - Jobst Heinrich Krückeberg
-  - Christine Phlippine Lenore Tegtmeier
+  - Christine Philippine Lenore Tegtmeier
   - Johann Heinrich Krückeberg
   - No. 10 Bärenbusch
 ```
@@ -37,11 +37,11 @@
   - Religion
 * - Jobst Heinrich Krückeberg
   - No. 10 Bärenbusch
-  - Schoemaker Guild Master
+  - Shoemaker Guild Master
   - Lutheran
 ```
 
-```{list-table} Mother Christine Phlippine Lenore Tegtmeier Facts
+```{list-table} Mother Christine Philippine Lenore Tegtmeier Facts
 :header-rows: 1
 
 * - Name
@@ -167,7 +167,7 @@ Pages 176-177 Header
   - Jobst Heinrich Krückeberg, aus, Nr. 10 in Bärenbusch, Luthr. Confession Schuster Amtsmeister
   - Christine Philippine Leonore geb. Tegtmeiern  aus Meinsen, Lutheraner Confession
   - No. 10. in Bärenbusch
-  - Carl Friedrich Gottlieb Krückeberg Einlieger in Bärenbush C Friedrich Tegtmeier aus Meinsen
+  - Carl Friedrich Gottlieb Krückeberg Einlieger in Bärenbusch C Friedrich Tegtmeier aus Meinsen
 ```
 
 ```{list-table} 176 Baptisms in the Petzen Parish in the year 1806 177
@@ -194,10 +194,10 @@ Pages 176-177 Header
   - the 4th child and first son of the first marriage
   - born the 12th Aug. in Bärenbusch. Afternoon at 4 o’clock
   - was baptized the 17th Aug. in the Petzen church
-  - Jobst Heinrich Krückeberg, from N. 10 in Bärenbusch, Luthr. Confession, Schoemaker Guild Master
+  - Jobst Heinrich Krückeberg, from N. 10 in Bärenbusch, Luthr. Confession, Shoemaker Guild Master
   - Christine Philippine Leonore born Tegtmeiern from Meinsen, of the Lutheran Confession
-  - Nov. 10. in Bärenbusch
-  - Carl Friedrich Gottlieb Krückeberg farm laborer in Bärenbush C Friedrich Tegtmeier from Meinsen
+  - No. 10 in Bärenbusch
+  - Carl Friedrich Gottlieb Krückeberg farm laborer in Bärenbusch C Friedrich Tegtmeier from Meinsen
 ```
 
 ## Citation

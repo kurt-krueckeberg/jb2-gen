@@ -1,4 +1,4 @@
-# 1725 Anna Elisabeth nee Becker Valhsing Buried
+# 1725 Anna Elisabeth nee Becker Vahlsing Buried
 
 ## Family Relationship and Other Facts
 
@@ -8,15 +8,15 @@
 * - Decedent
   - Husband
   - Occupation
-* - Anna Elisabeth neé Becker
+* - Anna Elisabeth née Becker
   - Henrich Vahlsing
   - Shepherd at Höckersau
 ```
 
 ## Record
 
-The April 11, 1725, burial of the wife of Henrich Valhsing, shepherd at Häckersau, was bureid. The burial
-is on  {ref}`image 141 <PET-D-1725b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The April 11, 1725, burial of the wife of Henrich Vahlsing, shepherd at Höckersau,
+is on {ref}`image 141 <PET-D-1725b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img141-anna-elisabeth-vahlsing-burial.jpg
 :class: image-override

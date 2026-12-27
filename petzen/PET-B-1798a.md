@@ -11,7 +11,7 @@
   - Residence
   - Birthdate
   - Baptism Date
-* - Anne Chritine Eleonore
+* - Anne Christine Eleonore
   - Jobst Heinrich Krückeberg
   - Anne Christine Philippine Eleonore Tegtmeÿer
   - No. 10 Bärenbusch
@@ -23,16 +23,16 @@
 :header-rows: 1
 
 * - Name
-  - Village and House #er
+  - Village and House No.
 * - Ilse Margarethe Weiland
   - No. 1 Bärenbusch
 * - Elisabeth Aldag
   - No. 1 Evesen
-* - Katharine Margharethe Kuhlmann
+* - Katharine Margarethe Kuhlmann
   - No. 3 Evesen
 ```
 
-## Anne Chritine Eleonore Krückeberg
+## Anne Christine Eleonore Krückeberg
 
 The birth is recorded on {ref}`image 70 on Archion <PET-B-1798a>`, entry 12,
 of the Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und
@@ -64,7 +64,7 @@ page 135 entry 12
   - Namen des Kindes
   - Namen des Vaters
   - Haus No.
-  - Orstschaft
+  - Ortschaft
   - Namen der Mutter
   - geb.
     Januar

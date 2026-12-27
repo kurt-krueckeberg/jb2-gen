@@ -36,7 +36,7 @@ der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 19t Aug. Jobst Henrich Weiland des Jobt Henrich Weilands Sohn zu
+d 19t Aug. Jobst Henrich Weiland des Jobst Henrich Weilands Sohn zu
 Bernbusch getauft. Gevatt. Jobst Henrich Bruns daselbst.
 ```
 
@@ -56,5 +56,5 @@ Bernbusch.
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/024b09d60f/>: 18 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 202 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 202 of 322
 

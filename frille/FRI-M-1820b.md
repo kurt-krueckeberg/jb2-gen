@@ -21,7 +21,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
 * - Nro.
   - Vor- und Zunamen
     des
-    Bräutigum.
+    Bräutigam.
   - Stand
     und Wohnort des Vaters
   - Alter des Bräuti-

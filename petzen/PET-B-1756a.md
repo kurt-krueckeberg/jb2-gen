@@ -2,7 +2,7 @@
 
 ## Record
 
-The Februar 15, 1756, baptism record of HenrichLudowig Wilhelm Weiland is found on
+The February 15, 1756, baptism record of Henrich Ludowig Weiland is found on
 [image 193](PET-B-1756a.md) of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img193.jpg
@@ -13,7 +13,7 @@ The Februar 15, 1756, baptism record of HenrichLudowig Wilhelm Weiland is found 
 
 ```{div}
 :class: doc-text
-d 15t Febr. Henrich Ludowig Weiland des Schneiders Ludowig Wieland Sohn zu
+d 15t Febr. Henrich Ludowig Weiland des Schneiders Ludowig Weiland Sohn zu
 Evesen getauft: Gev. Kuhlman zu Evesen.
 ```
 
@@ -21,7 +21,7 @@ Evesen getauft: Gev. Kuhlman zu Evesen.
 
 ```{div}
 :class: doc-text
-On February 15{sup}`th`, Henrich Ludowig, the son of Henrich Ludowig tailor
+On February 15{sup}`th`, Henrich Ludowig, the son of the tailor Ludowig Weiland
 in Evesen, was baptized. Sponsor: Kuhlman at Evesen.
 ```
 

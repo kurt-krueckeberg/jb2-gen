@@ -25,7 +25,7 @@ are included:
     * [Weiland](../petzen/weiland.md)
     * [Werkmeister](../petzen/werkmeister.md)
     * [Wilharm](../petzen/wilharm.md)
-* - Söst
+* - Wallensen
   - * [Heinrich Friedrich August Krückeberg](../wallensen/WAL-B-1822a.md) (one record)
 * - Wiedensahl
   - * [Heinrich Arends Vahlsing Baptism](../wiedensahl/WIED-B-1670a.md)

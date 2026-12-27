@@ -23,7 +23,7 @@ laßen Anna Catharina Gevattnen d Mutter [hies.] von Meissen
 ```{div}
 :class: doc-text
 21 dito[meaning: October] Möller village official in [N./H.] a newborn
-little daugher was baptized [named] Anna Catharina Baptismal sponsor the
+little daughter was baptized [named] Anna Catharina Baptismal sponsor the
 mother [recently?] from Meissen
 ```
 

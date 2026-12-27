@@ -40,8 +40,8 @@ der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 28t Sept. Chrsitina Maria Weilands des Harm Henrich Weiland zu Evesen
-Tocher getauft. Gev Kuhlmans Busche[s?] Deerbergs und Johan Stedings jun.
+d 28t Sept. Christina Maria Weilands des Harm Henrich Weiland zu Evesen
+Tochter getauft. Gev Kuhlmans Busche[s?] Deerbergs und Johan Stedings jun.
 Frauen.
 ```
 
@@ -61,5 +61,5 @@ Busche, Deerberg and Johan Steding junior.
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/0f280e746d/> 18 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 202 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 202 of 322
 

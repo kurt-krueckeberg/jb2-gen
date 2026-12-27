@@ -33,7 +33,7 @@
 
 ## Record
 
-The September 19, 1773, baptism record of for appears on {ref}`image 239 <PET-B-1773b>` of the Petzen *Verzeichnis der Getauften und Konfirmierten
+The September 19, 1773, baptism record of Heinrich Tönies Friderich Wilhelm Weiland appears on {ref}`image 239 <PET-B-1773b>` of the Petzen *Verzeichnis der Getauften und Konfirmierten
 1641-1784*.
 
 ```{figure} images/petzen-band1a-img239-weiland.jpg

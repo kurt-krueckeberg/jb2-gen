@@ -1,7 +1,7 @@
 # 1706 Ilse Maria Vahlsing Baptism
 
 The father's name of Vahlsing does not appear in the record. Instead the father's
-identity is given as **das Schäfer auf der Höckersau** ("the sheperd at the Höckersau").
+identity is given as **das Schäfer auf der Höckersau** ("the shepherd at the Höckersau").
 
 ## Record
 

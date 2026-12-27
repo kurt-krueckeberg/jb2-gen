@@ -1,10 +1,10 @@
 # 1822 Philippine Louise Eleonore Krückeberg Marriage
 
-On 12 March 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Heinrich Krückeberg, married widower Johann Heinrich Klöpper.
+On 12 May 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Heinrich Krückeberg, married widower Friedrich Wilhelm Drifftmeier.
 
 ## Family Relationship and Other Facts
 
-```{list-table} 12 May 1822 Marraige
+```{list-table} 12 May 1822 Marriage
 :header-rows: 1
 
 * - 
@@ -89,7 +89,7 @@ Pages 722 and 723 header
 ```{div}
 :class: doc-text
 
-722                Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)             im Jahr Iin the year) 1822                      723
+722                Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)             im Jahr (in the year) 1822                      723
 ```
 
 ```{list-table} Marriage entry No. 6.
@@ -100,7 +100,7 @@ Pages 722 and 723 header
   - Name, Religion Geburt u. Wohnort der Braut
   - Zeit u. Ort + der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 6.
@@ -130,7 +130,7 @@ people and too little land to go around.
 :header-rows: 1
 
 * - No.
-  - Name, Occupation, Religion, Parents des Bräutigums
+  - Name, Occupation, Religion, Parents des Bräutigams
   - Name, Religion Birth place and Residence of the Bride
   - Time and Place of the Proclamation
   - Time and Place of the Marriage
@@ -153,5 +153,5 @@ people and too little land to go around.
 
 "Archion Protestant Kirchenbücher Portal", database with images,
 (<http://www.archion.de/p/de1fdbc46c/> : 26 October 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen
- Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 3487 of 357
+ Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 348 of 357
 

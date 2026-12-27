@@ -11,24 +11,24 @@
   - Mother
   - Sponsor
 * - Johann Heinrich Weiland
-  - day laborer in Peezen (Petzen)
   - Jobst Heinrich Weiland
+  - day laborer in Peezen (Petzen)
   - Sophie Dorothee Möller
-  - Christine Eleonore, widow of the late cobbler Rinne in Peezen (Petzen)
+  - Johann Friederich Altmeyer, steward on farm no. 2
 ```
 
 ```{list-table} Other facts
 :header-rows: 1
 
 * - Fact
-* - Johann Heinrich Weiland is the twin brother of [Christine Eleonora Weiland](PET-B-1789c.md).
+* - Johann Heinrich Weiland is the twin brother of [Christine Eleonora Weiland](PET-B-1789b.md).
 * - The twins were conceived out of wedlock
 ```
 
 ## Record
 
-The baptism of Johann Heinrich Weiland, on 20 September 1789, is on
-{ref}`image 45 <PET-B-1789a>`, the right page, entry #67.
+The baptism of Johann Heinrich Weiland, on 20 February 1789, is on
+{ref}`image 45 <PET-B-1789a>`, the right page, entry #6.
 
 ```{figure} images/petzen-band2-img45-85.jpg
 :class: image-override

@@ -2,7 +2,7 @@
 
 ## Record
 
-The death of Carl Fridirch Bleecke occurred on 1 January 1800. It is {ref}`image 331, page 219 of the listing of deaths <FRI-D-1800a>`.
+The death of Carl Fridrich Bleecke occurred on 1 January 1800. It is {ref}`image 331, page 219 of the listing of deaths <FRI-D-1800a>`.
 
 ```{figure} images/frille-band2-img331.jpg
 :class: image-override
@@ -21,10 +21,10 @@ member lived. For why the parish noted this, and a map of the border, see
 {ref}`state-abbreviations`.
 
 ```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
+The parish of Frille had members from two different states, Preußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
-Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
+Each numbered entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
 written immediately below the entry number to denote the state of subject of the record.
 ```
 
@@ -32,7 +32,7 @@ written immediately below the entry number to denote the state of subject of the
 
 ```{record}
 1)   On January 1st 1800 Carl Fridrich Bleecke
-Pr.  schoolmaster in Letelen, died from consumption, at age 60 married
+Pr.  schoolmaster in Leteln, died from consumption, at age 60 married
 ```
 
 ## Citation

@@ -28,4 +28,4 @@ Jobst Heinrich Weiland____Berembusch
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/e88a5aaef1/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 317 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 317 of 322

@@ -7,7 +7,7 @@
 
 * - Baptism Date
   - Residence/Locality
-  - Godmother
+  - Godfather
 * - 27 April 1740
   - Evesen
   - Gerd Henrich Bormann of Peetzen
@@ -49,4 +49,4 @@ Petzen.
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/61161ab79e/> : 13 Aug. 2026),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche
-Schaumburg-Lippe > Petzen > Verzeichnis der Getauften und Konfirmierten, 1641-1784 > Image 159 of 322, bottom enty on the right-hand page.
+Schaumburg-Lippe > Petzen > Verzeichnis der Getauften und Konfirmierten, 1641-1784 > Image 159 of 322, bottom entry on the right-hand page.

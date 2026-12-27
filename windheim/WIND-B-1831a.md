@@ -16,7 +16,7 @@ Trauungen 1837-1838 Band 4*, image 156 of 480.
 :class: image-override
 ```
 
-The translitration of old German script into contemporary latin-based German is below.
+The transliteration of old German script into contemporary latin-based German is below.
 
 ```{list-table} Baptism Entry No. 128
 
@@ -98,7 +98,7 @@ The translitration of old German script into contemporary latin-based German is 
   - How long
     the Parents
     married?
-  - Baptism Sponsers[godparents]
+  - Baptism Sponsors[godparents]
     [uncertain] of the
     child born
   - Sex und Family

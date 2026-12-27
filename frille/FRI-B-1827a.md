@@ -11,7 +11,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/ar
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1827**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1827**.
 
 Translation of page header: **Births and Baptisms in the year 1827**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptisms in the year 1827**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -48,7 +48,7 @@ Translation of page header: **Births and Baptisms in the year 1827**.
   - Christine Luise
     Bleeke.
   - Neunzehnten (19) Decbr.
-    Abenbds fünf (5) Uhr
+    Abends fünf (5) Uhr
     zu Leeteln
   - ehelich
   - Christian Friederich

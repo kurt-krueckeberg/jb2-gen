@@ -1,6 +1,6 @@
 # 1742 Anna Dorothea Elisabeth Krückeberg of Behrenbusch Burial
 
-Dorothea Elisabeth Krückeberg was [baptized on 29 Janaury 1736](PET-B-1736a.md), which is six years,
+Dorothea Elisabeth Krückeberg was [baptized on 29 January 1736](PET-B-1736a.md), which is six years,
 44 weeks and six days from the 9 December 1742 burial date for Anna Dorothea Elisabeth Krückeberg.
 
 ## Record
@@ -24,7 +24,7 @@ December d 9t Johann Krückeberg von Behrenbusch ein Tochter Anna Dorothea Elisa
 
 ```{div}
 :class: doc-text
-On December 9, Ann Dorothea Krückeberg, daughter of Johann Krückeberg of Behrenbusch was buried age 6 and 44 weeks.
+On December 9, Anna Dorothea Elisabeth Krückeberg, daughter of Johann Krückeberg of Behrenbusch was buried age 6 years and 44 weeks.
 ```
 
 ## Citation

@@ -58,7 +58,7 @@ Translation
 ```{div}
 :class: doc-text
 
-the 21st October the shepard Henirch Vahlsing from Evesen married Anna
+the 21st October the shepherd Henrich Vahlsing from Evesen married Anna
 Margaretha Bruns from Evesen.
 ```
 

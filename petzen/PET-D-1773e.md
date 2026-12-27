@@ -1,8 +1,8 @@
-# 1773 Johann Tönnies Friderih Weiland of  Burial
+# 1773 Johann Tönnies Friderich Weiland of Evesen No. 20 Burial
 
 ## Record
 
-The 12 November 1773 burial of Johann Tönnies Friderih Weiland from  is on {ref}`image 210 <PET-D-1773e>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 12 November 1773 burial of Johann Tönnies Friderich Weiland from Evesen No. 20 is on {ref}`image 210 <PET-D-1773e>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img210-weiland2.png
 :class: image-override

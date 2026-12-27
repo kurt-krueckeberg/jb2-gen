@@ -11,7 +11,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 Transliteration of page header: **Aufgebotene und Getraute (die bei einer Kirche bloß aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1826.**
 
-Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
+Translation of page header: **Proclaimed (banns) and Married in the year 1826**.
 
 ```{list-table} Transliteration of 1826 Marriage of Christian Friedrich Bleeke to Luise Leonore Krückeberg
 :header-rows: 1
@@ -19,7 +19,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
 * - Nro.
   - Vor- und Zunamen
     des
-    Bräutigum.
+    Bräutigam.
   - Stand
     und Wohnort des Vaters
   - Alter des Bräuti-
@@ -104,12 +104,12 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
   - Christian Friederich Bleeke, Einlieger in Leeteln
   - Christian Friederich Bleeke Colon No. 1[3] in Leeteln
   - 25 years
-  - verbally
+  - of age
   - unmarried
   - Luise Eleonore Krückeberg
   - Jobst Heinrich Krückeberg Colon No. 10 in Bärenbusch
   - 30 years
-  - verbaly
+  - of age
   - unmarried
   - twenty six (26) Nov.
   - v. z. Pr. Schütz

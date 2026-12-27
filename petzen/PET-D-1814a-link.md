@@ -3,14 +3,14 @@
 ## Record
 
 Ilse Marie Werkmeister, geb. Möller, was the mother-in-law of Carl Friedrich
-Gottlieb Krückeberg, who married her daugher, Philippine Eleonore
+Gottlieb Krückeberg, who married her daughter, Philippine Eleonore
 Werkmeister, on [13 March 1803](PET-M-1803a.md).
 
 Her husband Heinrich Tönnis Werkmeister [died on 7
 October 1798](PET-D-1798a.md) at no. 11 Evesen age 59. He was a Leibzüchter. She died at
 age 73 as a Leibzüchterin at n. 11 Evesen.
 
-The death of Ilse Marie Wermeister, geb. Möller, on 26 January 1814, is
+The death of Ilse Marie Werkmeister, geb. Möller, on 26 January 1814, is
 found on {ref}`image 285 <PET-D-1814a-link>` of the [Archion](https://archion.de)
 images of the Petzen Kirchenbuch volume "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827".
@@ -23,19 +23,19 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Transliteration and Translation
 
-```{list-table} 26 January 1814 Death and 31 Jnanuary Burial
+```{list-table} 26 January 1814 Death and 31 January Burial
 :header-rows: 1
 
 * - Zahl
-  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Vestorbene
+  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Verstorbene
   - Zeit u. Ort des Todes u. des Begräbnises
   - Ursaches Todes
   - Alter
   - Ledig oder verheÿrathet
-  - Hinterbliebende
-  - Bemerkerungen
+  - Hinterbliebene
+  - Bemerkungen
 * - 4.
-  - Ilse Marie Werkmeistern geb Möllern, Leibzuchterin auf n. 11 in Evesen
+  - Ilse Marie Werkmeistern geb Möllern, Leibzüchterin auf n. 11 in Evesen
     Luth. Conf.
   - starb d. 26 Abends 8½ Uhr in Evesen und wurde begraben d 31.t Jan in
     Petzen
@@ -49,7 +49,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 **Ilse** is a shortened form of Ilsabey, a regional form of Elisabeth. For more on these names,
 see {ref}`petzen-ilsabey`.
 
-```{list-table} 26 January 1814 Death and 31 Jnanuary Burial
+```{list-table} 26 January 1814 Death and 31 January Burial
 :header-rows: 1
 
 * - Num.
@@ -61,14 +61,14 @@ see {ref}`petzen-ilsabey`.
   - Survivors
   - Remarks
 * - 4.
-  - Ilse Marie Werkmeistern geb. Möllern, Leibzuchterin at n. 11 in Evesen
+  - Ilse Marie Werkmeistern geb. Möllern, Leibzüchterin at n. 11 in Evesen
     Luth. Conf.
-  - died 26th Abends 8:30 p.m. in Evesen and buried 31 Jan. in
+  - died 26th Jan. 8:30 p.m. in Evesen and buried 31 Jan. in
     Petzen
   - shortness of breath
   - age 73
   - widow
-  - surivors: 3 married daughters
+  - survivors: 3 married daughters
   - 
 ```
 

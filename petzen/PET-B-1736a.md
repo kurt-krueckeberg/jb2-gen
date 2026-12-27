@@ -77,5 +77,5 @@ assume they are abbreviations for Berenbusch.
 2025), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten, 1641-1784 > Image 152 of 322,
-third enty from the top of the right-hand page.
+third entry from the top of the right-hand page.
 

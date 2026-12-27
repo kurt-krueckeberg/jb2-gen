@@ -12,7 +12,7 @@ The 10 November 1741 burial of Henrich Wilhelm Weiland from Behrenbusch is on {r
 
 ```{div}
 :class: doc-text
-Dito d 10t Weiland von Behrnbuschein Sohn Henrich Wilehlm æt. 4 beerdig laßen 
+Dito d 10t Weiland von Behrnbuschein Sohn Henrich Wilhelm æt. 4 beerdig laßen 
 ```
 
 

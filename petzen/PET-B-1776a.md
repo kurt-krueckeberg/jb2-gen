@@ -36,7 +36,7 @@
 
 ## Record
 
-The November 10, 1777, baptism of Johann Heinrich Weiland is on {ref}`image 251 <PET-B-1776a>` of the Petzen
+The November 10, 1776, baptism of Johann Heinrich Weiland is on {ref}`image 251 <PET-B-1776a>` of the Petzen
 *Verzeichnis der Getaufte und Konfirmirte, 1641-1784*.
 
 ```{figure} images/petzen-band1a-img251-weiland.jpg

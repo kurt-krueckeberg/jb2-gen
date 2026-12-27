@@ -3,7 +3,7 @@
 ## Record
 
 The 16 November 1727 burial record for Hanß Henrich Weÿland is
-of {ref}`image 143 <PET-D-1727a>` of the Petzen Kirchenbuch "Verzeichnis der
+on {ref}`image 143 <PET-D-1727a>` of the Petzen Kirchenbuch "Verzeichnis der
 Getrauten und Gestorbenen 1641-1784". 
 
 ```{figure} images/petzen-band1b-img143.jpg
@@ -26,7 +26,7 @@ The word also occurs in the 1761 marriage record of
 
 ```{div}
 :class: doc-text
-17. On 16 November, Hans Heinrich Weiland, near the sand pit [or ahllow], was buried.
+17. On 16 November, Hans Heinrich Weiland, near the sand pit [or hollow], was buried.
 ```
 
 ## Citation

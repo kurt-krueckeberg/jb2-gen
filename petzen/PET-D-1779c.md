@@ -1,8 +1,8 @@
-# 1779 Johanna Sophia Weiland of no residence given Burial
+# 1779 Johanna Sophia Weiland Burial
 
 ## Record
 
-The 18 February 1779 burial of Johanna Sophia Weiland from no residence given is on {ref}`image 223 <PET-D-1779c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 18 February 1779 burial of Johanna Sophia Weiland is on {ref}`image 223 <PET-D-1779c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img223-weiland1.png
 :class: image-override

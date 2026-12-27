@@ -1,8 +1,8 @@
-# 1736 Weiland of no residenece given Confirmation
+# 1736 Weiland of no residence given Confirmation
 
 ## Record
 
-The 1736 confirmation of Weiland from no residenece given is on {ref}`image 301 <PET-C-1736a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1736 confirmation of Weiland from no residence given is on {ref}`image 301 <PET-C-1736a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 
 
@@ -28,4 +28,4 @@ Weiland
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/cc8d263b27/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 301 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 301 of 322

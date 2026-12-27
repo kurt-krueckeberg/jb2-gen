@@ -26,7 +26,7 @@
 ```
 
 ```{important}
-While the mother’s name is not given on the baptism record, we know that on on 29 Sep. 1758, Ilse Margarethe
+While the mother’s name is not given on the baptism record, we know that on 29 Jan. 1758, Ilse Margarethe
 Rösener from Evesen [married](PET-M-1758a.md) Johann Heinrich Krückeberg from Berenbusch. 
 The baptismal sponsor is also a **Rösener**.
 ```

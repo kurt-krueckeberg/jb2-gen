@@ -19,7 +19,7 @@ Weiland  N
 
 ```{div}
 :class: doc-text
-Weiland, Norholz
+Weiland, Nordholz
 ```
 
 ## Citation
@@ -28,4 +28,4 @@ Weiland, Norholz
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/cc8d263b27/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 301 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 301 of 322

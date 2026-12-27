@@ -60,13 +60,13 @@ Page 513 entry 8
   - Ursache des Totes
   - Alter
   - Ledig oder verheÿrathet
-  - Hinterbliebende
+  - Hinterbliebene
   - [untitled]
 * - 8
   - Joh: Hen: Krickeberg colon: n 19 in Evesen, Sohn des Joh Hen Kruckeberg in Berenb: n 10 u. der Christine Rösener aus Evesen [verh?] Kruckeb[erg]
   - d 18ten März gestorb[en], begrab[en]: d 21ten
   - blutsturz
-  - 38 Jarhe
+  - 38 Jahre
   - verheÿrathet
   - Eine Wittwe u. 3 Kinder
   - Er war ein stiller treuer fleißiger [Mann] ein recht nützliches Mitglied der Gemeinde

@@ -2,8 +2,8 @@
 
 ## Record
 
-The baptism of  is on [image 117](PET-B-1710a.md), left-hand
-page, 3nd entry from the top, of the Petzen "Verzeichnis der Getauften
+The baptism of Johann Wilhelm Weÿland is on [image 118](PET-B-1710b.md), left-hand
+page, 3rd entry from the top, of the Petzen "Verzeichnis der Getauften
 und Konfirmierten 1641-1784".
 
 ```{figure} images/petzen-band1a-img118.jpg
@@ -13,7 +13,7 @@ und Konfirmierten 1641-1784".
 ## Transliteration
 
 ```{note}
-It is unclear what preciesly what  **"no."** stand for, but it evidently names the
+It is unclear what precisely **"no."** stands for, but it evidently names the
 apprentice as being **"Johann Georg Dahm"**.
 ```
 

@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1826**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1826**.
 
-Translation of page header: **Birth and Baptims in 1826**.
+Translation of page header: **Birth and Baptism in 1826**.
 
 ```{list-table} Transliteration of Marie Christine Bleeke 1826 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Birth and Baptims in 1826**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

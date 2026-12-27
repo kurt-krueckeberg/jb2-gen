@@ -1,8 +1,8 @@
-# 1650 Wölcken Weÿlandt of not specified Burial
+# 1650 Wölcken Weÿlandt Burial
 
 ## Record
 
-The 24 January 1650 burial of Wölkken Weÿlandt from not specified is on {ref}`image 73 <PET-D-1650a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 24 January 1650 burial of Wölcken Weÿlandt is on {ref}`image 73 <PET-D-1650a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img73-weiland.jpg
 :class: image-override

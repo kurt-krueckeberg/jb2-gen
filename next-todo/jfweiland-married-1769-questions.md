@@ -1,4 +1,4 @@
-# When was Johann Fridrich Weiland who Married in 1769 Bor nad Confirmed?
+# When was Johann Fridrich Weiland, who Married in 1769, Born and Confirmed?
 
 Question: Where and when was he baptized and confirmed.
 

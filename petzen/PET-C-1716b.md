@@ -28,4 +28,4 @@ Jobst Henrich Weÿland of Berenbusch____14
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/cff80d274e/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 299 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 299 of 322

@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1830**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1830**.
 
-Translation of page header: **Births and Baptims in 1830**.
+Translation of page header: **Births and Baptism in 1830**.
 
 ```{list-table} Transliteration of Johann Hartweg Gottlieb Leberecht Bleeke 1830 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1830**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -63,7 +63,7 @@ Translation of page header: **Births and Baptims in 1830**.
     Wehmeÿer Schul[ehrer?] in Leeteln
 ```
 
-```{list-table} Translation of Johann Hartweg Gottlieb Leberecht Bleeke 1830 Birt
+```{list-table} Translation of Johann Hartweg Gottlieb Leberecht Bleeke 1830 Birth
 :header-rows: 1
 
 * - Num.
@@ -81,16 +81,13 @@ Translation of page header: **Births and Baptims in 1830**.
   - Neunzehnten (9t) Decbr.
     Abds neun (9) Uhr
     in Leeteln
-  - Ehelich
-  - Carl Friederich Blee-
-    ke Colon of No. 13 in
-    Leeteln
-  - Marie Luise geb.
-    Niemann aus Todtenhausen
+  - legitimate
+  - Carl Friederich Bleeke, Colon of No. 13 in Leeteln
+  - Marie Luise née Niemann from Todtenhausen
   - Leeteln
-  - Neunzehnten (19) Decbr
+  - nineteenth (19) December
   - Schütz
-  - Johann Hartwig Wehmeÿer Schul[lehrer] in Leeteln
+  - Johann Hartwig Wehmeÿer, schoolteacher in Leeteln
 ```
 
 ## Citation

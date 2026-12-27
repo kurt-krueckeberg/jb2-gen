@@ -19,7 +19,7 @@
 :header-rows: 1
 
 * - Name
-* - Wife of Wilehm ??
+* - Wife of Wilhelm ??
 ```
 
 ## Record
@@ -40,7 +40,7 @@ d. 15t Martÿ ist Seel. Henrich Vahlsings auß
 Wilhelm Waltenraden Ehefrau
 ```
 
-## Translatation
+## Translation
 
 ```{div}
 :class: doc-text

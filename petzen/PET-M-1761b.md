@@ -24,8 +24,8 @@
 ## Record
 
 The June 28, 1761, marriage of Friedrich Wilhelm Weiland to Anna Ilsabei
-Deierberg on {ref}`image 52 <PET-M-1761b>`, the bottom of theright-hand page, of the
-Petzen " Verzeichnis der Getrauten und Gestorbenen 1641-1784".
+Deierberg is on {ref}`image 52 <PET-M-1761b>`, the bottom of the right-hand page, of the
+Petzen "Verzeichnis der Getrauten und Gestorbenen 1641-1784".
 
 ```{figure} images/petzen-band1b-img52-weiland.jpg
 :class: image-override
@@ -43,11 +43,11 @@ aus Ephesen [Evesen]
 The word also occurs in the
 [1727 burial record for Hans Henrich Weÿland](PET-D-1727a.md).
 
-Translation
+## Translation
 
 ```{div}
 :class: doc-text
-the 28{sup}`th` June Friedrich Wilhelm Weiland from Ephesen (Evesen) by the sand hallow[pit] with Anna
+the 28{sup}`th` June Friedrich Wilhelm Weiland from Ephesen (Evesen) by the sand hollow [pit] with Anna
 Ilsabei Deierbergs from Ephesen (Evesen)
 ```
 

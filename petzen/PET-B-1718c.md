@@ -8,19 +8,19 @@
   - Likely Father
 * - Hanß Henrich Weÿlandt 
   - Berenbusch 
-  - Hans Henrig/Henirch Weiland
+  - Hans Henrig/Henrich Weiland
 ```
 
-### Determing the Likely Father
+### Determining the Likely Father
 
-The May 1, 1718, baptism record for Hanß Henirch Weÿlandt of Berenbusch tells us his father was already deceased.
-We know that on February 13, 1718, that a Hanß Henrich Weÿland of Bernebusch was
+The May 1, 1718, baptism record for Hanß Henrich Weÿlandt of Berenbusch tells us his father was already deceased.
+We know that on February 13, 1718, that a Hanß Henrich Weÿland of Berenbusch was
 [buried](PET-D-1718a.md) at age 37 years and six weeks. 
 
 Prior to March 1, 1700, Schaumburg-Lippe and the Protestant Imperial Estates of the Holy Roman Empire
 used the Julian calendar. They switched to the Gregorian calendar in 1700.
 
-To calculate when the Hanß Henrich Weÿland of Bernebusch, who died February 13, 1718, at age **37 years and 6
+To calculate when the Hanß Henrich Weÿland of Berenbusch, who died February 13, 1718, at age **37 years and 6
 weeks**, was born/baptized, we convert his burial date to a Julian date and then subtract his age at death:
 
 In 1718: **13 February Gregorian = 2 February Julian.**
@@ -59,7 +59,7 @@ Petzen.
 
 ## Citation
 
-(PET-B-1718d)=
+(PET-B-1718c)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/50d39f6003/> : 10 August

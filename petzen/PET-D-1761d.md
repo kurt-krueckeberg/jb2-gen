@@ -1,8 +1,8 @@
-# 1761 Anna Sophia Christina Weiland of  Burial
+# 1761 Anna Sophia Christina Weiland of Evesen Burial
 
 ## Record
 
-The 25 October 1761 burial of Anna Sophia Christina Weiland from  is on {ref}`image 186 <PET-D-1761d>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 25 October 1761 burial of Anna Sophia Christina Weiland from Evesen is on {ref}`image 186 <PET-D-1761d>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img186-weiland2.png
 :class: image-override

@@ -10,10 +10,10 @@
   - Father
   - Mother
   - Dwelling
-* - Frideridch Wilhelm Weiland
+* - Friderich Wilhelm Weiland
   - Jan. 26 1777
   - Friedrich Wilhelm Weiland
-  - Anna Maria [W/M]eiland
+  - Anna Maria Weiland
   - no. 20 Evesen
 ```
 

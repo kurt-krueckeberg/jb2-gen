@@ -25,14 +25,14 @@
 
 ```{important}
 The birthdate given for Philippine Caroline Christine in her confirmation record, of
-9 Sept. 1791, is incorrect. No one name Krückeberg was baptized in September in the Petzen
+9 Sept. 1791, is incorrect. No one named Krückeberg was baptized in September in the Petzen
 parish. Philippine Caroline Christine’s baptism occurred on [3 Feb. 1792](PET-B-1792a.md),
 and she was born on 1 Feb. 1792.
 ```
 
 ## Record
 
-The confirmation of Philippine Caroline Christine Krückeberg Confirmation in 1805 is on {ref}`image 192 <PET-C-1805a>`,
+The confirmation of Philippine Caroline Christine Krückeberg in 1805 is on {ref}`image 198 <PET-C-1805a>`,
 page 420, entry 13, of the Petzen "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 1785-1827" in the [Archion.de](https://www.archion.de) database of Kirchenbücher digital images.
 

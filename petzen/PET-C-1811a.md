@@ -2,14 +2,14 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 14 April 1811 Confirmant’s Family Group
+```{list-table} 21 April 1811 Confirmant’s Family Group
 :header-rows: 1
 
 * - Role
   - Name
   - Address
 * - **Father**
-  - Jobst Heinrch Kruckeberg
+  - Jobst Heinrich Kruckeberg
   - no. 10 Berenbusch
 * - **Mother**
   - Anne Christine Philippine geb. Tegtmeier
@@ -27,13 +27,13 @@
   - Date of Confirmation
 * - Anne Christine Lenore Krückeberg
   - Feb. 14, 1798
-  - April 7, 1811
+  - April 21, 1811
 ```
 
 ## Record
 
-The confirmation of Chrisinte Louise Krückeberg, on 14 April 1811, on the
-2nd Sunday after Easter(Qadsimodogeniti) is entry 20, on {ref}`pages 438 and 439 <PET-C-1811a>`, on entry #20, of Petzen Kirchenbuch "Verzeichnis der
+The confirmation of Anne Christine Lenore Krückeberg, on 21 April 1811, on the
+1st Sunday after Easter (Quasimodogeniti) is entry 20, on {ref}`pages 438 and 439 <PET-C-1811a>`, on entry #20, of Petzen Kirchenbuch "Verzeichnis der
 Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ### Header Pages 438 Header
@@ -63,7 +63,7 @@ Translation of page header
 ```{div}
 :class: doc-text
 
-438   List of those confirmed on Sunday Quasimodogeniti 1811 in the        Church at Petzenm from [Leÿß?/Leüß?] Schaumburg Lippe   439
+438   List of those confirmed on Sunday Quasimodogeniti 1811 in the        Church at Petzen from [Leÿß?/Leüß?] Schaumburg Lippe   439
 ```
 
 ```{list-table} page 438 entries 19 and 20
@@ -73,9 +73,9 @@ Translation of page header
   - Namen des Kindes
   - Name des Vaters
   - Name der Mutter
-  - Wohort der + Vaters u. der + Mutter
+  - Wohnort der + Vaters u. der + Mutter
   - Geburtszeit u. + Geburtsort + des + Kindes
-  - Bermerkungen
+  - Bemerkungen
 * - 19)
   - Anne Marie Stedings
   - Albrecht Carl Steding
@@ -97,10 +97,10 @@ Translation of page header
 
 * - No.
   - Name of the Child
-  - Name of the Father Vaters
-  - Name of the Mother Mutter
+  - Name of the Father
+  - Name of the Mother
   - Dwelling of the  Father and the  Mother
-  - Birth time and  Place  of the  Childs
+  - Birth time and  Place  of the  Child
   - Remarks
 * - 19)
   - Anne Marie Stedings

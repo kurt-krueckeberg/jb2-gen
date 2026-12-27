@@ -15,7 +15,7 @@ Band 4*.
 :class: image-override
 ```
 
-The translitration of old German script into contemporary latin-based German is below.
+The transliteration of old German script into contemporary latin-based German is below.
 
 The translation follows below:
 
@@ -37,7 +37,7 @@ The translation follows below:
   - How long
     the Parents
     married?
-  - Baptism Sponsers[godparents]
+  - Baptism Sponsors[godparents]
     [uncertain] of the
     child born
   - Sex und Family
@@ -67,7 +67,7 @@ The translation follows below:
     Christine Wilhelmine Dörmanns 22
   - 28 Nov.
     1830
-  - 18 Janary 1831
+  - 18 January 1831
     Conrad Dörmann 78.
     Friedrich Buuck 47
   - Ernst Friedrich Conrad

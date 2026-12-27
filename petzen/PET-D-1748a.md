@@ -21,7 +21,7 @@ d 12t Maii Sophia Margaretha Weylands begraben. Joh, Fried. Weilands Tochter aus
 
 ```{div}
 :class: doc-text
-On May 12, Sophia Margaretha Weyland, daugher of Joahnn Friedrich Weiland of Evesen, was buried age 18.
+On May 12, Sophia Margaretha Weyland, daughter of Johann Friedrich Weiland of Evesen, was buried age 18.
 ```
 
 ## Citation

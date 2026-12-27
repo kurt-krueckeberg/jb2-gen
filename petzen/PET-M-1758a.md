@@ -13,21 +13,21 @@
     of marriage)
 * - **Groom**
   - Johan Henrich Krückeberg
-  - Sep. 29 1758
+  - Jan. 29 1758
   - Berenbusch
 * - **Bride**
   - Ilse Margarethe Rösener
-  - Sep. 29 1758
+  - Jan. 29 1758
   - Evesen
 ```
 
 This is likely the same Johann Henrich Krückeberg who is buried on {ref}`26 December 1759 <pet-d-1759a>`
-at age 55, and whose daughter was {ref}`Ilse Margearethe born in September 1759 <pet-b-1759a>`,
+at age 55, and whose daughter was {ref}`Ilse Margarethe born in September 1759 <pet-b-1759a>`,
 and her mother was Ilse Margarethe nee Rösener.
 
 ## Record
 
-The January 29, 1758, marriage of Johan Henirch Krückeberg to Ilse
+The January 29, 1758, marriage of Johan Henrich Krückeberg to Ilse
 Margarethe Rösener is on {ref}`image 50 <PET-M-1758a>`, the right-hand
 page, of the Petzen " Verzeichnis der Getrauten und Gestorbenen 1641-1784".
 

@@ -20,7 +20,7 @@
 ## Record
 
 Sophia Margaretha Weiland’s baptism is on {ref}`image 262, right page, entry no. 5 <PET-B-1779a>`
-from the "Verzeichnis der Getaufte und Confirmirte  (Register of Baptims and Confirmations),
+from the "Verzeichnis der Getauften und Konfirmierten (Register of Baptisms and Confirmations),
 1641-1784"
 
 ```{figure} images/petzen-band1a-img262-1779.jpg
@@ -32,7 +32,7 @@ from the "Verzeichnis der Getaufte und Confirmirte  (Register of Baptims and Con
 ```{div}
 :class: doc-text
 
-5) 31ten Jan: ist getrafut Sophia Margaretha Weilands
+5) 31ten Jan: ist getauft Sophia Margaretha Weilands
    des Friederich Wilhelm Weilands aus Evesen No 20
    mit seiner Ehefrau Anna Maria geb. Weilands
    erzeugte Tochter. Die Gevaterin war Catharine Margaretha Korfen aus Nammen
@@ -42,7 +42,7 @@ from the "Verzeichnis der Getaufte und Confirmirte  (Register of Baptims and Con
 
 ```{div}
 :class: doc-text
-5) 31th Jan: Sophia Margaretha was baptized, the begotten
+5) 31st Jan: Sophia Margaretha was baptized, the begotten
    daughter of Friederich Wilhelm Weilands from Evesen No 20
    and his wife Anna Maria born Weiland.
    The godmother was Catharine Korfen from Nammen.

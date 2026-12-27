@@ -19,7 +19,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
 * - Nro.
   - Vor- und Zunamen
     des
-    Bräutigum.
+    Bräutigam.
   - Stand
     und Wohnort des Vaters
   - Alter des Bräuti-
@@ -119,7 +119,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
   - 24 years
   - Parents have tacitly consented
   - Unmarried, pregnant by her fiancé
-  - on twelfeth of March (12), by the minister
+  - on twelfth of March (12), by the minister
   - Schütz
 ```
 

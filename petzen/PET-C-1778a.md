@@ -27,18 +27,18 @@ This confirmation entry is on the {ref}`319th image <PET-C-1778a>`, entry #2, of
 
 ## Transliteration and Translation
 
-Page Header and Confimation Entry no. 2 for Jobst Heinrich Krückeberg
+Page Header and Confirmation Entry no. 2 for Jobst Heinrich Krückeberg
 
 ```{div}
 :class: doc-text
 Confirmati ao 1778 D. Quasimod:
 
-[line 1 not translitered]
+[line 1 not transliterated]
 
 2. Jobst Heinrich Krückeberg aus Berenbusch
 ```
 
-Page Header and Confimation Entry no. 2 for Jobst Heinrich Krückeberg
+Page Header and Confirmation Entry no. 2 for Jobst Heinrich Krückeberg
 
 ```{div}
 :class: doc-text

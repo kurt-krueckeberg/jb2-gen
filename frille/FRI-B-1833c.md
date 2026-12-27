@@ -10,7 +10,7 @@ NRW Abteilung Ostwestfalen-Lippe / P 1 B-D / Kirchenbuchduplikate und Zivilstand
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1833**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1833**.
 
 Translation of page header: **Born and Baptized in the year 1833**.
 
@@ -28,7 +28,7 @@ Translation of page header: **Born and Baptized in the year 1833**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -79,11 +79,11 @@ Translation of page header: **Born and Baptized in the year 1833**.
   - Name of the minister
   - Baptismal witnesses
 * - 48
-  - Marie Luise Leonore
-  - on the fifteenth (15) of November
+  - Marie Luise Leonore Bleeke
+  - fifteenth (15) of November at two (2) a.m. in Leeteln
   - legitimate
-  - Johann Heinrich
-  - Christine Marie
+  - Johann Heinrich Bleeke, Colon N: 16 in Leeteln
+  - Christine Marie Schwier from Wietersheim
   - Leeteln
   - twenty-fifth (25) of November
   - Schütz
@@ -93,8 +93,8 @@ Translation of page header: **Born and Baptized in the year 1833**.
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Gebohrne und Getaufte im
-Jahre 1833 Kirchspiel Frille königlich Preußlich Anteils" [sic.], Nr. 28, Marie Luise Leonore Bleeke, born 15 Nov.
-1833, baptized 25 Nov. 1833, son of Johann Heinrich Bleeke and Christine Marie Schwier; Landesarchiv Nordrhein-Westfalen,
+Jahre 1833 Kirchspiel Frille königlich Preußlich Anteils" [sic.], Nr. 48, Marie Luise Leonore Bleeke, born 15 Nov.
+1833, baptized 25 Nov. 1833, daughter of Johann Heinrich Bleeke and Christine Marie Schwier; Landesarchiv Nordrhein-Westfalen,
 Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1831–1845);
 digital images, Archivsuche – Archive in NRW (DFG-Viewer), Image 38 of 210 (accessed 18 September 2025); duplicate register;
 provenance: Land- und Stadt- bzw. Kreisgericht Minden.

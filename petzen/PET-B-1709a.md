@@ -2,8 +2,8 @@
 
 The name Vahlsing does not appear in the record. Instead the father's
 identity is given as **Henrich der Schäfer, Jost Beckers Schwieger Sohn**
-(Henrich the sheperd, Jost Becker's son-in-law). We known from his marriage
-record that HEnirch Arend Vahlsing [married Anna Elisabeth Becker](PET-M-1700a.md).
+(Henrich the shepherd, Jost Becker's son-in-law). We know from his marriage
+record that Henrich Arend Vahlsing [married Anna Elisabeth Becker](PET-M-1700a.md).
 
 ## Record
 
@@ -22,11 +22,11 @@ den 20 Henrich der Schäfer auf der Höckersau Jost Beckers sein Schwieger
 Sohn ein Sohn taufen lassen. Nahmens Jost Henrich
 ```
 
-
-``{note}
+```{note}
 "Au" or "Aue" means a stream or the low, wet meadow land beside one, which is common in German
 place names and would suit a shepherd's grazing land. So **Höcker + s + Au** would be 
 Höcker's meadow.
+```
 
 ## Translation
 

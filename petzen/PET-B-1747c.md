@@ -10,7 +10,7 @@
   - Father
   - Residence
   - Sponsor
-* - Johann Henirch 
+* - Johann Henrich 
   - 15 Oct. 1747
   - Henrich Weiland 
   - lodger in Peetzen
@@ -20,7 +20,7 @@
 
 ## Record
 
-The ???? baptism of ?? ??  Weiland is on {ref}`image 175 <PET-B-1747c>`, 
+The October 15, 1747, baptism of Johann Henrich Weiland is on {ref}`image 175 <PET-B-1747c>`, 
 of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img175-weiland2.jpg

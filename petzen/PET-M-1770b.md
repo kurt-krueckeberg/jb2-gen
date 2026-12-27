@@ -1,4 +1,4 @@
-# 1770 Johann Christian Weiland of Notdholz Married 
+# 1770 Johann Christian Weiland of Nordholz Married 
 
 ## Family Relationship
 
@@ -18,7 +18,7 @@
 * - **Bride**
   - Christina Ilsabei Steding 
   - 11 Mar. 1770
-  - Berenbush
+  - Berenbusch
 ```
 
 ```{list-table} Other Facts
@@ -56,8 +56,8 @@ Christina Ilsabei Steding of Berenbusch is on {ref}`image 58 <PET-M-1770b>` of t
 ```{div}
 :class: doc-text
 d 11t Mart ist copuliret Johann Christian Weilandt. Wilhelm
-Weilands aus Nordholz unehe[lich] Sohn mit der geshwächeten
-Christina Ilsabei Stedings aus Berenbush
+Weilands aus Nordholz unehe[lich] Sohn mit der geschwächeten
+Christina Ilsabei Stedings aus Berenbusch
 ```
 
 ## Translation

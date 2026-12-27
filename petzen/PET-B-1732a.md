@@ -9,7 +9,7 @@
   - Father
   - Baptism Date
   - Residence
-* - Johann Heinch 
+* - Johann Heinrich 
   - Jobst Heinrich Vahlsing
   - 1 May 1732
   - Höckersau
@@ -26,9 +26,9 @@
 
 ## Record
 
-The baptism of Johann Heinrich Vahlsing is on {ref}`image 144 <PET-B-1732a>`, 
+The baptism of Johann Heinrich Vahlsing is on {ref}`image 146 <PET-B-1732a>`, 
 of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784" from the
-[Archion.de](https://www.archion.de) database of Protestent Kirchenbücher digital images.
+[Archion.de](https://www.archion.de) database of Protestant Kirchenbücher digital images.
 
 ```{figure} images/petzen-band1a-img146.jpg
 :class: image-override

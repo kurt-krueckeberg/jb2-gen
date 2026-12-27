@@ -4,7 +4,7 @@
 
 In 1812 Philippine Louise Weiland, illegitimate daughter of Jobst Heinrich Weiland, married Friedrich Wilkening.
 
-This is found on {ref}`image28 <PET-M-1812c>` of the Petzen "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
+This is found on {ref}`image 28 <PET-M-1812c>` of the Petzen "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Philippine Louise Weiland 1812
 
@@ -50,7 +50,7 @@ Translation of page header
     der Kopulation
   - der kopu
     lirende
-     Prädiger
+     Prediger
   - Kopulations
       Zeugen
   - Bemerkungen
@@ -58,18 +58,18 @@ Translation of page header
   - Junggeselle Friedrich
     Wilhelm Wilkening
     Sohn des Friedrich Gottlieb
-    Wilkening, Schneider from n. 21
+    Wilkening, Schneider aus n. 21
     in Röcke, Luth. Conf. u. jetzt
-    25 Jarhe alt.
+    25 Jahre alt.
   - Jungfrau Philippine Louise Wei-
     lands, uneheliche Tochter
     des Jobst Heinrich Wei-
-    land, Einliengers in Petzen
+    land, Einliegers in Petzen
     Luth. Conf. u. jetzt
     24 Jahr alt
     +27. Jan 1850
   - sind in der Kirche zu
-    Petzen procalmiert
+    Petzen proclamiert
     d. 3ten 10ten u. 18ten März
   - u. Kopuliert d. 31. Maÿ
   - von dem
@@ -78,8 +78,8 @@ Translation of page header
   - In Gegenwart
       des Küsters Crömer
       u. der Beichentende
-  - der Brat war von dem
-      Bräutigum vorher geschwächt[uncertain]
+  - der Braut war von dem
+      Bräutigam vorher geschwächt[uncertain]
 ```
 
 **Geschwächt** ("weakened") is a euphemism: the groom had had premarital sexual relations with
@@ -91,7 +91,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
 
 * - No.
   - Name, Occupation, Religion,
-    Parents des Bräutigums
+    Parents of the Groom
   - Name, Religion
     Birth and Residence
     of the Bride
@@ -107,25 +107,25 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
   - Bachelor Friedrich
     Wilhelm Wilkening, tailor from n. 21
     in Röcke. Luth. Conf. and now
-    25 zears old
+    25 years old
   - Maiden Philippine Louise Wei-
     land, illegitimate daughter
-    des Jobst Heinrich Wei-
+    of Jobst Heinrich Wei-
     land, free agricultural laborer in Petzen
     Luth. Conf. and now
     24 years old.
     +27 Jan 1850
-  - Marriage bann proclaimed in the church at
+  - Marriage banns proclaimed in the church at
     Petzen
-    d. 3rd 10th and 18th March
-  - and married the 31rd May
+    on the 3rd, 10th and 18th March
+  - and married the 31st May
   - by the
     current pastor
     Stille
-  - in the prescence
+  - in the presence
       of the parish clerk/sacristan Crömer
       and the Confessing
-  - the bride war previously [uncertain: weakened?, enfeebled?]
+  - the bride was previously [uncertain: weakened?, enfeebled?]
       by the groom
 ```
 

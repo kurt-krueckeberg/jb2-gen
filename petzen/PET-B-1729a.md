@@ -32,5 +32,5 @@ On May 6, Johann Weÿland of Nammen had his little daughter Ilse Margaretha bapt
 (PET-B-1729a)=
 
 "Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<https://www.archion.de/p/dac7b22d65/> : 3 Spetember 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 141 of 239
+with images, *Archion* (<https://www.archion.de/p/dac7b22d65/> : 3 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 141 of 322

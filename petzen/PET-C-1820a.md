@@ -14,7 +14,7 @@ top-right column of confirmed **Knaben** (boys). He is listed first.
   - Approx Age
   - Approx Birth Year
 * - Johann Heinrich Krückeberg
-  - 2 April 1820 = 1st Sunday after Easter 1820
+  - 9 April 1820 = 1st Sunday after Easter 1820
   - Bärenbusch
   - 14
   - 1805-1807
@@ -37,7 +37,7 @@ Transliteration of Header for page 448
 ```{div}
 :class: doc-text
 
-der am Sonntage Quasidmodgeniti 1818 Confirmierten Kinder - aus dem Schaumb.
+der am Sonntage Quasimodogeniti 1818 Confirmierten Kinder - aus dem Schaumb.
 ```
 
 Translation of Header for page 448
@@ -45,7 +45,7 @@ Translation of Header for page 448
 ```{div}
 :class: doc-text
 
-The children confirmed on Sonday Quasidmodgeniti 1818 - from Schaumb[urg]
+The children confirmed on Sunday Quasimodogeniti 1818 - from Schaumb[urg]
 ```
 
 Transliteration of right column at the top of page 448
@@ -53,7 +53,7 @@ Transliteration of right column at the top of page 448
 ```{div}
 :class: doc-text
 
-Am Sonntag Quasimodogentiti
+Am Sonntag Quasimodogeniti
 1820. sind Confirmiert
 
 Knaben
@@ -67,7 +67,7 @@ Translation of right column at the top of page 448
 ```{div}
 :class: doc-text
 
-On Sunday Quasimodogentiti
+On Sunday Quasimodogeniti
 1820. were confirmed
 
 Boys

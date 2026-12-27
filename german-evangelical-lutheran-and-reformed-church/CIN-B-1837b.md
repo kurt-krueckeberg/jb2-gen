@@ -10,7 +10,7 @@ Deutsche Evangelisch-Lutherische und Reformierte Kirche (North German Lutheran C
 ```
 ## Transliteration and Translation
 
-```{list-table} Nord deutschlische lutheranische Kirche
+```{list-table} Nord deutsche lutheranische Kirche
 :header-rows: 1
 
 * - No.
@@ -37,8 +37,8 @@ Deutsche Evangelisch-Lutherische und Reformierte Kirche (North German Lutheran C
   - born
   - baptized
 * - 24.
-  - Friedrich Josephl
-  - Carl Freidrich Bleke [symbols] geb.
+  - Friedrich Joseph
+  - Carl Friedrich Bleke [symbols] geb.
             Nieman
     baptismal sponsor [C]hristian Friedrich Bleke
   - 12
@@ -50,7 +50,7 @@ Deutsche Evangelisch-Lutherische und Reformierte Kirche (North German Lutheran C
 
 (CIN-B-1837b)=
 
-Nord deutschlische lutheranische Kirche (German Evangelical Lutheran and Reformed Church), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
+Nord deutsche lutheranische Kirche (German Evangelical Lutheran and Reformed Church), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
 (<http://hdl.handle.net/2374.UC/753629> : 25 February 2025), path: The Archives and Rare Books Library, University of Cincinnati >
 Third German Protestant Church Records > German Evangelical Lutheran and Reformed Church, 1814-1848 >  page 42 of PDF
 

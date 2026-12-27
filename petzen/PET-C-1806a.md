@@ -9,7 +9,7 @@
   - Name
   - Residence of the Father or the Mother
 * - **Father**
-  - Johann Heinrch Kruckeberg
+  - Johann Heinrich Kruckeberg
   - No. 19 Evesen
 * - **Mother**
   - Anne Cathrine Sophie geb. Krömer
@@ -26,12 +26,12 @@
 * - Philippine Louise Leonore
   - no. 19 Evesen
   - 21 April 1793
-  - 20 March 30 1806
+  - 13 April 1806
 ```
 
 ## Record
 
-The confirmation of Philippine Louise Leonore Krückeberg Confirmation on Sunday
+The confirmation of Philippine Louise Leonore Krückeberg on Sunday
 Quasimodogeniti 1806 is entry 12, on {ref}`image 201 <PET-C-1806a>`, pages 426 and 427 of
 the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827" in the [Archion.de](https://www.archion.de) database of Kirchenbücher

@@ -6,20 +6,18 @@
 * - Infant
   - Father
   - Residence
-  - Daughter
   - Sponsors
 * - Johann Henrich  
   - Herman Henrich Weiland, junior
-  - Eversen
   - Evesen
-  - - Falsing
+  - - Fahlsing
     - Busche
     - Aldag
 ```
 
 ## Record
 
-The July 15, 1749 baptism of Johann Henrich Weiland baptism of Johann Henrich Weiland is on {ref}`image 178 <PET-B-1749a>` from the "Register of Baptism and Confirmed of the
+The July 15, 1749 baptism of Johann Henrich Weiland is on {ref}`image 178 <PET-B-1749a>` from the "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784".
 
 ```{figure} images/petzen-band1a-img178.jpg
@@ -39,7 +37,7 @@ Sohn zu Eversen getauft, Gevatt. Fahlsing, Busche Alday
 ```{div}
 :class: doc-text
 15 July — Johann Henrich Weiland, son of Herman Henrich Weiland junior of Evesen, was baptized. Sponsors:
-Fahlsing, Busche Aldag.
+Fahlsing, Busche, Aldag.
 ```
 
 ## Citation

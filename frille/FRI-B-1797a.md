@@ -20,7 +20,7 @@
 
 ## Record
 
-Johann Heinrich Philip Bleeke’s baptism and birth is recorded on page 154 of of Frille
+Johann Heinrich Philip Bleeke’s baptism and birth is recorded on page 254 of Frille
 "Verzeichnis der Getauften, Getrauten, Gestorbenen (Register of Baptism, Marriages, Deaths)
 1758-1804 ", {ref}`image 136 <FRI-B-1797a>` of 388. The birth and baptism year appears on page
 248. His birth and baptism is the 46th recorded in 1797.
@@ -53,7 +53,7 @@ member lived. For why the parish noted this, and a map of the border, see
 terms, see {ref}`abbreviations-in-birth-records`.
 
 ```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
+The parish of Frille had members from two different states, Preußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
 Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
@@ -63,7 +63,7 @@ written immediately below the entry number to denote the state of subject of the
 ## Translation
 
 ```{record}
-Pr[ussia]. 46)  Baptized on 5th Nov. [was] Johoann Henrich Philip Bleeke
+Pr[ussia]. 46)  Baptized on 5th Nov. [was] Johann Henrich Philip Bleeke
 from Leteln. Father: Christian Frid. Bleeke n. 13
 Mother: Anne Margarethe Volckenings.
 Sponsor: Johann Frid. Volckening

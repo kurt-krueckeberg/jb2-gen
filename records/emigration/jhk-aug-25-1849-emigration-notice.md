@@ -6,7 +6,7 @@ authorities. In Schaumburg-Lippe, these notices appeared in the [Anzeigen
 des Fürstenthums Schaumburg-Lippe (Notices of the Principality of
 Schaumburg-Lippe)](https://www.digitale-sammlungen.de/en/details/bsb10002333), the principality’s official publication for government
 notices, orders, and announcements. They were especially important when an
-emigrant had sold property before he left for America, because sale proceed
+emigrant had sold property before he left for America, because sale proceeds
 could be used to satisfy outstanding claims.
 
 ## Johann Heinrich's Emigration Officially Published
@@ -68,11 +68,11 @@ Höcker. König.
 
 ```{div}
 :class: doc-text
-Bückeburg. Colon Krückelberg of No. 10 in Berenbusch, who is about to
+Bückeburg. Colon Krückeberg of No. 10 in Berenbusch, who is about to
 emigrate to America, has sold his property to the Einlieger (lodger)
 Wilhelm Bornemann of No. 14 in Nordholz; and, at the request of the former,
 all those who have claims against him are hereby summoned to file them on
-the 5th of September September at 11 a.m. before the local office and to
+the 5th of September at 11 a.m. before the local office and to
 await settlement.
 
 Bückeburg, August 23, 1849.  Fürstlich

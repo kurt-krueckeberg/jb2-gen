@@ -57,7 +57,7 @@ The village **Scheye** below is the same as [Scheie](https://www.meyersgaz.org/p
 ```{div}
 :class: doc-text
 26 Oct. Anna Louisa Eleonore Krückebergs baptized\
-Father _ _ _ Krückeberg aus Berenbusch Godmother Rödenbeck's
+Father _ _ _ Krückeberg from Berenbusch Godmother Rödenbeck's
 daughter from Scheye
 ```
 

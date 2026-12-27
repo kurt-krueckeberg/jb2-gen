@@ -1,8 +1,8 @@
-# 1751 Philippina Margareta Weiland of Nordholz Baptism
+# 1751 Anna Sophia Maria Weiland of Nordholz Baptism
 
 ## Family Relationship
 
-```{list-table} 14 Feb. 1951 Baptsim of Anna Sophia Maria Weiland
+```{list-table} 14 Feb. 1751 Baptism of Anna Sophia Maria Weiland
 :header-rows: 1
 
 * - Infant
@@ -12,7 +12,7 @@
 * - Anna Sophia Maria
   - Wilhelm Weiland
   - Nordholtz
-  - Maria Elisabeth Brügemann, Nordholtz
+  - Maria Elisabeth Brüggemann, Nordholtz
 ```
 
 ## Baptism Record
@@ -36,7 +36,7 @@ zu Nordholtz. Gev. Maria Elisabeth Brüggemann aus Nordholtz.
 
 ```{div}
 :class: doc-text
-On Feruary 14{sup}`th`, Anna Sophia Maria Weiland was baptized. Father:
+On February 14{sup}`th`, Anna Sophia Maria Weiland was baptized. Father:
 Wilhelm Weiland of Nordholz. Godmother: Maria Elisabeth Brüggemann from Nordholtz.
 ```
 

@@ -52,7 +52,7 @@ The baptism of Philippine Caroline Christine Kruckebergen 1792, page 105.
 In the baptism record the **“die alte Krückebergen als Großmutter (the old
 Krückeberg, as grandmother)”** most plausibly refers to **Ilse Anna Maria
 Elisabeth geb. Schakeln**, the second wife of Johann Heinrich Krückeberg,
-Jobst Heinrich Kruückeberg’s father. She was the stepmother of Jobst
+Jobst Heinrich Krückeberg’s father. She was the stepmother of Jobst
 Heinrich Krückeberg (whose mother, Anna Christine Elisabeth Seeger,
 [died](PET-D-1773b.md) when he was eight), and therefore the social
 (step-)grandmother of his daughter baptized in 1792.
@@ -106,7 +106,7 @@ Transliteration of page 105, entry 9
 gest. 26.10.70       geb. Tegtmeyern erzeugte und d. 1ten ejusd abends 6 Uhr
                  geb. Tochter. Gevatterin waren
                  1. die alte Krückebergen als Großmutter
-                 2. die Fahlsingen des Schäfers aus Evensen Ehefrau
+                 2. die Fahlsingen des Schäfers aus Evesen Ehefrau
 ```
 
 Translation of page 105, entry 9
@@ -119,7 +119,7 @@ Translation of page 105, entry 9
 2. married 5/11/1834      She was born on the 1st of the same month at 6 o'clock in the evening. Godmothers were:
 died 10/26/1870
                            1. the old Krückeberg, as grandmother.
-                           2. the wife of Fahlsing, the sheperd from Evensen
+                           2. the wife of Fahlsing, the shepherd from Evesen
 ```
 
 ## Citation

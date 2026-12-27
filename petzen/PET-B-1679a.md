@@ -2,8 +2,8 @@
 
 ## Record
 
-The baptism of is Johann Tönnis Kuhlmann is on {ref}`image 58 <PET-B-1679a>`,
-right-hand page, from the Petzen "Register of Baptism and Confirmed of the
+The baptism of Johann Tönnis Kuhlmann is on {ref}`image 58 <PET-B-1679a>`,
+right-hand page, from the Petzen "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784".
 
 ```{figure} images/petzen-band1a-img58.png
@@ -20,7 +20,7 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 ```{div}
 :class: doc-text
 Cuhman [?????], Sohn, Johann Tonnis, getauft, den 30 April
-Gefattern, Tonnis Jäger, Hi[nrig] Vogt zu Namnen, [?] der [Müller]
+Gefattern, Tonnis Jäger, Hi[nrig] Vogt zu Nammen, [?] der [Müller]
 zu Nammen
 ```
 
@@ -29,7 +29,7 @@ Translation
 ```{div}
 :class: doc-text
 Cuhman [?????], son, Johann Tonnis, baptized, on the 30 April
-Baptism Sponsors, Tonnis Jäger, Hi[nrig] Vogt at Namnen, [?] the miller
+Baptism Sponsors, Tonnis Jäger, Hi[nrig] Vogt at Nammen, [?] the miller
 at Nammen.
 ```
 

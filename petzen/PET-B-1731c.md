@@ -41,7 +41,7 @@ den 8t April ist Hermann Henrich Weÿlandt aus Evesen Töchterl. Anna Ilsabe
 getauft Gev. Johann Stedings aus Evesen Ehefrau.
 ```
 
-## Translatation
+## Translation
 
 ```{div}
 :class: doc-text

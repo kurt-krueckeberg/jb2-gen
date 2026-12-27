@@ -13,7 +13,7 @@
   - Residence
 * - Philippina Eleonora Krückeberg
   - Johann Heinrich Krückeberg
-  - Katherina Sophienée Krömer
+  - Katherina Sophie née Krömer
   - 21 April 1793
   - 1st
     daughter
@@ -35,7 +35,7 @@
 
 ## Record
 
-The baptism of Philippina Eloenora Kruckebergen 1793 is the last entry,
+The baptism of Philippina Eleonora Kruckebergen 1793 is the last entry,
 entry 16, on page 113, and it is continued at the top of page 114.  This
 entry appears on {ref}`page 113, image 59 <PET-B-1793a-1>`, and the top of
 {ref}`page 114, on image 60 <PET-B-1793a-2>` of the *Petzen Verzeichnis der
@@ -59,14 +59,14 @@ Page 114 top, continuation of entry 16
 
 ```{div}
 :class: doc-text
-16) d 21 April: ist Philippina Eloenora Kruckenbergen
+16) d 21 April: ist Philippina Eleonora Kruckenbergen
 des Johann Heinrich Krückeberg aus Evesen
 No 19 mit seiner Ehefrau Katherina Sophie
 geb. Krömern erzeugten und d [1?]ten geb. Tochter.
 
 [the record continues at the top of page 114]
 
-getauft. Gevatttern sind [gemeinsam?]
+getauft. Gevattern sind [gemeinsam?]
 1) Christina Margaretha Krückebergs aus Ber:
 2) Sophie Margaretha Nergen aus Meinsen
 3) Catharina Margaretha Rinne aus Evesen
@@ -86,7 +86,7 @@ geb. Krömer and the [1?]st born daughter.
 
 Female sponsors are [together?]
 1) Christina Margaretha Krückeberg from Ber[enbusch]:
-2) Sophie Margaretha Nerge aus Meinsen
+2) Sophie Margaretha Nerge from Meinsen
 3) Catharina Margaretha Rinne aus Evesen
 ```
 

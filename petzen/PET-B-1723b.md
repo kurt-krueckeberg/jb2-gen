@@ -9,9 +9,9 @@
   - Residence
   - Son
   - Sponsor
-* - Herman Henirch Weÿland
+* - Herman Henrich Weÿland
   - Evesen 
-  - Herman Henirch Weÿland
+  - Herman Henrich Weÿland
   - Derberg from Evesen
 ```
 
@@ -30,11 +30,11 @@ Transliteration
 
 ```{div}
 :class: doc-text
-7 d 19 Martÿ ist Herman Henirch Weÿland aus Evesen Söhnl[ein]. Herman
+7 d 19 Martÿ ist Herman Henrich Weÿland aus Evesen Söhnl[ein]. Herman
 Henrich getauft. Gev. Derberg von Evesen.
 ```
 
-Translationn
+Translation
 
 ```{div}
 :class: doc-text

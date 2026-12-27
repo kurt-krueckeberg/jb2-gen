@@ -21,7 +21,7 @@ The 20 April 1767 burial of Herman Heinrich Weiland from Evesen No. 21 is on {re
 
 ```{div}
 :class: doc-text
-On April 20, Hermann Heinrich Weiland of Evesen, No. 21, was buried here. His illness was old age and a stroke. He died on April 15 of the same month and had reached the age of 76 years, 2 months, and 2 weeks.
+On April 20, Hermann Heinrich Weiland of Evesen, No. 21, was buried here. His illness was old age and a stroke. He died on the 15th of the same month and had reached the age of 76 years, 2 months, and 2 weeks.
 ```
 
 ## Citation

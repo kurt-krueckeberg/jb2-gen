@@ -67,7 +67,7 @@ lived at that house herself. For how church records of this time identified peop
 
 The February 23, 1812, marriage record is on {ref}`image 27, on pages 48 and 49 <PET-M-1812b>` of Petzen Kirchenbuch: Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827.
 
-## Papges 48 and 49
+## Pages 48 and 49
 
 Heading page 48:
 
@@ -94,20 +94,20 @@ Transliteration of page header
 
 * - Zahl
   - Name, Stand, Religion u. Eltern des Bräutigams
-  - Name, Religion Geburt u. Wohnort der Brat
+  - Name, Religion Geburt u. Wohnort der Braut
   - Zeit u. Ort  der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 1
-  - Junggeselle Friedrich Wilhelm Watermann, Colonus aus n. 11 in Nordhotz. Luth.  Conf. und jetzt 21. Jarhe alt
+  - Junggeselle Friedrich Wilhelm Watermann, Colonus aus n. 11 in Nordholz. Luth.  Conf. und jetzt 21. Jahre alt
     geb. 29.2.1792
   - Jungfrau Philippine Caroline Krückeberg, Tochter des Jobst Heinr. Kruckeberg n. 10 in Bärenbusch. Luth. Conf.  und
     jetzt 21. Jahr alt
     geb. 1.2.92; 2. Cop. 11.5.34
     gest. 26.10.70
-  - Sind in der Kirche zu Petzen procalmiert d. 15ten 22ten u. 29ten Decbr. 1811
+  - Sind in der Kirche zu Petzen proclamiert d. 15ten 22ten u. 29ten Decbr. 1811
   - u. Kopuliert d. 23ten Febr.
   - von dem zeitigen Prediger Stille
   - In['in' is written with a lowercase 'i' not 'I'?] Gegenwart der versammelten Gemeinde
@@ -118,7 +118,7 @@ Transliteration of page header
 :header-rows: 1
 
 * - No.
-  - Name, Occupation, Religion, Parents des Bräutigums
+  - Name, Occupation, Religion, Parents of the Groom
   - Name, Religion Birth place and Residence of the Bride
   - Time and Place of the Proclamation
   - Time and Place of the Marriage
@@ -126,13 +126,13 @@ Transliteration of page header
   - Marriage Witnesses
   - Remarks
 * - 1.
-  - Bachelor Friedrich  Wilhelm Watermann, Colon from no. 11 in Nordlotz. Luth.  Conf. and now
+  - Bachelor Friedrich  Wilhelm Watermann, Colon from no. 11 in Nordholz. Luth.  Conf. and now
     21 years old
     born 2/29/1792
   - Maiden Philippine Caroline Krückeberg, daughter of Jobst Heinr[ich]. Kruckeberg n. 10 in Bärenbusch. Luth. Conf.
     and now 21 years old
     Born 2/1/92; 2nd [yet-future] marriage 5/11/34. Died 10/26/70
-  - Proclaimed in the church at Petzen date 15th 22th and 29th December 1811
+  - Proclaimed in the church at Petzen date 15th 22nd and 29th December 1811
   - and married on 23 Febr [1812].
   - by the current minister Stille
   - in presence of the assembled parish

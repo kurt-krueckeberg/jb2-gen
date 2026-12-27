@@ -11,7 +11,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/ar
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1830**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1830**.
 
 Translation of page header: **Births and Baptisms in the year 1830**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptisms in the year 1830**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -47,7 +47,7 @@ Translation of page header: **Births and Baptisms in the year 1830**.
 * - 41
   - Sophie Christine
     Leonore Bleeke
-  - Sieben and zwanzigsten
+  - Sieben und zwanzigsten
     (27t) Julÿ Morgs sechs
     (6) Uhr in Leeteln
   - Ehelich
@@ -81,7 +81,7 @@ Translation of page header: **Births and Baptisms in the year 1830**.
   - Name of Godparents
 * - 41
   - Sophie Christine Leonore Bleeke
-  - twenty seventh (27) July six (6) p.m. in Leeteln
+  - twenty seventh (27) July six (6) a.m. in Leeteln
   - legitimate
   - Christian Friederich Bleeke Tagelöhner and Einlieg[er] at N. 16
   - Christine Luise geb. Krückeberg from Bärenbusch

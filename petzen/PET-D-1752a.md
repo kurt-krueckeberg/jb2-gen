@@ -21,7 +21,7 @@ d 3t Martii Sophia Maria Weilands begr. P. Jo. Fried. Wilhelm Weiland zu Nordhol
 
 ```{div}
 :class: doc-text
-On March 3, Sophia Maria Weiland was buried age 1 year [8 weeks?] . Father: Johann Friedrich Weiland of Nordholtz
+On March 3, Sophia Maria Weiland was buried age 1 year [8 weeks?]. Father: Johann Friedrich Wilhelm Weiland of Nordholtz
 ```
 
 ## Citation

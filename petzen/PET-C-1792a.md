@@ -6,7 +6,7 @@ The confirmation of Carl Friedrich Gottlieb Krückeberg is on {ref}`page 407 ent
 
 ## Image of Confirmation
 
-Image 191, on page 407, shows Carl Friedrich Gottlieb Kruckeberg’s confirmation as entry 3 among those confirmed in 1792:
+Image 191, on page 407, shows Carl Friedrich Gottlieb Kruckeberg’s confirmation as entry 2 among those confirmed in 1792:
 
 ```{figure} images/petzen-band2-img191-407.jpg
 :class: image-override
@@ -23,7 +23,7 @@ Transliteration
 ```{div}
 :class: doc-text
 Confirmati\
-Domoinica Quasimodogeniti 1792
+Dominica Quasimodogeniti 1792
 
 1) Johann Gottlieb Roefener aus Petzen
 
@@ -35,7 +35,7 @@ Translation
 ```{div}
 :class: doc-text
 Confirmed\
-2nd Sunday after Easter 1792\
+1st Sunday after Easter 1792\
 
 1) Johann Gottlieb Roefener aus Petzen
 

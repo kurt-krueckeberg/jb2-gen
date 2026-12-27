@@ -21,7 +21,7 @@ d 11t Apr. Anna Ilsabey Weiland aus Nammen begraben alt 64 Jahr
 
 ```{div}
 :class: doc-text
-On APril 11, Anna IlsabeyWeiland of Nammen was buried age 64 years
+On April 11, Anna Ilsabey Weiland of Nammen was buried, age 64 years
 ```
 
 ## Citation

@@ -19,7 +19,7 @@
 
 ## Record
 
-The February 17, 1765, baptism of Weilands is on
+The February 17, 1765, baptism of Johann Heinrich Weiland is on
 {ref}`image 210 <PET-B-1765b>` of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*. 
 
 
@@ -42,7 +42,7 @@ Hartmann aus Evesen, und dem Zimmermeister Klöpper aus Nordholz.
 :class: doc-text
 [On 17 February] Johann Heinrich Weilandt, the legitimate son of Friederich Wilhelm Weiland
 of Evesen, was baptized. The baptismal sponsors were Rölcke, together with
-Hartmann, the altar attendant from Evesen, and Klöpper, the master
+Hartmann, the church elder from Evesen, and Klöpper, the master
 carpenter from Nordholz.
 ```
 

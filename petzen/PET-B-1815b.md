@@ -62,7 +62,7 @@ See discussion of **Einlieger/Einlinger** at [Image 82](PET-B-1803b.md).
   - Taufzeit u.
     Taufort
   - Name, Stand Religion
-    u. Geburtsrt des Vaters
+    u. Geburtsort des Vaters
   - Name, Religion
     u. Geburtsort der
     Mutter
@@ -71,7 +71,7 @@ See discussion of **Einlieger/Einlinger** at [Image 82](PET-B-1803b.md).
     Eltern
   - Taufzeugen
 * - 37
-  - Heinrich Wilehlm
+  - Heinrich Wilhelm
     Weiland
   - des 6ten Kind u.
     2ten Sohn
@@ -109,7 +109,7 @@ See discussion of **Einlieger/Einlinger** at [Image 82](PET-B-1803b.md).
   - Residence of Parents
   - Baptism Witnesses
 * - 37
-  - Heinrich Wilehlm Weiland
+  - Heinrich Wilhelm Weiland
   - the 6{sup}`th` child and 2{sup}`nd` son
   - born the 11th Dec. at 7 p.m. in Evesen
   - was baptized on 17th Dec. in the church

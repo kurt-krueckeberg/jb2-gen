@@ -9,7 +9,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/ar
 :class: image-override
 ```
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1843**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1843**.
 
 Translation of page header: **Born and Baptized in the year 1843**.
 
@@ -27,7 +27,7 @@ Translation of page header: **Born and Baptized in the year 1843**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -58,14 +58,14 @@ Translation of page header: **Born and Baptized in the year 1843**.
     berg
   - Leteln
   - Ein und
-    drießigsten
+    dreißigsten
     (31) December
   - Schütz
   - Christine Sophie Leonore Backemeier
     
     Christine Marie Leonore Schäkel
     
-    Christine Sophoe Luise Steinkämper
+    Christine Sophie Luise Steinkämper
 ```
 
 ```{list-table} Translation of Christine Marie Leonore Bleeke 1843 Birth
@@ -83,20 +83,22 @@ Translation of page header: **Born and Baptized in the year 1843**.
   - Baptismal witnesses
 * - 56
   - Christine Marie Leonore Bleeke
-  - twenty four (24) December twelve (12) p.m. in Leteln
+  - twenty four (24) December at twelve (12) midnight in Leeteln
   - legitimate
   - Christian Friederich Bleeke Ein[lieger] at N 3 in Leteln and Tagelöhn[er]
   - Christine Luise geb. Krückeberg
   - Leteln
   - thirty one (31) December
   - Schütz
-  - Christine Sophie Leonore Backemeier
+  - Christine Sophie Leonore Backemeier;
+    Christine Marie Leonore Schäkel;
+    Christine Sophie Luise Steinkämper
 ```
 
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Geborne und Getaufte im Jahr
-1843 in Kirchspiel Frille" [sic.], Nr. 56, Chrsitine Marie Leonore Bleeke, born 24 Dec. 1843, baptized 31 Dec. 1841;
+1843 in Kirchspiel Frille" [sic.], Nr. 56, Christine Marie Leonore Bleeke, born 24 Dec. 1843, baptized 31 Dec. 1843;
 Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe;
 P 1 B-D, B 168 (Jg. 1831-1845); digital images, Archivsuche – Archive in NRW (DFG-Viewer), Image 171/180
 (accessed 20 September 2025); duplicate register; provenance: Land- und Stadt- bzw.  Kreisgericht Minden.

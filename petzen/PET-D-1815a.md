@@ -1,8 +1,8 @@
-# 1815 Stillborn daugher of Friedrich Wilhelm Weiland and Anne Cathrine Drinckuth Burial
+# 1815 Stillborn daughter of Friedrich Wilhelm Weiland and Anne Cathrine Drinckuth Burial
 
 ## Record
 
-The January 2, 1815, death and burial record for the stillborn daughter of Friedrich Wilhlem
+The January 2, 1815, death and burial record for the stillborn daughter of Friedrich Wilhelm
 Weiland and his wife Anne Cathrine née Drinckuth is found on {ref}`image 290 <PET-D-1815a>` of
 the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch volume
 "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
@@ -13,16 +13,16 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
 
 ## Transliteration
 
-```{list-table} 2 January 1815 Death and 4 Jannuary Burial
+```{list-table} 2 January 1815 Death and 4 January Burial
 :header-rows: 1
 
 * - Zahl
-  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Vestorbene
+  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Verstorbene
   - Zeit u. Ort des Todes u. des Begräbnises
   - Ursaches Todes
   - Alter
   - Ledig oder verheÿrathet
-  - Hinterbliebende
+  - Hinterbliebene
 * - 1
   -  des Friedrich Wilhelm Weiland n. 20 in Evesen, und der Anne Cathrine geb, Drinckuths
     todtgebornes Töchterchen 
@@ -35,7 +35,7 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
 
 ## Translation
 
-```{list-table}  2 January 1815 Death and 4 Jannuary Burial
+```{list-table}  2 January 1815 Death and 4 January Burial
 :header-rows: 1
 
 * - Num.

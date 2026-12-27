@@ -1,4 +1,4 @@
-# 1747 Charolotta Louisa Weiland of Evesen Baptism
+# 1747 Charlotta Louisa Weiland of Evesen Baptism
 
 ## Family Relationships and Other Facts
 
@@ -10,7 +10,7 @@
   - Father
   - Residence
   - Sponsor
-* - Charolotta Louisa Weiland 
+* - Charlotta Louisa Weiland 
   - 5 Apr. 1747
   - Herman Henrich Weiland
   - Evesen

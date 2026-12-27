@@ -1,4 +1,4 @@
-# 1677 Anna Elisbeth Becker Baptism
+# 1677 Anna Elisabeth Becker Baptism
 
 ## Record
 
@@ -12,7 +12,7 @@ The baptism of Anna Elisabeth Becker is on {ref}`image 56 <PET-B-1677a>` of the 
 
 ```{div}
 :class: doc-text
-[?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getauftt den
+[?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getaufft den
 2 Decemb: Gevatter des Kindes Mutters Schwester
 ```
 
@@ -35,6 +35,6 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 with images, *Archion* (<https://www.archion.de/p/6ff3aec22b/>: 3 July 
 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 56
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 56
 of 322
 

@@ -1,6 +1,6 @@
 # 1739 Johann Wilhelm Kruckeberg Baptized
 
-On 11 February 1739 Johann Wilhelm Krückeberg of Berenbsuch was [buried](PET-D-1747a.md) at age
+On 11 February 1739 Johann Wilhelm Krückeberg of Berenbusch was [buried](PET-D-1747a.md) at age
 8¾ years. 
 
 ## Family Relationship and Other Facts
@@ -41,7 +41,7 @@ lassen Johann Wilhelm [benamst?] [uncertain]
 :::{admonition} Explanations
 
 **Berenbusch** is not mentioned explicitly. Perhaps
-the two large **B**'s in imaage mean Berenbusch?
+the two large **B**'s in image mean Berenbusch?
 
 :::
 
@@ -65,5 +65,5 @@ His godfather Valsing
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/ddcc12cae4/> : 09 May 2025),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften und Konfirmierten, 1641-1784
-> Image 157 of 322, bottom enty on the right-hand page.
+> Image 157 of 322, bottom entry on the right-hand page.
 

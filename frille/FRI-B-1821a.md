@@ -11,11 +11,11 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1821**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1821**.
 
 Translation of page header: **Born and Baptized in the year 1821**.
 
-```{list-table} Transliteration of Carl Friederich Bleeke 1821 Birth Record
+```{list-table} Transliteration of Christian Friederich Bleeke 1821 Birth Record
 :header-rows: 1
 
 * - Nro.
@@ -29,7 +29,7 @@ Translation of page header: **Born and Baptized in the year 1821**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -64,7 +64,7 @@ Translation of page header: **Born and Baptized in the year 1821**.
     Bleeke aus Leeteln
 ```
 
-```{list-table} Translation of Carl Friederich Bleeke 1821 Birth Record
+```{list-table} Translation of Christian Friederich Bleeke 1821 Birth Record
 :header-rows: 1
 
 * - No.

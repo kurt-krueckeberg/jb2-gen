@@ -1,4 +1,4 @@
-# 1648 Daughter of Hans Weiland of unspecified Baptism
+# 1648 Anna Sophia Weiland, Daughter of Hans Weiland, Baptism
 
 ## Family Relationships and Other Facts
 
@@ -23,7 +23,7 @@
 
 ## Record
 
-The 13 August 1648 baptism of Daughter of Hans Weiland from  is on {ref}`image 10 <PET-B-1648a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 13 August 1648 baptism of Anna Sophia Weiland, daughter of Hans Weiland, is on {ref}`image 10 <PET-B-1648a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img10-weiland.png
 :class: image-override
@@ -43,7 +43,7 @@ von Achumb.
 
 ```{div}
 :class: doc-text
-ans Weiland's daughter Anna Sophia, baptized the same day. Godparents:
+Hans Weiland's daughter Anna Sophia, baptized the same day. Godparents:
 Metta Sophia Crufeler; Anna N., maidservant on the Bückeburg estate; Anna
 Maria Jacobi, wife of the pastor in Meinsen; N. Köpper of Achum.
 ```
@@ -54,4 +54,4 @@ Maria Jacobi, wife of the pastor in Meinsen; N. Köpper of Achum.
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/e3a8b2db39/> : 28 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 10 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 10 of 322

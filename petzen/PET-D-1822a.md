@@ -10,7 +10,7 @@
   - Residence
   - Religion
 * - Johann Heinrich Krückeberg
-  - Liebzüchter (see below)
+  - Leibzüchter (see below)
   - no. 10 Bärenbusch
   - Lutheran
 ```
@@ -39,7 +39,7 @@ identical with the [Johann Henrich Krückeberg baptized
 in Petzen on 19 January 1744](PET-B-1744a.md). The identification is plausible because the
 names are essentially the same, because a child born or baptized in January
 1744 would have been exactly 78 years old in March 1822, and because the
-Petzen baptism is most plausible location for Berenbusch, where Krückebergs
+Petzen baptism is the most plausible location for Berenbusch, where Krückebergs
 are already recorded in the Petzen church books by 1727. However, the death
 record does not state the decedent’s birth village, and it gives his age
 more precisely as 78 years, 2 months, and 3 weeks, which points to a birth
@@ -50,7 +50,7 @@ entry for a Johann Henrich Krückeberg has been found.
 ```{list-table} Survivors’s Facts
 :header-rows: 1
 
-* - Surivors
+* - Survivors
 * - 2 sons
 ```
 
@@ -79,8 +79,8 @@ farm and now lived under the terms of the Leibgeding.
 
 ## Record
 
-The death of Johann Heinrich Krückeberg Death in 1822 is found on
-{ref}`image 313, on pages 652 and 652 <PET-D-1822a>` of Petzen Kirchenbuch
+The death of Johann Heinrich Krückeberg in 1822 is found on
+{ref}`image 313, on pages 652 and 653 <PET-D-1822a>` of Petzen Kirchenbuch
 volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 1785-1827".
 
@@ -132,18 +132,18 @@ source)
 :header-rows: 1
 
 * - Zahl
-  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Vestorbene
+  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Verstorbene
   - Zeit u. Ort des Todes u. des Begräbnises
   - Ursaches Todes
   - Alter
   - Ledig oder verheÿrathet
-  - Hinterbliebende
-  - Bemerkerungen
+  - Hinterbliebene
+  - Bemerkungen
 * - 5
   - Johann Heinrich Krückeberg, Leibzüchter auf no. 10 in Bärenbusch. Luth. Conf.
-  - starb d. 21ten März morgens 10 Uhr in Bärenbusch, u. wurde begraben d. 24tne März in Petzen
+  - starb d. 21ten März morgens 10 Uhr in Bärenbusch, u. wurde begraben d. 24ten März in Petzen
   - Altersschwäche
-  - in einem Alter von 78 Jahren 2 Monten 3 Wochen
+  - in einem Alter von 78 Jahren 2 Monaten 3 Wochen
   - Wittver
   - hinterläßt 2 Söhne
   - 
@@ -155,7 +155,7 @@ source)
 * - No.
   - Name, Status, Religion, Trade, Birth- and previous Residence of the Deceased
   - Time and Place of Death and of the Funeral[Burial]
-  - Cauase of Death
+  - Cause of Death
   - Age
   - Single
     or Married

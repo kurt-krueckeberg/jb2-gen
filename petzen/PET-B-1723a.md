@@ -18,15 +18,15 @@ Transliteration
 
 ```{div}
 :class: doc-text
-31 d 24t[en] Octbr. ist Heinrich Bleeck aus Evesen Söhnlien\
+31 d 24t[en] Octbr. ist Heinrich Bleeck aus Evesen Söhnlein\
      Johann Daniel getauft gav. [dessen] Vater im Mei[ßen]
 ```
 
-Translationn
+Translation
 
 ```{div}
 :class: doc-text
-31 The 224th October the little son of Heinrich Bleeck from Evesen\
+31 The 24th October the little son of Heinrich Bleeck from Evesen\
      baptized. godfather [his?] Father in Mei[ßen]
 ```
 

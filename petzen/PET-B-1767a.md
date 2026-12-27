@@ -32,7 +32,7 @@ The baptism of Johann Heinrich Wilhelm Kruckeberg occurred on July 5, 1767.
 
 * - Name
   - Locality
-* - Jobst Wilhelm Weiland
+* - Jobst Heinrich Weiland
   - Berenbusch
 ```
 
@@ -72,7 +72,7 @@ Eodem) ist alhier getauft Johann Heinrich Kruckebergs aus
 ```{div}
 :class: doc-text
 On the same day the son of Johann Heinrich Kruckeberg
- Berenbusch, by his wife Anne Christine Elisabeth
+ from Berenbusch, by his wife Anne Christine Elisabeth
  Seegers, was baptized here and named Johann
  Heinrich Wilhelm by his godfather Jobst
  Heinrich Weiland from Berenbusch.

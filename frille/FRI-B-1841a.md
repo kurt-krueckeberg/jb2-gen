@@ -9,7 +9,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/ar
 :class: image-override
 ```
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1841**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1841**.
 
 Translation of page header: **Born and Baptized in the year 1841**.
 
@@ -27,7 +27,7 @@ Translation of page header: **Born and Baptized in the year 1841**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -81,10 +81,10 @@ Translation of page header: **Born and Baptized in the year 1841**.
   - Christine Sophie Leonore Bleeke
   - seventh (7) April Five (5) p.m. in Leeteln
   - legitimate
-  - Christian Friederich Bleeke Ein[lieger]. bei N. 3 in Leeteln
+  - Christian Friederich Bleeke Ein[lieger] at N. 3 in Leeteln
   - Christine Luise geb. Krückeberg from Berenbusch
   - Leeteln
-  - twelveth (12) April
+  - twelfth (12) April
   - Schütz
   - 1) Marie Lenore Schildmeier
     2) Christine Sophie H[?]menah

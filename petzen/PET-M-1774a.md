@@ -1,4 +1,4 @@
-# 1774 Johann Heinrich Weilandt of Evesen Marriage
+# 1774 Johann Heinrich Weilandt of Nordholz Marriage
 
 ## Record
 

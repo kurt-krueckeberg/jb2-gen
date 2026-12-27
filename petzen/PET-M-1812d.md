@@ -71,7 +71,7 @@ Gestorbenen 1785-1827".
   - Name, Religion Geburts u. Wohnort der Braut
   - Zeit und Ort der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 4
@@ -91,7 +91,7 @@ Gestorbenen 1785-1827".
 :header-rows: 1
 
 * - No.
-  - Name, Occupation, Religion, Parents des Bräutigums
+  - Name, Occupation, Religion, Parents of the Groom
   - Name, Religion Birthplace and Residence of the Bride
   - Time and Place of the Proclamation
   - Time and Place of the Marriage

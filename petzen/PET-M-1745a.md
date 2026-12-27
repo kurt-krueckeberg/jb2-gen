@@ -15,7 +15,7 @@ the marriage.
   - Groom's Residence
   - Bride's Name
   - Bride's Residence
-* - 14 Feb1. 745
+* - 14 Feb. 1745
   - Henrich Weiland
   - Berenbusch
   - Sophia Elisabeth Bünte, geb. Rüser, a widow from Nammen

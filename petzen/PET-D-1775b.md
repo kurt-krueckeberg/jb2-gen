@@ -2,7 +2,7 @@
 
 ## Record
 
-The 2 January 1775 burial of Anna Sophia Eleonore Weiland from Nordholtz is on {ref}`image 216 <PET-D-1775b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 16 January 1775 burial of Anna Sophia Eleonore Weiland from Nordholtz is on {ref}`image 216 <PET-D-1775b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img216-weiland.png
 :class: image-override

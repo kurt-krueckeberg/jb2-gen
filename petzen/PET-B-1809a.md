@@ -4,7 +4,7 @@
 
 The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages 210 and 211 <PET-B-1809a>`, of the Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
-## Pages 201 and 211
+## Pages 210 and 211
 
 ```{figure} images/petzen-band2-img108-109.png
 :class: image-override
@@ -47,7 +47,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
   - Friedrich Wilhelm
     Weiland Colonus aus n. 31
     Röcke Luth. Conf.
-  - Caroliine Louise geb.
+  - Caroline Louise geb.
     Lauen aus Röcke
   - wohnen
     auf n. 31
@@ -78,7 +78,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
     Parents
   - Baptism Witnesses
 * - 34.
-  - Wilhelmine Lenore Weilands
+  - Wilhelmine Lenore Weiland
     married Schmöë in Bergdorf 1839
   - the 3rd
     child and
@@ -93,7 +93,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
   - Friedrich Wilhelm
     Weiland Colon from n. 31
     in Röcke. Luth. Conf.
-  - Caroliine Louise born
+  - Caroline Louise born
     Lauen from Röcke
   - live
     at n. 31
@@ -108,5 +108,5 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
 (PET-B-1809a)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/df26d6fc1b/> 5 November 2023), path: Niedersachsen > Niedersächsisches Landesarchiv  Kirchenbücher der Evangelisch-Lutherischen Landeskirche 
-Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 101 of 357
+Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 108 of 357
 

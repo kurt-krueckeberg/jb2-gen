@@ -2,7 +2,7 @@
 
 ## Record
 
-The death of Johann Fridirch Bleecke occurred on 22 April 1795. It is
+The death of Johann Fridrich Bleecke occurred on 22 April 1795. It is
 {ref}`image 313, page 185 of the listing of deaths <FRI-D-1795a>` of the 
 Frille parish Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804
 (Register of Baptism, Marriages and Deaths 1758-1804).
@@ -15,7 +15,7 @@ Frille parish Verzeichnis der Getauften, Getrauten, Gestorbenen 1758-1804
 
 ```{record}
 17)           d. 22st[en] April Joh. Frid. Bleecke
-Pr[ueßen] P.  Altarmann in Frille, starb am Schlag[e]
+Pr[eußen] P.  Altarmann in Frille, starb am Schlag[e]
               alt 70 Jar 1 Mon. maritus.
 ```
 
@@ -32,7 +32,7 @@ look after the church and its property. The exact duties varied from place to pl
 
 ```{record}
 17)            On 22 April, Johann Friedrich Bleecke,
-Pr[ussia]. P.  a chruchwarden in Frille, died of a stroke,
+Pr[ussia]. P.  a churchwarden in Frille, died of a stroke,
                aged 70 years 1 month; male, married.
 ```
 

@@ -22,7 +22,7 @@ Kirchenbuch volume *Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827*.
 
 The marriages of Johann Heinrich Kruckeberg and Jobst Heinrich Weiland are
-recorded are on pages 4 and 5 on entries 8 and 10:
+recorded on pages 4 and 5 on entries 8 and 10:
 
 ```{figure} images/petzen-band2-img5-1.jpg
 :class: image-override
@@ -33,8 +33,8 @@ recorded are on pages 4 and 5 on entries 8 and 10:
 ```{div}
 :class: doc-text
 10) d 19th Septbr ist copulirt Jobst Heinrich Weiland aus
-     Berenbush No 1 mit Jfr Anna Catharina Margaretha
-     Mohtin aus Berenbush No 7.
+     Berenbusch No 1 mit Jfr Anna Catharina Margaretha
+     Mohtin aus Berenbusch No 7.
 ```
 
 **Jfr** stands for Jungfrau (maiden). See {ref}`petzen-jfr-dagger`.
@@ -44,8 +44,8 @@ Translation
 ```{div}
 :class: doc-text
 10) date 19th Septbr Jobst Heinrich Weiland from
-     Berenbush No 1 was married to maiden Anna Catharina Margaretha
-     Mohtin from Berenbush No 7.
+     Berenbusch No 1 was married to maiden Anna Catharina Margaretha
+     Mohtin from Berenbusch No 7.
 ```
 
 ## Citation

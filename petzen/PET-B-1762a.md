@@ -1,4 +1,4 @@
-# 1760 Friderich Wilhelm Weiland of Evesen by the Sand Pit Baptism
+# 1762 Friderich Wilhelm Weiland of Evesen by the Sand Pit Baptism
 
 ## Family and Other Relationship Facts
 
@@ -59,5 +59,5 @@ and the soldier Rinn of Petzen.
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/e399c5893d/> 18 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 204 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 204 of 322
 

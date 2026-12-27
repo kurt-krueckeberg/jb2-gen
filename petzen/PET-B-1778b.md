@@ -4,7 +4,7 @@
 
 Sophia Ernestina Bleken’s baptism, on 11 September 1778, is on {ref}`image 261 <PET-B-1778b>`,
 left page, entry no. 26, from the  Petzen "Verzeichnis der Getaufte und
-Konfirmirte, 1641-1784".:wq
+Konfirmirte, 1641-1784".
 
 ## Baptism Record
 
@@ -30,9 +30,9 @@ Translation
 ```{div}
 :class: doc-text
 
-26) On 11th Sept Sophia Ernestine Belken was
+26) On 11th Sept Sophia Ernestine Bleken was
     baptized, the daughter of Johann Heinrich Bleken from Evesen, by his
-    wife Anna Ilse Maria geb.. Möllern
+    wife Anna Ilse Maria geb. Möllern
     godmother: Anna Sophia Maria Rinnen
 ```
 

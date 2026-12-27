@@ -10,15 +10,15 @@
   - Residence
   - Sponsor
 * -  Jobst Heinrich Weiland
+  - Ludowig Weiland
   - lodger in Evesen
-  - Ludowig Weiland 
-  - 
+  - Jobst [Hen.] Weiland
 ```
 
 ## Record
 
 The baptism of Jobst Heinrich Weiland is on {ref}`image 199, left page, first entry <PET-B-1758a>` from
-the "Register of Baptism and Confirmed of the Petzen Parish, 1641-1784"
+the "Register of Baptisms and Confirmations of the Petzen Parish, 1641-1784"
 
 ## Baptism Image
 ```{figure} images/petzen-band1a-img199.jpg
@@ -36,9 +36,9 @@ d 10 Dec. Jobst Heinrich Weiland
 
 ```{div}
 :class: doc-text
-d 10 Dec. Jobst Heinrich Weiland
-   des Einlieger Ludowig Weiland zu Evesen Sohn
-   getauft. Gev Jobst [Hen.] Weiland, Sander at Berenb[abbreviation
+d 10 Dec. Jobst Heinrich Weiland,
+   son of the lodger Ludowig Weiland of Evesen, was
+   baptized. Godfather Jobst [Hen.] Weiland, Sander at Berenb[abbreviation
    for Berenbusch?]
 ```
 
