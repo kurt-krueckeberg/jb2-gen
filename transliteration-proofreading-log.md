@@ -31,8 +31,9 @@ repository; where the ink is faint or cut off, the full scan on Archion decides.
 ## Fix these first
 
 **Update, 27 December:** FRI-B-1694a now shows the right image, and PET-B-1745a is settled.
-Pull request 15 finished 14 of the other 40 pages; 26 are still open. See remaining-issues.md
-for everything that is still open, on these and other pages.
+Pull requests 15 and 16, and the new image on PET-B-1747a, finished 27 of the other 40 pages;
+13 are still open. See remaining-issues.md for everything that is still open, on these and
+other pages.
 
 **Wrong image on the page.** PET-B-1730b shows the 1731 entries. PET-M-1770a shows a 1773
 marriage; the right file is petzen-band1b-img58.jpg. FRI-B-1694a shows a 1742 baptism; the
@@ -170,6 +171,8 @@ Update, 27 December, pull request 15: no longer on the page: "Cincinatti",
 
 **Sponsor 2 reads "Tönnies Bakemeyer", not "Bakenieger"** (transliteration and translation).
 Record section: closing quotation mark missing after "1664-1757."
+
+Update, 27 December, pull request 16: no longer on the page: "Bakenieger".
 
 ### frille/FRI-B-1760a.md
 
@@ -313,6 +316,8 @@ row is largely still German (birth, "Ehelich", baptism).
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### frille/FRI-B-1833a.md
 
 **Second sponsor reads "Sophie Luise Caroline Friederike Steinmeÿer"; "Caroline" is left out**
@@ -350,6 +355,8 @@ Child's name is written "Henrich"; father "v. No 13". Image has "No 27 **in** Wi
 the sponsor.
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, pull request 16: no longer on the page: "Christian Marie".
 
 ### frille/FRI-B-1821a.md
 
@@ -432,6 +439,8 @@ Update, 27 December, pull request 15: no longer on the page: "Freidrich", "deuts
 
 Update, 27 December, pull request 15: no longer on the page: "Abenbds".
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### frille/FRI-B-1830b.md
 
 **"Morgs" is morning, so the birth was at 6 a.m., not p.m.** Baptism reads "Ersten (1t)", not
@@ -447,6 +456,8 @@ as in the 1827 and 1830 entries. Image: "Leno-re", "Ein und zwanzigsten", "Morgs
 zwanzigsten". Typo: "köngilich".
 
 Update, 27 December, pull request 15: no longer on the page: "köngilich".
+
+Update, 27 December, pull request 16: no longer on the page: "Christian Marie".
 
 ### frille/FRI-B-1836a.md
 
@@ -465,6 +476,8 @@ is "Christine Luise", not "Christian Luise"**; image probably "von Beerenbusch".
 Typo: "fromu".
 
 Update, 27 December, pull request 15: no longer on the page: "fromu".
+
+Update, 27 December, pull request 16: no longer on the page: "Christian Luise".
 
 ### frille/FRI-B-1841a.md
 
@@ -491,6 +504,8 @@ or u. Image has "tauffen lassen", not "tauft lassen", and "der Gevatter". No tra
 given. Typo: "3nd".
 
 Update, 27 December, pull request 15: no longer on the page: "3nd".
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-B-1712a.md
 
@@ -671,6 +686,8 @@ house numbers. Captions say entry 128; it is 129. Typo: "Janary".
 
 Update, 27 December, pull request 15: no longer on the page: "Janary".
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### windheim/WIND-B-1836a.md
 
 **The translation table is a copy of the 1833 entry (Ernst Friedrich Conrad) and does not
@@ -680,6 +697,8 @@ in the column to the left of 136). The Record section still has "pages ??" and V
 description.
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, pull request 16: no longer on the page: "pages ??".
 
 ### kleinenbremen/KLE-B-1778a.md
 
@@ -754,6 +773,8 @@ tables). Fourth sponsor "Anna Margaretha". Father "Krückebergs" (genitive), "He
 "getafut", "Rudolphian".
 
 Update, 27 December, pull request 15: no longer on the page: "getafut", "Rudolphian".
+
+Update, 27 December, pull request 16: no longer on the page: "Rudolpha Mönhkhoffs".
 
 ### petzen/PET-B-1733a.md
 
@@ -862,6 +883,8 @@ crossed-out word ("Nor", probably a started Nordholz) after "zu". The link for h
 to PET-B-1746a.md, which is Johann Heinrich Bleken; it should be PET-B-1746b.md.
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-C-1757a.md
 
@@ -1010,11 +1033,15 @@ translation, table and Record section. Image has "Anna Catharina Sophia" and "co
 Update, 27 December, pull request 15: no longer on the page: "recorded are on page 5 on entry
 8".
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/PET-M-1790c.md
 
 **The place reads "Meinsen", as in your table; "Meissen[faded, ambiguous]" and the Record
 section ("Meissen No 4") should follow it, with No 41.** The death year of the groom is written
 "22" with a correction below. "aus Berenbusch" reads "von Berenbusch"; date "12ten Octobr".
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-B-1791a.md
 
@@ -1034,6 +1061,8 @@ Sunday after Easter and on other pages as 1st; it is the first Sunday after East
 title is only "V". Typo: "Domoinica".
 
 Update, 27 December, pull request 15: no longer on the page: "Domoinica".
+
+Update, 27 December, pull request 16: no longer on the page: "Roefener".
 
 ### petzen/PET-B-1792a.md
 
@@ -1057,6 +1086,8 @@ gewesen". Third sponsor "Rinnen", listed twice in the transliteration. Typos: "E
 Update, 27 December, pull request 15: no longer on the page: "Eloenora", "Gevatttern",
 "Sophienée".
 
+Update, 27 December, pull request 16: no longer on the page: "Katherina Sophie".
+
 ### petzen/PET-D-1794a.md
 
 **"Schwächgen[?]" reads "Schürckgen"** (the word is also in the burial just above that of 27
@@ -1078,6 +1109,8 @@ Update, 27 December: the "Benner" note is removed.
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/PET-C-1795a.md
 
 **First girl reads "Sophie Caroline Werner", not "Wagner".** Image has "Sophie" ("Söphie" is a
@@ -1085,6 +1118,8 @@ typo; the title and table have it too) and "Quasimodogeniti". "2nd Sunday after 
 be 1st Sunday after Easter. Typo: "entried".
 
 Update, 27 December, pull request 15: no longer on the page: "Söphie", "entried".
+
+Update, 27 December, pull request 16: no longer on the page: "Wagner".
 
 ### petzen/PET-B-1798a.md
 
@@ -1413,6 +1448,9 @@ against the right volume (1831 to 1845). "Mündig" means "of age", not "verbally
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, pull request 16: no longer on the page: "verbally". The page is now in the
+new section "Krückeberg in Frille".
+
 ### wallensen/WAL-B-1822a.md
 
 The heading reads "Name der Eltern u Gevattern". The third sponsor is "Heinrich Mühle". The
@@ -1475,6 +1513,8 @@ Update, 27 December: the right image is now on the page. The spellings "Vaelsing
 Hinrich", "seines" and "followed my" have not been changed.
 
 Update, 27 December, pull request 15: no longer on the page: "followed my".
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### frille/FRI-D-1757a.md
 
@@ -1615,6 +1655,9 @@ Record says image 144, which is also from the 1730s. Typos: "Valhsing", "Nordhol
 Update, 27 December, pull request 15: no longer on the page: "Valhsing", "Nordhold",
 "Protestent".
 
+Update, 27 December: finished. The page now shows the right image (image 174, right page), and
+the image number and the citation link are corrected.
+
 ### wiedensahl/WIED-B-1670a.md
 
 **The sponsor is "Hinrich Van Haren" (von Haren), not "Heinrich [Pa.?] Harm".** The entry reads
@@ -1633,6 +1676,8 @@ bride is not called "Jungfer", which fits the remark about her daughter.
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, pull request 16: no longer on the page: "Nammen".
+
 ### petzen/PET-M-1780a.md
 
 The surname is written "Warckmeister". The bracket "[ein] Jgs" is "e. Jgs." = "ein Junggesell".
@@ -1649,6 +1694,8 @@ transliteration), "daugther", a stray "117" at the end of the note; the translat
 "Heinrich" from the father and "Ilse" from the godmother.
 
 Update, 27 December, pull request 15: no longer on the page: "Phlippina", "daugther", "117".
+
+Update, 27 December, pull request 16: no longer on the page: "Ilse Margarethe Brauns".
 
 ### petzen/PET-D-1798a.md
 
@@ -1848,6 +1895,8 @@ the child's name ("The baptism of  is on"). Typos: "3nd", "what preciesly what".
 Update, 27 December, pull request 15: no longer on the page: "The baptism of  is on", "3nd",
 "what preciesly what".
 
+Update, 27 December, pull request 16: no longer on the page: "Deher".
+
 ### petzen/PET-B-1711a.md
 
 **The sponsor is "Mönckhoff", not "Möchkhoff" (four places).** "Gavaterinnen war" is
@@ -1979,6 +2028,8 @@ November 1735, 6 years and 39 weeks lead back to about February 1729.** See PET-
 another daughter fits better.
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-M-1730a.md
 
@@ -2324,6 +2375,8 @@ her.** Typos: "unior", "Tocher", "Pichtmeier".
 
 Update, 27 December, pull request 15: no longer on the page: "Fuhlings", "Tocher".
 
+Update, 27 December, pull request 16: no longer on the page: "Maria".
+
 ### petzen/PET-M-1753b.md
 
 **The Facts give the marriage as 3 November 1746; it is 7 June 1753.** The bride is "Anna Ilsa
@@ -2508,6 +2561,8 @@ probably the Anna Maria baptized on 1 September 1754 (PET-B-1754a), who would ha
 **The date is 11 November, not 12.** The page shows two ones of the same shape. The Record and
 translation need the same change.
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/PET-B-1765a.md
 
 **The year is probably 1764, not 1765.** The entry is on image 208, the same image as the
@@ -2537,6 +2592,8 @@ Bauermeister in Pezen, und Ernst Meier aus Röcke." In English: "On 24 November,
 Ludewig Weilandt, legitimate son of Ludewig Weiland, tailor and swineherd in Röcke. Godfathers
 were Nerge, the village headman in Petzen, and Ernst Meier of Röcke." So the title should say
 Röcke, not Berenbusch, and lacks the surname. The Facts table is empty.
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-M-1765a.md
 
@@ -2630,6 +2687,8 @@ image 230; the file is image 232. Typo: "Mararetha" (title and Record).
 
 Update, 27 December, pull request 15: no longer on the page: "Mararetha".
 
+Update, 27 December, pull request 16: no longer on the page: "Baumeisters".
+
 ### petzen/PET-M-1770b.md
 
 The transliteration is right in content; "geshwächeten" is "geschwächeten". Typos: "Notdholz",
@@ -2692,6 +2751,8 @@ record of for appears").
 
 Update, 27 December, pull request 15: no longer on the page: "baptism record of for appears".
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/PET-D-1773c.md
 
 **"dieselbst" is "hieselbst": buried here, not "there".** "Mar:" is "Mart:" and the surname
@@ -2719,6 +2780,8 @@ bride is Anna Philippina Margaretha Rust; change the Record and translation. **T
 Evesen; the entry says Nordholtz.**
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, pull request 16: no longer on the page: "Ise".
 
 ### petzen/PET-B-1774a.md
 
@@ -2755,6 +2818,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 **The bride's surname is "Aßwehs" (or "Asswehs"), as in the baptisms of 1776 and 1778, not
 "Astwehs".** The Record gives Peezen "no. 6"; the entry has no number.
+
+Update, 27 December, pull request 16: no longer on the page: "Astwehs".
 
 ### petzen/PET-B-1776a.md
 
@@ -2796,10 +2861,14 @@ Update, 27 December, pull request 15: no longer on the page: "Stediegen", "Stedi
 
 Update, 27 December, pull request 15: no longer on the page: "Elonora".
 
+Update, 27 December, pull request 16: no longer on the page: "Astwehs".
+
 ### petzen/PET-D-1778a.md
 
 **The day is 27 July, not 17.** The Record and the baptism entry have 27; the transliteration
 and translation have 17.
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-D-1778b.md
 
@@ -2988,6 +3057,9 @@ Record link has the anchor "PET-B-1789c"; please check it.
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, pull request 16: no longer on the page: "zu fünf", "in a household of five
+[or: at No. 5]".
+
 ### petzen/PET-B-1789c.md
 
 **The clerk first wrote "Johann Heinrich", struck it out and wrote "Christina Maria" above it;
@@ -3050,6 +3122,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 Update, 27 December: "Tellermann" and "widow" are fixed in the translation. The year and the
 other points are still open.
 
+Update, 27 December, pull request 16: no longer on the page: "copuliert", "Eod em".
+
 ### petzen/PET-M-1802a.md
 
 **The bride's place in the entry is "Evesen", No. 21; the transliteration has "Meinsen".** The
@@ -3069,6 +3143,8 @@ The heading reads "Name des Bräutigams", "Name der Braut". His baptism page (PE
 carries the same marriage date in the margin. Typo: "Wilhem".
 
 Update, 27 December, pull request 15: no longer on the page: "Wilhem".
+
+Update, 27 December, pull request 16: no longer on the page: "Louise".
 
 ### petzen/PET-M-1804b.md
 
@@ -3140,6 +3216,8 @@ should be 210 and 211. Typo: "Caroliine".
 
 Update, 27 December, pull request 15: no longer on the page: "Pages 201 and 211", "Caroliine".
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/PET-B-1811a.md
 
 "des 3ten Kind u. 3ten Tochter" is "das 3te Kind u. 3te Tochter"; "Anne Catherine" is "Anne
@@ -3160,6 +3238,8 @@ says only that they had had relations; the note of the entry is not about a preg
 
 Update, 27 December, pull request 15: no longer on the page: "procalmiert", "Bräütigams",
 "Phillipine", "commuincants", "son the late".
+
+Update, 27 December, pull request 16: no longer on the page: "Konfitenten".
 
 ### petzen/PET-B-1812b.md
 
@@ -3187,6 +3267,9 @@ Update, 27 December, pull request 15: no longer on the page: "Schneider from n. 
 "procalmiert", "Brat", "Bräutigum", "Einliengers", "zears", "31rd", "prescence", "bride war",
 "Jarhe".
 
+Update, 27 December, pull request 16: no longer on the page: "Jungfrau", "[uncertain]", "der
+Beichentende".
+
 ### petzen/PET-B-1815a.md
 
 **The Record says "Heinrich Wilhelm Weiland" and "entry 17"; the entry has "Friedrich Wilhelm"
@@ -3205,6 +3288,8 @@ Typos: "Ursaches Todes" ("Ursach des Todes"), "Vestorbene", "Jannuary", "Wilhlem
 
 Update, 27 December, pull request 15: no longer on the page: "Vestorbene", "Jannuary",
 "Wilhlem", "daugher".
+
+Update, 27 December, pull request 16: no longer on the page: "Schürchen", "1 Jahr u. 6 Monate".
 
 ### petzen/PET-B-1815b.md
 
@@ -3265,6 +3350,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 **The widow remarried on 20 November 1791, not 1790 (PET-M-1790e). Her husband therefore died
 between January 1790 and November 1791.**
 
+Update, 27 December, pull request 16: corrected from the image.
+
 ### petzen/weiland-family-groups/1776-johann-heinrich-no21.md and 1802-albrecht.md
 
 **The 1790 bride is from "Meißen", not Meinsen, and the 1802 widow, née Vogt, is "aus Meißen"
@@ -3283,6 +3370,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 ### petzen/weiland-family-groups/1785-friedrich-wilhelm-watermann.md
 
 **Philippina Louise married on 17 March 1811, not 10 March.**
+
+Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/weiland-family-groups/1789-jobst-heinrich.md
 
@@ -3336,6 +3425,8 @@ Typos: "digitial", "Orstschaft", "Name der Sponsors", link "https:archion.de".
 Update, 27 December, pull request 15: no longer on the page: "digitial", "Orstschaft", "Name
 der Sponsors", "https:archion.de".
 
+Update, 27 December, pull request 16: no longer on the page: "Brands".
+
 ### petzen/PET-D-1797a.md
 
 The transliteration is correct. **The link on "Hans Heinrich Wilharm" goes to PET-B-1779a; it
@@ -3367,6 +3458,8 @@ The first sponsor is "Christian Friedrich Horstmann", not "Hartmann".** The Reco
 and "11. Uhr" remain in the English.
 
 Update, 27 December, pull request 15: no longer on the page: "Carl Heinrich", "Fahter".
+
+Update, 27 December, pull request 16: no longer on the page: "Hartmann".
 
 ### derived-church-records/FS-CFK.md
 
