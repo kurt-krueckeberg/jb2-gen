@@ -1,4 +1,4 @@
-# Explanatory Notes for Petzen Parrish
+# Explanatory Notes for Petzen Parish
 
 
 ```{figure} images/petzen-parish-border-map.jpg
@@ -37,7 +37,7 @@ In 19th-century German church records:
   associated with the father in these records.
 
 (petzen-hinterlassen-anerbe)=
-### Hinterlassen, Anerbe, Benner and Leibzüchter
+### Hinterlassen, Anerbe and Leibzüchter
 
 - **hinterlassen** — is a verb meaning: to leave something to somebody, to bequeath something,
   to leave somebody a legacy of something; to leave behind. As an adjective it can mean
@@ -63,7 +63,6 @@ In 19th-century German church records:
   - He was the successor to a farmstead or property.
   - He had a certain social and financial standing in the village.
   - His status could affect marriage prospects, taxes, and legal responsibilities.
-- **Benner** — cooper (Thode's).
 - **Leibzüchter**(male)/**Leibzüchterin**(female) — Thode’s definition is: "person on life
   estate". He defines Leibzucht as: "life annuity; pension; life estate".
 
