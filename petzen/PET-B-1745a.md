@@ -21,7 +21,7 @@ not given.
 
 ## Record
 
-The April 4, 1745,  baptism of Sophi Margaret Weiland of Peetzen is on [image 170](PET-B-1745a.md) of
+The April 4, 1745, baptism of Sophi Margaret Weiland of Peetzen is on [image 170](PET-B-1745a.md) of
 the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img170-weiland-left-page.jpg
@@ -32,7 +32,7 @@ the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-April d 4t Weiland; zu Peeten rusten tochter hat und beÿ denen
+April d 4t Weiland; zu Peeten rusten Tochter hat und beÿ denen
 alten in der Leibzucht sich aushält ein töchterlein tauffen lassen
 Sophia Margareta genannt von der Hardtmanschen
 als der gevattern in Evesen
