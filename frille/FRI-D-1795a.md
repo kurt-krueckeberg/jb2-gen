@@ -19,6 +19,10 @@ Pr[ueßen] P.  Altarmann in Frille, starb am Schlag[e]
               alt 70 Jar 1 Mon. maritus.
 ```
 
+**Pr.** below the record number stands for Preußen (Prussia), the state in which the
+member lived. For why the parish noted this, and a map of the border, see
+{ref}`state-abbreviations`.
+
 ```{note}
 *Altarmann* most likely means a churchwarden: a layman of the parish who helped
 look after the church and its property. The exact duties varied from place to place.

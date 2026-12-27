@@ -21,6 +21,16 @@ Pr[ueßen]  Wietersheim. P[ater]. Christian Schwier N. 27 M[ater].
            Anne Sophie Christine Klöppers.
 ```
 
+**Pr.** below the record number stands for Preußen (Prussia), the state in which the
+member lived. For why the parish noted this, and a map of the border, see
+{ref}`state-abbreviations`.
+
+**P.**, **M.** and **Sp.** introduce the father, the mother and the sponsors. For the full
+terms, see {ref}`abbreviations-in-birth-records`.
+
+**Eodem** gives the baptism date by pointing back to the entry above. For its meaning, see
+{ref}`eodem-abbreviation`.
+
 ## Translation
 
 ```{record}

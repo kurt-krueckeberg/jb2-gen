@@ -21,6 +21,9 @@ of Baptism, Marriages, Deaths) 1758-1804 ".
     Kläsing.
 ```
 
+**P.**, **M.** and **S.** introduce the father, the mother and the sponsors. For the full
+terms, see {ref}`abbreviations-in-birth-records`.
+
 ## Translation
 
 ```{div}
