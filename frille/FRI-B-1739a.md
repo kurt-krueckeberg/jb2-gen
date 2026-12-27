@@ -28,6 +28,9 @@ The baptism/birth of Carl Friedrich Bleke[Bleeke] occurred on 18 March
       Henrich Volkening beÿde aus Leteln.
 ```
 
+**P.**, **M.** and **S.** introduce the father, the mother and the sponsors. For the full
+terms, see {ref}`abbreviations-in-birth-records`.
+
 ## Translation
 
 ```{record}

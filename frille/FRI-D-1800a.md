@@ -16,6 +16,10 @@ Pr.   Schulmeister in Leteln, starb von der
       Schwindsucht, alt 60 Jar. maritus.
 ```
 
+**Pr.** below the record number stands for Preußen (Prussia), the state in which the
+member lived. For why the parish noted this, and a map of the border, see
+{ref}`state-abbreviations`.
+
 ```{note} 
 The parish of Frille had members from two different states, Peußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.

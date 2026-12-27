@@ -27,6 +27,10 @@ Pr[eußen]  Anne Margarethe Volckenings beide
            aus Leteln, juv. cum virg.
 ```
 
+**Pr.** below the record number stands for Preußen (Prussia), the state in which the
+member lived. For why the parish noted this, and a map of the border, see
+{ref}`state-abbreviations`.
+
 For the Latin terms, see {ref}`Latin Terms Used in Marriage Records <latin-terms-used-in-marriage-records>`.
 
 ## Translation

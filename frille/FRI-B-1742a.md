@@ -24,6 +24,9 @@ Schäkel. M. Anna Catherina Vahlsings beÿde aus Päpinghausen. S. Ilse
 Margarethe Vahlsings, der Kindbetterin Bruders Tochter aus Päpinghausen
 ```
 
+**P.**, **M.** and **S.** introduce the father, the mother and the sponsors. For the full
+terms, see {ref}`abbreviations-in-birth-records`.
+
 Translation
 
 ```{code-block} text

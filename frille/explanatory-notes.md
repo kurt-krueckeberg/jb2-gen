@@ -1,5 +1,6 @@
 # Explanatory Notes on Frille Church Records
 
+(state-abbreviations)=
 ## Abbreviations Denoting the State in which the Member Lived
 
 Because the border of two different states, Preußen (Prussia) and Schaumburg-Lippe, ran
@@ -130,6 +131,7 @@ The explanation above should have link to this page/section in these files:
 
 ## Abbreviations Found in the Text of the Records
 
+(abbreviations-in-birth-records)=
 ### Abbreviations in Birth Record
 
 After the infant’s name, followed by her place of birth, three names occur
@@ -174,6 +176,7 @@ This note is found in files:
 
 - FRI-M-1792a.md
 
+(eodem-abbreviation)=
 ### Eodem
 
 This is {note} is found in:

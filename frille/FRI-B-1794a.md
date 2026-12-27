@@ -43,6 +43,13 @@ Margarethe Volckenings. Sp. Carl Frid.
 Bleecke u. Jobst Heinr. Adolph Volckening.
 ```
 
+**Pr.** below the record number stands for Preußen (Prussia), the state in which the
+member lived. For why the parish noted this, and a map of the border, see
+{ref}`state-abbreviations`.
+
+**P.**, **M.** and **Sp.** introduce the father, the mother and the sponsors. For the full
+terms, see {ref}`abbreviations-in-birth-records`.
+
 ```{note} 
 The parish of Frille had members from two different states, Peußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
