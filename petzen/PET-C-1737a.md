@@ -19,7 +19,7 @@ Weiland  N
 
 ```{div}
 :class: doc-text
-Weiland, Norholz
+Weiland, Nordholz
 ```
 
 ## Citation

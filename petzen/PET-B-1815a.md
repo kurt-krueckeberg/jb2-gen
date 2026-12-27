@@ -1,4 +1,4 @@
-# 1815 Stillborn daughter of Friedrich Wilhelm Weiland and Anne  of No. 20 Evesen Born
+# 1815 Stillborn daughter of Friedrich Wilhelm Weiland and Anne Catharine of No. 20 Evesen Born
 
 ## Family Relationships and Other Facts
 
@@ -30,7 +30,7 @@
 
 ## Record
 
-The birth of a stillborn daughter of Heinrich Wilhelm Weiland is entry 17 on {ref}`image 133, pages 260-261 <PET-B-1815a>`.
+The birth of a stillborn daughter of Friedrich Wilhelm Weiland is entry 17 on {ref}`image 133, pages 260-261 <PET-B-1815a>`.
 
 ```{figure} images/petzen-band2-img133.jpg
 :class: image-override
@@ -51,7 +51,7 @@ Page header transliteration: **Geboren im Kirchspiele Petzen im Jahr 1815**.
   - Taufzeit u.
     Taufort
   - Name, Stand Religion
-    u. Geburtsrt des Vaters
+    u. Geburtsort des Vaters
   - Name, Religion
     u. Geburtsort der
     Mutter
@@ -105,7 +105,7 @@ Page header translation: **Births in the Petzen parish in 1815**.
     Parents
   - Baptism Witnesses
 * - 1.
-  - a stillborn little daugher
+  - a stillborn little daughter
   - the 5th child
     and 4th daughter
   - was born on

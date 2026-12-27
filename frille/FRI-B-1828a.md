@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1828**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1828**.
 
-Translation of page header: **Births and Baptims in 1828**.
+Translation of page header: **Births and Baptism in 1828**.
 
 ```{list-table} Transliteration of Christian Friederich Bleeke 1828 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1828**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

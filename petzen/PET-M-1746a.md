@@ -37,7 +37,7 @@ d 3t  Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabina Breiers
 
 ```{div}
 :class: doc-text
-On November 3, 1746, Herman Henrich Weiland has been married to Sabina
+On November 3, 1746, Herman Henrich Weiland has been married to Anna Sabina
 Breier from Warber.
 ```
 

@@ -10,7 +10,7 @@ NRW Abteilung Ostwestfalen-Lippe / P 1 B-D / Kirchenbuchduplikate und Zivilstand
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1831**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1831**.
 
 Translation of page header: **Born and Baptized in the year 1831**.
 
@@ -28,7 +28,7 @@ Translation of page header: **Born and Baptized in the year 1831**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -81,7 +81,7 @@ Translation of page header: **Born and Baptized in the year 1831**.
 * - 28
   - Christine Sophie
     Leonore Bleeke
-  - fourteenth (14) August 12 a.m. Uhr in Leeteln
+  - fourteenth (14) August twelve (12) o’clock in Leeteln
   - legitimate
   - Johann Heinrich Bleeke Colon No. 16 in Leeteln
   - Christein Marie geb. Schwier from Wietersheim
@@ -95,7 +95,7 @@ Translation of page header: **Born and Baptized in the year 1831**.
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Gebohrne und Getaufte im
 Kirchspiel königlich Preußlich Anteils im Jahre 1831" [sic.], Nr. 28, Christine Sophie Leonore Bleeke, born 14 Aug. 1831,
-baptized 21 Aug. 1831, son of Johann Heinrich Bleeke and Christine Marie Schwier; Landesarchiv Nordrhein-Westfalen,
+baptized 21 Aug. 1831, daughter of Johann Heinrich Bleeke and Christine Marie Schwier; Landesarchiv Nordrhein-Westfalen,
 Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1831–1845);
 digital images, Archivsuche – Archive in NRW (DFG-Viewer), Image 17 of 210 (accessed 18 September 2025); duplicate register;
 provenance: Land- und Stadt- bzw. Kreisgericht Minden.

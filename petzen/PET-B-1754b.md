@@ -2,7 +2,7 @@
 
 ## Record
 
-The baptism of Anna Ilse Margaret Weiland is on {ref}`image 191, left page, first entry <PET-B-1754b>` from the "Register of Baptism and Confirmed of the
+The baptism of Anna Ilse Margaret Weiland is on {ref}`image 191, left page, first entry <PET-B-1754b>` from the "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784"
 
 ```{important}

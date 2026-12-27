@@ -30,7 +30,7 @@ Getrauten und Gestorbenen 1641-1784".
 d 14t Octobr Jobst Heinrich Weiland aus Berenbusch alt 59 Jahr
 ```
 
-## Transliteration
+## Translation
 
 ```{div}
 :class: doc-text

@@ -10,11 +10,11 @@
   - Family Residence
   - Father
   - Mother
-* - Anna Maria Phlippina
+* - Anna Maria Philippina
   - [11 July 1773](PET-B-1773a.md)
   - no. 11 Evesen
   - Johann Heinrich Blecken
-  - Anna Maarie Elisabeth Möller
+  - Anna Maria Elisabeth Möller
 ```
 
 ```{list-table} Sponsors
@@ -22,7 +22,7 @@
 
 * - Name
   - Residence
-* - Annne Engel Möller
+* - Anne Engel Möller
   - Heßen
 * - Christine Hartman
   - no. 9 Evesen

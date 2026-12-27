@@ -11,7 +11,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1828**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1828**.
 
 Translation of page header: **Born and Baptized in the year 1828**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Born and Baptized in the year 1828**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -45,7 +45,7 @@ Translation of page header: **Born and Baptized in the year 1828**.
     der es getauft.
   - Name der Taufzeugen
 * - 28
-  - Chritine Marie
+  - Christine Marie
     Bleeke
   - Vierzehnten (14t) Aug:
     Morgs[Morgens] sechs (6) Uhr in
@@ -81,7 +81,7 @@ Translation of page header: **Born and Baptized in the year 1828**.
   - Name of the minister
   - Baptismal witnesses
 * - 28
-  - Chritine Marie
+  - Christine Marie
     Bleeke
   - fourteenth (14th) Aug. six (6) o’clock a.m. in Leeteln
   - legitimate

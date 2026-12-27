@@ -40,7 +40,7 @@ The March 2, 1783, baptism record of Sophia Christina Weiland is on
 ```{div}
 :class: doc-text
 4) d 2t Mart: ist Sophia Christina Weilands des Johan Christian Weilands Einliegers in Peezen
-mit seiner Ehefrau Christina Ilsabei geb. Stedingen erzeugte Tochter getafut. Die Gevatterin
+mit seiner Ehefrau Christina Ilsabei geb. Stedingen erzeugte Tochter getauft. Die Gevatterin
 war Bornemans Ehefrau Peezen No.  5
 ```
 
@@ -48,7 +48,7 @@ war Bornemans Ehefrau Peezen No.  5
 
 ```{div}
 :class: doc-text
-4) On March 2nd, Sophia Christina Weiland was baptized, the begotton
+4) On March 2nd, Sophia Christina Weiland was baptized, the begotten
 daughter of Johan Christian Weiland, a lodger in Peezen, and his wife
 Christina Ilsabei née Steding. The sponsor was the wife of Borneman at
 Peezen No. 5

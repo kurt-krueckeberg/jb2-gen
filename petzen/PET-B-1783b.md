@@ -11,7 +11,7 @@
   - Residence
 * - Hans Heinrich 
   - Johann Heinrich Weiland
-  - Catharina Elisbeth née  Bornemann
+  - Catharina Elisabeth née  Bornemann
   - Evesen No. 21
 ```
 
@@ -20,7 +20,7 @@
 
 * - Name
   - Locality
-* - Johann Heinrich SChultze, formerly Edlern
+* - Johann Heinrich Schultze, formerly Edlern
   - Peezen
 ```
 
@@ -48,8 +48,8 @@ Carl Anton Bornemann aus Peezen No. 5 und Johan Heinrich Schultze ol: Edlern aus
 
 ```{div}
 :class: doc-text
-6) On March 23, Hans Heinrich Weiland was baptized, the begotton son of Johann Heinrich
-Weiland of Evesen No. 21 and his wife Catharain Elisabeth née Bornemanns.
+6) On March 23, Hans Heinrich Weiland was baptized, the begotten son of Johann Heinrich
+Weiland of Evesen No. 21 and his wife Catharina Elisabeth née Bornemanns.
 The sponsors were Carl Anton Bornemann of Peezen No. 5, and Johan Heinrich Schultze formerly Edlern
 of [?]eesen
 ```

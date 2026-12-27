@@ -26,7 +26,7 @@
 
 ## Record
 
-The Augst 17, 1783, baptism record for Johann Heinrich Weiland of is on {ref}`image 286 <PET-B-1783d>` of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784".
+The August 17, 1783, baptism record for Johann Heinrich Weiland of Evesen No. 20 is on {ref}`image 286 <PET-B-1783d>` of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784".
 
 ```{figure} images/petzen-band1a-img286-weiland.jpg
 :class: image-override
@@ -36,7 +36,7 @@ The Augst 17, 1783, baptism record for Johann Heinrich Weiland of is on {ref}`im
 
 ```{div}
 :class: doc-text
-28) d 17t Aug: ist getauft Johann Heinirch Weilandt des Friederich Wilhelm
+28) d 17t Aug: ist getauft Johann Heinrich Weilandt des Friederich Wilhelm
 Weilands aus Evesen No. 20 mit seiner Ehefrau Anna Maria geb. Weilandt
 erzeugter Sohn getauft. Der Gevatter war Johann Heinrich Bornemann aus
 Nammen.

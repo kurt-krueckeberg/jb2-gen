@@ -1,8 +1,8 @@
-# 1731 Jobst Henirch Weÿland of Berenbush Marriage
+# 1731 Jobst Henrich Weÿland of Berenbusch Marriage
 
 ## Record
 
-The 13 September 1731 marriage of Jobst Henirch Weÿland from Berenbush is on {ref}`image 38 <PET-M-1731a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 13 September 1731 marriage of Jobst Henrich Weÿland from Berenbusch is on {ref}`image 38 <PET-M-1731a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img38-weiland2.jpg
 :class: image-override
@@ -12,7 +12,7 @@ The 13 September 1731 marriage of Jobst Henirch Weÿland from Berenbush is on {r
 
 ```{div}
 :class: doc-text
-den 13t Septemb ist Jobst Henirch Weÿland auß Berenbusch mit Rudolphina Mönckhofs auß Evesen copuliret worden
+den 13t Septemb ist Jobst Henrich Weÿland auß Berenbusch mit Rudolphina Mönckhofs auß Evesen copuliret worden
 ```
 
 
@@ -21,7 +21,7 @@ den 13t Septemb ist Jobst Henirch Weÿland auß Berenbusch mit Rudolphina Mönck
 
 ```{div}
 :class: doc-text
-On September 13, Jobst Henirch Weÿland of Berenbusch was married to Rudolphina Mönckhof of Evesen
+On September 13, Jobst Henrich Weÿland of Berenbusch was married to Rudolphina Mönckhof of Evesen
 ```
 
 ## Citation

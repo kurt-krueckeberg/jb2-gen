@@ -1,8 +1,8 @@
-# 1810 Carl Heinrich Wilharm Baptism
+# 1810 Carl Friedrich Wilhelm Wilharm Baptism
 
 ## Record
 
-The baptism record of Carl Heinrich Wilharm is found on {ref}`image 112 <PET-B-1810a>` of the Verzeichnis der Getauften, Konfirmierten, Getrauten und
+The baptism record of Carl Friedrich Wilhelm Wilharm is found on {ref}`image 112 <PET-B-1810a>` of the Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827.
 
 ## Image of Baptism Record
@@ -68,7 +68,7 @@ Gestorbenen 1785-1827.
   - Baptism time
     and
     place
-  - Name, Status, Religion u. Birthplace of Fahter
+  - Name, Status, Religion & Birthplace of Father
   - Name,
     Religion & Birthplace of the Mother
   - Residence of Parents
@@ -82,7 +82,7 @@ Gestorbenen 1785-1827.
   - born on
     the 27th Novbr.
     in Evesen
-    midday 11. Uhr
+    midday 11 o’clock
   - was baptized
     on 2nd Dec. in the
     church at Petzen

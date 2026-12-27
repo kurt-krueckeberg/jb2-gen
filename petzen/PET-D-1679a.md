@@ -35,7 +35,7 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
 ```{div}
 :class: doc-text
-Wolter Weilandt of Peeten, son, 16 weeeks old, buried 18 June.
+Wolter Weilandt of Peeten, son, 16 weeks old, buried 18 June.
 ```
 
 ## Citation

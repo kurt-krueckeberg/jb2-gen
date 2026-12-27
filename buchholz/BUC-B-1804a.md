@@ -75,7 +75,7 @@ Right page:
     of the house
   - legitimate
     or
-    illegitmate
+    illegitimate
   - Month Time
     and Number
     of birth
@@ -87,8 +87,8 @@ Right page:
     of the
     Marriage
     Register
-  - Given and Surname, Job and Trabe
-    and reisidence of the Sponsors
+  - Given and Surname, Job and Trade
+    and residence of the Sponsors
   - Name of the Child
   - Remarks
 * - Gross Heer

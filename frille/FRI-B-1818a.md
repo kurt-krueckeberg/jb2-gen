@@ -13,7 +13,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ### Page Header
 
-Transliteration: **Geborene und Getaufte im Jarhe 1818**
+Transliteration: **Geborene und Getaufte im Jahre 1818**
 
 Translation: **Born and Baptized in the year 1818**
 
@@ -31,7 +31,7 @@ Translation: **Born and Baptized in the year 1818**
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

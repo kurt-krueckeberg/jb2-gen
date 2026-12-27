@@ -12,7 +12,7 @@ The 5 August 1764 burial of Maria Elisabeth Weiland from Evesen No. 20 is on {re
 
 ```{div}
 :class: doc-text
-d 5t Augusut Maria Elisabeth Weilands Johann Friederich Weilands aus Evesen No. 20 Ehefrau alt 53 Jahr
+d 5t August Maria Elisabeth Weilands Johann Friederich Weilands aus Evesen No. 20 Ehefrau alt 53 Jahr
 ```
 
 

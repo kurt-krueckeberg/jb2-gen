@@ -14,12 +14,12 @@ parishes; for example, a death date added decades later to a baptism or
 marriage record gives you confirmation of identity across time.
 
 Why does it matter? It helps confirm you have the **right person** in a
-village where several pople might shared the same name.
+village where several people might share the same name.
 
 ### 2. They Help Establish Identity and Clarify Relationships
 
-Nachträge provide links to others records for the same individual. This
-saves research look-up time, and it also provides independent corraboration
+Nachträge provide links to other records for the same individual. This
+saves research look-up time, and it also provides independent corroboration
 of the same person's identity in the referenced records.
 
 ### 3. They Might Offer Migration or Location Clues

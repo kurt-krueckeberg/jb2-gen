@@ -24,15 +24,15 @@ Getrauten und Gestorbenen 1785-1827*.
   - Name, Religion, Gewerbe, Eltern, Geburts- und Wohnort des
     Verstorbenen
   - Zeit u. Ort des Todes und des Begräbnisses
-  - Usrache des
+  - Ursache des
     Todes
   - Alter
   - Ledig oder verheÿrathet
   - Hinterblieben
 * - 9
   - Sophie Dorothee Weiland. Luth. Conf. Hausfrau aus Nro. 28
-    in Röcke, älteste Tochter des Einliegars Wilhelm Möller in Petzen
-  - starb d. 21. April 12. Uhr in Röcke, wurde begraden d. 23. April
+    in Röcke, älteste Tochter des Einliegers Wilhelm Möller in Petzen
+  - starb d. 21. April 12. Uhr in Röcke, wurde begraben d. 23. April
   - Wassersucht
   - in einem Alter von 48. Jahr 11. Monat.
   - verheÿrathet
@@ -43,7 +43,7 @@ Getrauten und Gestorbenen 1785-1827*.
 :header-rows: 1
 
 * - No.
-  - Name, Religion, Trade, Parents, Birth and Residence of the Descedent
+  - Name, Religion, Trade, Parents, Birth and Residence of the Decedent
   - Time and Place of Death and of Burial
   - Cause of Death
   - Age
@@ -53,11 +53,11 @@ Getrauten und Gestorbenen 1785-1827*.
 * - 9
   - Sophie Dorothee Weiland. Luth. Conf. housewife at No.
     28 in Röcke, oldest daughter of lodger Wilhelm Möller in Petzen
-  - died 21th April 12 p.m. Röcke, was buried 23rd April
+  - died 21st April 12 p.m. Röcke, was buried 23rd April
   - edema
   - at the age of 48 years 11 months
   - married
-  - 1 widow. 1 son. 2 daughters
+  - 1 widower. 1 son. 2 daughters
 ```
 
 ## Citation

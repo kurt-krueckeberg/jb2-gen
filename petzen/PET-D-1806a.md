@@ -23,7 +23,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
   - Name, Religion, Gewerbe, Eltern, Geburts- und Wohnort des
     Verstorbenen
   - Zeit u. Ort des Todes und des Begräbnisses
-  - Usrache des
+  - Ursache des
     Todes
   - Alter
   - Ledig oder verheÿrathet
@@ -31,7 +31,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 * - 6
   - Friedrich Wilhelm Weiland. Luth. Conf. Einlieger und Schweinhirt auf Nro.
     5 in Bärenbusch, Sohn des Friedrich Ludwig Weiland aus Nro. 21 in Evesen
-  - starb d. 13. März Nacht 12 Uhr in Bärenbusch, u wurde begraden d. 15t März
+  - starb d. 13. März Nacht 12 Uhr in Bärenbusch, u wurde begraben d. 15t März
     in Petzen
   - Engbrütigkeit
   - in einem Alter von 53. Jahr
@@ -45,7 +45,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 :header-rows: 1
 
 * - No.
-  - Name, Religion, Trade, Parents, Birth and Residence of the Descedent
+  - Name, Religion, Trade, Parents, Birth and Residence of the Decedent
   - Time and Place of Death and of Burial
   - Cause of Death
   - Age
@@ -53,13 +53,13 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
     Married
   - Survivors
 * - 6
-  - Friedrich Wilhelm Weiland. Luth. Conf. lodger und swineherd at No.
+  - Friedrich Wilhelm Weiland. Luth. Conf. lodger and swineherd at No.
     5 in Bärenbusch, son of Friedrich Ludwig Weiland of no. 21 in Evesen
   - died 13th March midnight in Bärenbusch, was buried 15th March
     in Petzen
   - emphysema
   - at the age of 53 years
-  - married for 8 1/2 Jahr
+  - married for 8 1/2 years
   - a widow and 3 children
 ```
 

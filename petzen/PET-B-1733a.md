@@ -24,14 +24,14 @@
 ## Record
 
 The September 6th 1733 baptism of Jobst Hinrich Krückeberg, the son of Johann
-Hinrich Krückeberg Hinrich of Berenbusch, is on {ref}`image 149 <PET-B-1733a>` of the Petzen Kirchenbuch "Verzeichnis
+Hinrich Krückeberg of Berenbusch, is on {ref}`image 149 <PET-B-1733a>` of the Petzen Kirchenbuch "Verzeichnis
 der Getauften und Konfirmierten 1641-1784" on [Archion.de](https://www.archion.de).
 
 ## Transliteration
 
 ```{div}
 :class: doc-text
-d 6th Septembr ist Johann Hinrich Krückeberg im Berenbusch Söhnlein Jobst Hinrich getrauft.\
+d 6th Septembr ist Johann Hinrich Krückeberg im Berenbusch Söhnlein Jobst Hinrich getauft.\
 Gevatter der Schäfer Vahlsing aus [E]versen
 ```
 

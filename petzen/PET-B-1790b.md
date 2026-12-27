@@ -31,7 +31,7 @@ Translation
      the begotten daughter of Jobst Heinrich Weiland, free agricultural
      laborer in Petzen No. 1 and his wife Dorothea
      Philippine born Möller. Godmother was Mademoiselle
-     Eleonore Louise Johann Gaden aus Petzen No. 1
+     Eleonore Louise Johanna Gaden from Petzen No. 1
 ```
 
 ## Citation

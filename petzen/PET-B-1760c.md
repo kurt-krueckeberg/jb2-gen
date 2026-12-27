@@ -40,8 +40,8 @@ der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 28t Sept. Chrsitina Maria Weilands des Harm Henrich Weiland zu Evesen
-Tocher getauft. Gev Kuhlmans Busche[s?] Deerbergs und Johan Stedings jun.
+d 28t Sept. Christina Maria Weilands des Harm Henrich Weiland zu Evesen
+Tochter getauft. Gev Kuhlmans Busche[s?] Deerbergs und Johan Stedings jun.
 Frauen.
 ```
 

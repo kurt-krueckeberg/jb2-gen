@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1835**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1835**.
 
-Translation of page header: **Births and Baptims in 1835**.
+Translation of page header: **Births and Baptism in 1835**.
 
 ```{list-table} Transliteration of Christine Friederike Marie Leonore Bleeke 1835 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1835**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -46,7 +46,7 @@ Translation of page header: **Births and Baptims in 1835**.
   - Name der Taufzeugen
 * - 8
   - Christine Friedrike
-    Marie Leonoe Blee-
+    Marie Leonore Blee-
     ke
   - Zwanzigsten (20) Febru-
     ar Abds sieben (7)
@@ -57,13 +57,13 @@ Translation of page header: **Births and Baptims in 1835**.
     in Leeteln
   - Marie Luise geb.
     Niemann aus
-    Todtenhasuen
+    Todtenhausen
   - Leeteln
   - Einsten (1)
     März
   - Schütz
   - Friederike Wehmeÿer
-    Maire Siemon
+    Marie Siemon
     Leonore Meÿer
     Leonore v. Behrend
 ```
@@ -82,16 +82,16 @@ Translation of page header: **Births and Baptims in 1835**.
   - Name of the Pastor who baptized child.
   - Baptismal Sponsors
 * - 8
-  - Christine Friedrike Marie Leonoe Bleeke
-  - Zwanzigsten (20) Frebruary seven (7) p.m. in Leeteln
+  - Christine Friedrike Marie Leonore Bleeke
+  - twentieth (20) February seven (7) p.m. in Leeteln
   - legitimate
   - Carl Friedrich Bleeke Colon of No. 13 in Leeteln
-  - Marie Luise geb. Niemann from Todtenhasuen
+  - Marie Luise geb. Niemann from Todtenhausen
   - Leeteln
   - first (1) March
   - Schütz
   - Friederike Wehmeÿer
-    Maire Siemon
+    Marie Siemon
     Leonore Meÿer
     Leonore v. Behrend
 ```
@@ -100,6 +100,6 @@ Translation of page header: **Births and Baptims in 1835**.
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed “Geborne und Getaufte im Jahr
 1835 Gemeinde Frille” [sic.], Nr. 8, Christine Friederike Marie Leonore Bleeke, born 20 Feb. 1835, baptized 1 March 1835,
-son of Carl Friedrich Bleeke and Marie Lui se geb. Niemann; Landesarchiv Nordrhein-Westfalen,
+son of Carl Friedrich Bleeke and Marie Luise geb. Niemann; Landesarchiv Nordrhein-Westfalen,
 Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1815–1835);
 digital images, [image viewer](https://dfg-viewer.de/show/?tx_dlf[id]=https%3a%2f%2fwww.landesarchiv-nrw.de%2fdigitalisate%2fabt_ostwestfalen-lippe%2fp1%2fb%2f%7e001%2fb00168_01_1815-1830%2fmets.xml), Image 36 of 210 (accessed 18 September 2025).

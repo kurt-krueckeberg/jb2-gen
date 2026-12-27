@@ -1,7 +1,7 @@
 # 1701 Anna Elisabeth Vahlsing Baptism
 
 The father's name of Vahlsing does not appear in the record. Instead the father's
-identity is given as **das Schefer auf der Höckersau**, Schefer apparently a from of Schäfter
+identity is given as **das Schefer auf der Höckersau**, Schefer apparently a form of Schäfer
 (shepherd).
 
 ## Record
@@ -25,7 +25,7 @@ Elisabeth, getauft den 19 Junÿ, Gevatter [Faust? B??]
 
 ```{div}
 :class: doc-text
-The sheperd at the Höckersau, daughter, Anna
+The shepherd at the Höckersau, daughter, Anna
 Elisabeth, baptized on 19 June, baptism sponsor [Faust? B??]
 ```
 

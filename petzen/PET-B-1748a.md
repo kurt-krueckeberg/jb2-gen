@@ -15,7 +15,7 @@
 
 ## Record
 
-The baptism of Anna Maria Weiland is on {ref}`image 176, right page, fourth entry <PET-B-1748a>` from the "Register of Baptism and Confirmed of the
+The baptism of Anna Maria Weiland is on {ref}`image 176, right page, fourth entry <PET-B-1748a>` from the "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784"
 
 ```{figure} images/petzen-band1a-img176.jpg

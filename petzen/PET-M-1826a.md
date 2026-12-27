@@ -5,7 +5,7 @@ son of Johann Heinrich Jäger.
 
 ## Family Relationship and Other Facts
 
-Johann Heinrich Jäger married Philippine Chrisitine Krückeberg on 15 October 1826. He was the
+Johann Heinrich Jäger married Philippine Christine Krückeberg on 15 October 1826. He was the
 Anerbe, the designated heir of the family property or farmland, which gave him a certain social
 and financial standing in the village.
 
@@ -64,7 +64,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ### Marriage Record
 
-The marriage record is entry #8 on poages 736 and 737.
+The marriage record is entry #8 on pages 736 and 737.
 
 ```{figure} images/petzen-band2-img355-736.jpg
 :class: image-override
@@ -90,12 +90,12 @@ Transliteration Header for pages 736 and 737
   - Name, Religion Geburt u. Wohnort der Braut
   - Zeit u. Ort der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 8.
   - Junggeselle Johann Heinrich Jäger, ehelicher Sohn u. Anerbe des Johann Heinrich Jäger n. 5. in Nordholz. Luth. Conf. u. jetzt 26 Jahr alt
-  - Philippiine Christine Krückebergs, eheliche Tochter des Carl Friedrich Gottlieb Krückeberg n. 18 in Bärenbusch Luth. Conf. u. jetzt 23 Jahr alt
+  - Philippine Christine Krückebergs, eheliche Tochter des Carl Friedrich Gottlieb Krückeberg n. 18 in Bärenbusch Luth. Conf. u. jetzt 23 Jahr alt
   - sind in der Kirche zu Petzen proclamiert den 23 u. 30 Juli u. 6 Aug.
   - u. kopulirt d. 15 Octbr
   - Gottlieb Daniel Stille
@@ -107,7 +107,7 @@ Transliteration Header for pages 736 and 737
 :header-rows: 1
 
 * - No.
-  - Name, Occupation, Religion, Parents des Bräutigums
+  - Name, Occupation, Religion, Parents of the Groom
   - Name, Religion Birth place and Residence of the Bride
   - Time and Place of the Proclamation
   - Time and Place of the Marriage
@@ -116,8 +116,8 @@ Transliteration Header for pages 736 and 737
   - Remarks
 * - 8.
   - Bachelor Johann Heinrich Jäger, legitimate son and principal heir of Johann Heinrich Jäger n. 5. in Nordholz. Luth. Conf. and now 26 years old
-  - Philippiine Christine Krückebergs, legitimate daughter of Carl Friedrich Gottlieb Krückeberg n. 18 in Bärenbusch Luth. Conf. and now 23 years old
-  - proclaimed in the church at on the 23rd and 30th July and 6th of Aug.
+  - Philippine Christine Krückebergs, legitimate daughter of Carl Friedrich Gottlieb Krückeberg n. 18 in Bärenbusch Luth. Conf. and now 23 years old
+  - proclaimed in the church at Petzen on the 23rd and 30th July and 6th of Aug.
   - married on 15th of Oct.
   - Gottlieb Daniel Stille
   - in the presence of the parish

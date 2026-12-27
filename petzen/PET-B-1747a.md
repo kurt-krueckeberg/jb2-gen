@@ -9,7 +9,7 @@
   - Father
   - Baptism Date
   - Residence
-* - Anna Philippine Valhsing
+* - Anna Philippine Vahlsing
   - Jobst Heinrich Vahlsing
   - 22 Feb. 1747
   - Evesen
@@ -20,15 +20,17 @@
 
 * - Name
   - From
-* - Anna Philippine Watermann from Nordhold 
-  - Ilse Margaretha Mönchhoff from Evesen
+* - Anna Philippine Watermann
+  - Nordholz
+* - Ilse Margaretha Mönchhoff
+  - Evesen
 ```
 
 ## Record
 
 The baptism of Anna Philippine Vahlsing is on {ref}`image 144 <PET-B-1747a>`, 
 of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784" from the
-[Archion.de](https://www.archion.de) database of Protestent Kirchenbücher digital images.
+[Archion.de](https://www.archion.de) database of Protestant Kirchenbücher digital images.
 
 ```{figure} images/petzen-band1a-img146.jpg
 :class: image-override
@@ -47,7 +49,7 @@ Ilse Margaretha Mönchhoffs von Evesen.
 :class: doc-text
 On 22 February, Anna Philippine Vahlsing was baptized. Father: Jobst
 Henrich Vahlsing of Evesen. Baptismal sponsors: Anna Philippine Watermann
-of Nordholz and Ilse Margaretha Mönchhoff of Evesen
+of Nordholz and Ilse Margaretha Mönchhoff of Evesen.
 ```
 
 ## Citation

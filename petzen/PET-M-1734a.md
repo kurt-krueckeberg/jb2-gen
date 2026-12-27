@@ -1,8 +1,8 @@
-# 1734 Johann Friderich Weiland of Berenbush Marriage
+# 1734 Johann Friderich Weiland of Berenbusch Marriage
 
 ## Record
 
-The 7 October 1734 marriage of Johann Friderich Weiland from Berenbush is on {ref}`image 40 <PET-M-1734a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 7 October 1734 marriage of Johann Friderich Weiland from Berenbusch is on {ref}`image 40 <PET-M-1734a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img40-weiland2.png
 :class: image-override

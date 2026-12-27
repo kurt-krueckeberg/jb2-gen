@@ -21,7 +21,7 @@
 
 ## Record
 
-The confirmation of Christine Louise Krückeberg, on the 1st Sunday After Easter(Quadsimodogeniti), was registered
+The confirmation of Christine Louise Krückeberg, on the 1st Sunday After Easter (Quasimodogeniti), was registered
 on {ref}`pages 438 and 439, entry 28, <PET-C-1811b>`, on entry #28, of the Petzen Kirchenbuch "Verzeichnis
 der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
@@ -37,14 +37,14 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - **Namen des Kindes**
   - **Name des Vaters**
   - **Name der Mutter**
-  - **Wohort der
+  - **Wohnort der
     Vaters u. der
     Mutter**
   - **Geburtszeit u.
     Geburtsort
     des
     Kindes**
-  - **Bermerkungen**
+  - **Bemerkungen**
 * - 28
   - Christine Louise Krückeberg
   - Johann Heinrich Krückeberg
@@ -58,15 +58,15 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 * - **No.**
   - **Name of the Child**
-  - **Name of the Father Vaters**
-  - **Name of the Mother Mutter**
+  - **Name of the Father**
+  - **Name of the Mother**
   - **Dwelling of the
     Father and the
     Mother**
   - **Birth time and
     Place
     of the
-    Childs**
+    Child**
   - **Remarks**
 * - 28
   - Christine Louise Krückeberg

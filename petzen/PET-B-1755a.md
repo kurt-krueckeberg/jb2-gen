@@ -14,8 +14,8 @@ The March 2, 1755, baptism of Henrich Wilhelm Bleeke is found on
 ```{div}
 :class: doc-text
 d 2t Martii Henrich Wilhelm Bleeke
-     des Bleken Sohn aus Evesen getaift Gevatt.
-     Wilhelm Sch[ere] aus Eresen und ein unbekanter
+     des Bleken Sohn aus Evesen getauft Gevatt.
+     Wilhelm Sch[ere] aus Evesen und ein unbekanter
 ```
 
 ```{note}

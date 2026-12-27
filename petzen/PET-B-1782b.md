@@ -26,7 +26,7 @@
 
 ## Record
 
-The MArch 24, 1782, baptism of Friderich Wilhelm Weiland is on {ref}`image 280 <PET-B-1782b>` of the
+The March 24, 1782, baptism of Friderich Wilhelm Weiland is on {ref}`image 280 <PET-B-1782b>` of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img280-weiland.jpg

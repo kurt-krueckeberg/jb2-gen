@@ -16,7 +16,7 @@ since they had so many.
 
 The page heading is: 32.) Taufen. (Baptisms)          1837
 
-```{list-table} Nord deutschlische lutheranische Kirche
+```{list-table} Nord deutsche lutheranische Kirche
 :header-rows: 1
 
 * - No.
@@ -56,7 +56,7 @@ The page heading is: 32.) Taufen. (Baptisms)          1837
 
 (CIN-B-1837a)=
 
-[CIN-B-1837a] German Evangelical Lutheran and Reformed Church(Nord deutschlische lutheranische Kirche), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
-([http:753629](http://hdl.handle.net/2374.UC/753629) : 25 February 2025), path: The Archives and Rare Books Library, University of Cincinnati > Third Germabn Protestant Church Records >
+[CIN-B-1837a] German Evangelical Lutheran and Reformed Church(Nord deutsche lutheranische Kirche), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
+([http:753629](http://hdl.handle.net/2374.UC/753629) : 25 February 2025), path: The Archives and Rare Books Library, University of Cincinnati > Third German Protestant Church Records >
 German Evangelical Lutheran and Reformed Church, 1814-1848 >  page 42 of PDF
 

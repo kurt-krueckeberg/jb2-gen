@@ -11,9 +11,9 @@ Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1833**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1833**.
 
-Translation of page header: **Births and Baptims in 1833**.
+Translation of page header: **Births and Baptism in 1833**.
 
 ```{list-table} Transliteration of Sophie Luise Leonore Bleeke 1833 Birth
 :header-rows: 1
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptims in 1833**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -80,10 +80,10 @@ Translation of page header: **Births and Baptims in 1833**.
   - Baptismal Sponsors
 * - 8
   - Sophie Luise Leonore Bleeke
-  - fourth (4) Marche three (3) a.m. in Leeteln
-  - legitimage
+  - fourth (4) March three (3) a.m. in Leeteln
+  - legitimate
   - Carl Friederich Bleeke Colon of No. 13 in Leeteln
-  - Marie Luise geb. Niemann aus Todtenhausen.
+  - Marie Luise geb. Niemann from Todtenhausen.
   - Leeteln No. 13
   - tenth (10) March
   - Schütz

@@ -15,7 +15,7 @@
   - Catharine Hahn,\
     from Wülpke #1*
   - Evesen
-  - Philippine Kuhlmannm,\
+  - Philippine Kuhlmann,\
     Evesen #3
 ```
 
@@ -36,7 +36,7 @@
 
 ## Record
 
-The birth of Philippine Sophie Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the
+The birth of Philippine Caroline Weiland is entry 26 on {ref}`image 88 <PET-B-1805a>` of the
 Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 1785-1827."
 
@@ -62,11 +62,11 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - Taufzeugen des Kindes
 * - 26
   - Philippine Caroline Weiland
-  - das 1te Kind u. 1te Tocher erster Ehe
+  - das 1te Kind u. 1te Tochter erster Ehe
   - ist geboren d. 17. Novbr Nachts 2. Uhr
   - wurde getauft d. 20. Novbr in der Kirche
   - Wilhelm Weiland, Lutherischer Confession, Hausherr aus Nro. in Evesen
-  - Catharine Hahnen, Lutherischer Confesion, von Nro. 1 in Wülpe
+  - Catharine Hahnen, Lutherischer Confession, von Nro. 1 in Wülpe
   - in Evesen auf Nro.
   - Philippine Kuhlmann auf Nro. 3. in Evesen
 ```
@@ -88,12 +88,12 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - Parent’s Residence
   - Sponsors of the Child
 * - 26
-  - Caroline Philippine Weiland
+  - Philippine Caroline Weiland
   - 1st Child and 1st daughter of the first marriage
   - born on 17th Nov. 2 a.m.
   - was baptized the 20th Nov. in the church
   - Wilhelm Weiland, Lutheran Confession, head of household of No. [not given] in Evesen
-  - Catharine Hahn, Lutheran Confesion, from no. 1 in Wülpe
+  - Catharine Hahn, Lutheran Confession, from no. 1 in Wülpe
   - in Evesen at No. [not given]
   - Philippine Kuhlmann from No. 3. in Evesen
 ```

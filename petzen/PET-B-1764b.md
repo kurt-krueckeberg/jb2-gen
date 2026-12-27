@@ -14,7 +14,7 @@ der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 22{sup|`t` Jan Hans Heinrich Weiland Jobst Heinrich Weilands aus
+d 22{sup}`t` Jan Hans Heinrich Weiland Jobst Heinrich Weilands aus
 Berenbusch No. 1 ehelich Sohn. Gevatter wurde der Mutters Bruder Mönckhoff
 oder Jägers aus Evesen bei der Brücke.
 ```

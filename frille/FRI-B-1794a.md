@@ -51,7 +51,7 @@ member lived. For why the parish noted this, and a map of the border, see
 terms, see {ref}`abbreviations-in-birth-records`.
 
 ```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
+The parish of Frille had members from two different states, Preußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
 Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**

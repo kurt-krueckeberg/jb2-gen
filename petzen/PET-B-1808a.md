@@ -14,7 +14,7 @@ Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827."
 ## Transliteration
 
 ```{note}
-- Hasufrau definition
+- Hausfrau definition
 Thode’s define Hausfrau as:
   "wife; (modern) housewife; landlady"
 ```
@@ -30,7 +30,7 @@ Thode’s define Hausfrau as:
   - Taufzeit u.
     Taufort
   - Name, Stand Religion
-    u. Geburtsrt des Vaters
+    u. Geburtsort des Vaters
   - Name, Religion
     u. Geburtsort der
     Mutter
@@ -42,7 +42,7 @@ Thode’s define Hausfrau as:
   - Caroline Sophie
     Weilands
   - des 2{sup}`ten` Kind u.
-    2{sup}`ten` Tocher
+    2{sup}`ten` Tochter
   - ist geboren
     d. 23{sup}`ten` Jan.
     Abends 8. Uhr in Evesen
@@ -61,7 +61,7 @@ Thode’s define Hausfrau as:
     auf n. 20
     in Evesen
   - Caroline Sieckmeiern
-    landlady[wife] from n. 4. in
+    Hausfrau aus n. 4. in
     Evesen
 ```
 
@@ -91,10 +91,10 @@ Thode’s define Hausfrau as:
   - Caroline Sophie
     Weiland
   - the 2nd child and
-    2nd daugher
+    2nd daughter
   - born on
     23{sup}`rd` Jan.
-    at 8p.m. in Evesen
+    at 8 p.m. in Evesen
   - was baptized on 29{sup}`th` January
     in Petzen
   - Friedrich Wilhelm

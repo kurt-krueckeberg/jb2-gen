@@ -1,15 +1,15 @@
-# 1784 Johann Friderich Wilhelmn Bünte-Weiland of No. 30 Nammen Marriage
+# 1784 Johann Friderich Wilhelm Bünte-Weiland of No. 30 Nammen Marriage
 
 ## Family and Other Facts
 
-```{list-table} July 25, 1784, marriage of Johann Friderich Wilhelmn Bünte-Weiland 
+```{list-table} July 25, 1784, marriage of Johann Friderich Wilhelm Bünte-Weiland 
 :header-rows: 1
 
 * - Groom
   - Groom Locality
   - Bride
   - Bride Locality
-* - Johann Friderich Wilhelmn Bünte-Weiland 
+* - Johann Friderich Wilhelm Bünte-Weiland 
   - Nammen 
   - Anna Catharine Else Prange 
   - Meisen No. 3

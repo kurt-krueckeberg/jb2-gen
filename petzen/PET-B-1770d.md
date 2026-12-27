@@ -13,10 +13,10 @@
   - Residence
 * - Anna Christina Margaretha 
   - Heinrich Ludewig Weiland 
-  - Anna Christia Nerge
+  - Anna Christina Nerge
   - 2 Apr. 1770
   - 8 Apr. 1770
-  - lodge at No. 7 Röcke
+  - lodger at No. 7 Röcke
 ```
 
 ```{list-table}
@@ -33,7 +33,7 @@
 
 * - Fact
 * - The mother is the father's 3rd wife.
-* - child was born a Wöbkings place, No. 7 Röcke, where family lodges
+* - child was born at Wöbking’s place, No. 7 Röcke, where family lodges
 ```
 
 ## Record
@@ -76,7 +76,7 @@ midwife Steinman’s daughter, likewise of Nammen.
 (PET-B-1770d)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/06f1c9aeb0/> : 21 Aug.
-2026), path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > Kirchenbü¼cher
+2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 230 of 322
 

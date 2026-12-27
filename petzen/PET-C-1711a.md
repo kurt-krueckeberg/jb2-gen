@@ -32,7 +32,7 @@ Anna Elisabeth Weÿland from Evesen_________12
 (PET-C-1711a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, *Archion* (<https://www.archion.de/p/5b4471221d/> : 2 Feburary
+with images, *Archion* (<https://www.archion.de/p/5b4471221d/> : 2 February
 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 298 of 322

@@ -3,7 +3,7 @@
 ## Record
 
 The baptism of Anna Engel Bleecke is on {ref}`image 124 <PET-B-1716a>`,
-left-hand page, 3nd entry from the top, of the Petzen "Verzeichnis der
+left-hand page, 3rd entry from the top, of the Petzen "Verzeichnis der
 Getauften und Konfirmierten 1641-1784".
 
 ## Images

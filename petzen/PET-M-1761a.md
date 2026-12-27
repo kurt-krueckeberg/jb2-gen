@@ -23,7 +23,7 @@
 
 ## Record
 
-The June 14, 1761, marriage of Johann Henirch Krückeberg to Anne Christine Elisebet Seeger is on [image 52](PET-M-1761a.md),
+The June 14, 1761, marriage of Johann Henrich Krückeberg to Anne Christine Elisebet Seeger is on [image 52](PET-M-1761a.md),
 the top, right-hand page, of the Petzen " Verzeichnis der Getrauten und Gestorbenen 1641-1784".
 
 ## Image of Marriage Record

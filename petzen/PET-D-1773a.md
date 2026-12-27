@@ -28,7 +28,7 @@ is **Leibzüchter**
 
 ## Record
 
-The August 27, 1773, burial of the stillborn sone of Johann Heinrich Krückeberg from No. 10 Berenbusch,
+The August 27, 1773, burial of the stillborn son of Johann Heinrich Krückeberg from No. 10 Berenbusch,
 appears on {ref}`image 210 <PET-D-1773a>`, on the right-hand page of the Petzen "Verzeichnis der Getrauten und Gestorbenen,
 1641-1784".
 
@@ -50,7 +50,7 @@ todtgebohrens Söhnlein beerdigt wurde
 
 ```{div}
 :class: doc-text
-On  Aug[ust] 27 the stillborn son of Johann Heinrich Krückeberg from Berenbush
+On  Aug[ust] 27 the stillborn son of Johann Heinrich Krückeberg from Berenbusch
 no. 10 was buried
 ```
 

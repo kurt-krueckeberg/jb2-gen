@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 11 April 1802 Marriage of Widow Johann Heinrich Krückeberg
+```{list-table} 11 April 1802 Marriage of Widower Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - 
@@ -17,7 +17,7 @@
   - 10
 * - **Bride**
   - Philippine Doroth[ea] Beucken
-  - had sexaul relations with him several years ago
+  - had sexual relations with him several years ago
   - Evesen
   - Einliegerin, lodger in another's home.
 ```
@@ -56,7 +56,7 @@ occurred on that date, the first of which is at the bottom of the prior page.
 ```
 
 ```{important}
-The word "geschwächt" is ambigous in the image, but it does resemble in its
+The word "geschwächt" is ambiguous in the image, but it does resemble in its
 wording another marriage record where **geschwächt** is clearer, that of
 [1804 Fridrich Wilhelm Weyland of Petzen no. 2 Marriage](PET-M-1804a.md).
 For what it means, see {ref}`petzen-geschwaecht`.
@@ -76,7 +76,7 @@ For what it means, see {ref}`petzen-geschwaecht`.
   - Wittwer Joh: Heinrich Krückeberg Leibzüchter
   - Berenb[usch]
   - 10
-  - Phillippine Doroth: Beucken von ihm vor einigen Jahren [geschwächt?]
+  - Philippine Doroth: Beucken von ihm vor einigen Jahren [geschwächt?]
   - Meinsen
   - Einliegerin
 ```

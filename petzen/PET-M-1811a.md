@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} March 10, 1811, marriage of Phillipine Louise Weiland
+```{list-table} March 10, 1811, marriage of Philippine Louise Weiland
 :header-rows: 1
 
 * - Groom 
@@ -27,7 +27,7 @@
 
 ## Record 
 
-The March 10, 1811, marriage of Phillipine Louise Weiland, daughter of the deceased Friedrich Weiland, 
+The March 10, 1811, marriage of Philippine Louise Weiland, daughter of the deceased Friedrich Weiland, 
 to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img26-left-2.jpg
@@ -45,14 +45,14 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
 
 * - Zahl
   - Name, Stand, Religion,
-     Eltern des Bräütigams
+     Eltern des Bräutigams
   - Name, Religion,
      Geburt u. Wohnort der Braut
   - Zeit u. Ort
      der Proclamation
   - Zeit u. Ort
      der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 2.
@@ -65,7 +65,7 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
      Bärenbusch. Luth. Conf.
      u. jetzt 25 Jahr alt
   - sind in der Kirche zu
-      Petzen u. zu Bückeburg procalmiert
+      Petzen u. zu Bückeburg proclamiert
       d. 17. u. 24
       Febr. u. d. 3 März
   - u. Kopuliert d. 10       März
@@ -93,7 +93,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
     and Residence
     of the Bride
   - Time and Place
-    of the Proclamtion
+    of the Proclamation
   - Time and Place
     of the Marriage
   - The offic-
@@ -102,7 +102,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
   - Remarks
 * - 2.
   - Bachelor Carl Mensching
-    son the late Conrad
+    son of the late Conrad
     Mensching, lodger in Jetenburg, Luth. Conf. and now
     29 years old
   - Philippine Louise
@@ -122,7 +122,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
     Stille
   - in presence
       of the current parish clerk/sacristan
-      Crömer and some of the commuincants
+      Crömer and some of the communicants
   - The bride had previously had relations with the bridegroom.
 ```
 

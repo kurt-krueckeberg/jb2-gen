@@ -9,7 +9,7 @@
   - Father
   - Residence
 * - Anna Maria Sophia Elisabeth
-  - Herman Henrich Weiland unior
+  - Herman Henrich Weiland junior
   - Evesen
 ```
 
@@ -18,8 +18,8 @@
 
 * - Names
 * - - Pichtmeier Monchhofs Tochter aus Evesen
-    - Deerbergs Tocher aus Evesen
-    - Fuhlings Tochter 
+    - Deerbergs Tochter aus Evesen
+    - Fahlings Tochter 
     - Dorothea Elisabeth, father's half sister 
 ```
 

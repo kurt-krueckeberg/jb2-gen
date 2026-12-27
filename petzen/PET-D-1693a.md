@@ -1,8 +1,8 @@
-# 1693 Wolter Weilandt’s little daughter of  Burial
+# 1693 Wolter Weilandt’s Little Daughter Burial
 
 ## Record
 
-The 17 February 1693 burial of Wolter Weilandt’s little daughter from  is on {ref}`image 113 <PET-D-1693a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 17 February 1693 burial of Wolter Weilandt’s little daughter is on {ref}`image 113 <PET-D-1693a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img113-weiland.png
 :class: image-override

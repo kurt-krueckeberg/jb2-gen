@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Burial of Unamed Daughter of H. Krückeberg
+```{list-table} Burial of Unnamed Daughter of H. Krückeberg
 :header-rows: 1
 
 * - Burial Date
@@ -15,10 +15,10 @@
 
 ## A Potential Corresponding Baptism Record Exists
 
-This could be the burial record for [Ruldolphine Margaretha Elisabeth
+This could be the burial record for [Rudolphine Margaretha Elisabeth
 Krückeberg](PET-B-1731a.md). There is no baptism entry for a Krückeberg in
 the February baptism records of the Petzen "Verzeichnis der Getauften und
-Konfimierten 1641-1784". If this is not [Ruldolphine Margaretha Elisabeth
+Konfimierten 1641-1784". If this is not [Rudolphine Margaretha Elisabeth
 Krückeberg](PET-B-1731a.md), then, this child was born alive (not marked
 “todtgeboren” in a baptism entry) but probably died very soon after birth,
 and her baptism was either not performed or not recorded.

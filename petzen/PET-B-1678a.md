@@ -36,7 +36,7 @@ Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 ```{div}
 :class: doc-text
 Wolter Weilandt zu Petzen, Tochter, Anna Margaretha, getaufft den 20 Januarij gefattere die Miersche zu Röcke,
-Daniel Vogts Frau, u[nd]: des [Rödemiesters?] Frau in Nordholtz
+Daniel Vogts Frau, u[nd]: des [Rödemeisters?] Frau in Nordholtz
 ```
 
 ## Translation

@@ -1,4 +1,4 @@
-# 1749 Johann herman Weiland of Nammen Marriage
+# 1749 Johann Herman Weiland of Nammen Marriage
 
 ## Record
 

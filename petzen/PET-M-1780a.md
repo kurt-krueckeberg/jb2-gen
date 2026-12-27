@@ -50,7 +50,7 @@ Transliteration
 :class: doc-text
 
 7) 11t Jun: ist copuliert Heinrich Tönnes Werkmeister aus Wülpke [ein]
-Jgs[Jungeselle]. mit Ilsa Maria geb. Möllern Wittve Bleken aus Evesen
+Jgs[Junggeselle]. mit Ilsa Maria geb. Möllern Wittve Bleken aus Evesen
 ```
 
 Translation

@@ -4,7 +4,7 @@ On 12 March 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Hein
 
 ## Family Relationship and Other Facts
 
-```{list-table} 12 May 1822 Marraige
+```{list-table} 12 May 1822 Marriage
 :header-rows: 1
 
 * - 
@@ -89,7 +89,7 @@ Pages 722 and 723 header
 ```{div}
 :class: doc-text
 
-722                Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)             im Jahr Iin the year) 1822                      723
+722                Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)             im Jahr (in the year) 1822                      723
 ```
 
 ```{list-table} Marriage entry No. 6.
@@ -100,7 +100,7 @@ Pages 722 and 723 header
   - Name, Religion Geburt u. Wohnort der Braut
   - Zeit u. Ort + der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 6.
@@ -130,7 +130,7 @@ people and too little land to go around.
 :header-rows: 1
 
 * - No.
-  - Name, Occupation, Religion, Parents des Bräutigums
+  - Name, Occupation, Religion, Parents des Bräutigams
   - Name, Religion Birth place and Residence of the Bride
   - Time and Place of the Proclamation
   - Time and Place of the Marriage

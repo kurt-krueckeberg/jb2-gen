@@ -12,14 +12,14 @@
   - Family Status
 * - Johanna Sophia 
   - Ludewig Weiland
-  - Anna Chrisine née Nergen
+  - Anna Christine née Nergen
   - Pezerbaum no. 7 (near Röcke)
   - lodgers
 ```
 
 ## Record
 
-The February 24, 1768 baptism of Ludewig Weiland is on {ref}`image 222 and top of 223 <PET-B-1768a>` of the
+The February 24, 1768 baptism of Johanna Sophia Weiland, daughter of Ludewig Weiland, is on {ref}`image 222 and top of 223 <PET-B-1768a>` of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img222-weiland-part1.jpg

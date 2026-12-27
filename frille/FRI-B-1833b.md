@@ -11,7 +11,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/ar
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1833**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1833**.
 
 Translation of page header: **Births and Baptisms in the year 1833**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Births and Baptisms in the year 1833**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -100,7 +100,7 @@ Translation of page header: **Births and Baptisms in the year 1833**.
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Geborne und Getaufte
-im Jahr 1833 Kirchspiel Frille köngilich Preußischen Anteil" [sic.], Nr. 19, Philippine Luise Leonore Bleeke, born
+im Jahr 1833 Kirchspiel Frille königlich Preußischen Anteil" [sic.], Nr. 19, Philippine Luise Leonore Bleeke, born
 21 May 1833, baptized 27 May 1833; Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe (Detmold),
 Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1831-1845); digital images, Archivsuche – Archive in NRW
 (DFG-Viewer), Image 100 of 180 (accessed 20 September 2025); duplicate register; provenance: Land- und Stadt- bzw.

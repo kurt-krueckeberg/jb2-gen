@@ -8,14 +8,14 @@ The 1746 confirmation of Johann Heinrich Fahlsing from Evesen is on {ref}`image 
 
 ```{div}
 :class: doc-text
-Johann Heinrich Fahlsing aus Evesem
+Johann Heinrich Fahlsing aus Evesen
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-Johann Heinrich Fahlsing of Evesem
+Johann Heinrich Fahlsing of Evesen
 ```
 
 ## Citation

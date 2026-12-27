@@ -7,7 +7,7 @@ des Fürstenthums Schaumburg-Lippe (Notices of the Principality of
 Schaumburg-Lippe)](https://www.digitale-sammlungen.de/en/details/bsb10002333),
 the principality’s official publication for government notices, orders, and
 announcements. They were especially important when an emigrant had sold
-property before he left for America, because sale proceed could be used to
+property before he left for America, because sale proceeds could be used to
 satisfy outstanding claims.
 
 ## Heinrich Wilhelm Weiland's Emigration Officially Published
@@ -18,7 +18,7 @@ appeared in the [August 25,
 edition of Notices of the Principality of Schaumburg-Lippe.
 
 The section header **Bekanntmachung** (Notice) appears in the left column
-of page 204. The notice of Heinrich Wilhelm Weilands's sale of his Stätte
+of page 204. The notice of Heinrich Wilhelm Weiland's sale of his Stätte
 (holding) prior to his family's emigration to America appears in the right
 column.
 

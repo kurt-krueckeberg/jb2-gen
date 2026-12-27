@@ -36,7 +36,7 @@ der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 19t Aug. Jobst Henrich Weiland des Jobt Henrich Weilands Sohn zu
+d 19t Aug. Jobst Henrich Weiland des Jobst Henrich Weilands Sohn zu
 Bernbusch getauft. Gevatt. Jobst Henrich Bruns daselbst.
 ```
 

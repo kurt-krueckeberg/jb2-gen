@@ -20,7 +20,7 @@
 ## Record
 
 The confirmation of Sophie Caroline Krückeberg in 1817, on the 1st Sunday After Easter,
-known as **Sonntag Qadsimodogeniti**, appears on [image 211](PET-C-1817b.md), page 438,
+known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817b.md), page 438,
 entry 12, among the list of Mädchen (girls) confirmed.
 
 ## Confirmation Record
@@ -38,7 +38,7 @@ Transliteration of Header
 
                                                           447
                 Verzeichnis
-der am Sonntag Quadimodogeniti 1817 konfirmierte Kinder
+der am Sonntag Quasimodogeniti 1817 konfirmierte Kinder
 
 Knaben
 ```
@@ -50,7 +50,7 @@ Translation of Header
 
                                                          447
                 Register
-of the children confirmed on Sunday Quadimodogeniti 1817
+of the children confirmed on Sunday Quasimodogeniti 1817
 
 Boys
 ```

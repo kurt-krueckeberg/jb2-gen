@@ -18,7 +18,7 @@
 
 * - Facts
 * - Weiland in Evesen is **son-in-law of Bodecker**
-* - The family has at least on other brother
+* - The family has at least one other brother
 ```
 
 ## Baptism Record

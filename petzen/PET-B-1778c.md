@@ -20,7 +20,7 @@
 
 ## Record
 
-Sophia Elonora Weiland’s baptism is on {ref}`image 261 <PET-B-1778c>`, right page, entry no. 29, from the
+Sophia Eleonora Weiland’s baptism is on {ref}`image 261 <PET-B-1778c>`, right page, entry no. 29, from the
 Petzen "Verzeichnis der Getaufte und Confirmirte, 1641-1784"
 
 ```{figure} images/petzen-band1a-img261-right.jpg

@@ -1,4 +1,4 @@
-# 1699 Anna Elisabeth Weilandt of the Sand Hallow Area Baptism
+# 1699 Anna Elisabeth Weilandt of the Sand Hollow Area Baptism
 
 ## Family and Other Facts
 
@@ -11,12 +11,12 @@
   - Sponsor
 * - Anna Elisabeth
   - Hans Weÿlandt 
-  - likely Evesen by sand hallow/pit
+  - likely Evesen by sand hollow/pit
   - Mother's sister Lisebeth 
 ```
 
 ```{note}
-We know from other Weiland Petzen church records that the sand-pit of sand hallow area was in
+We know from other Weiland Petzen church records that the sand-pit or sand hollow area was in
 Evesen: 
 
 - [](PET-B-1740b.md)
@@ -26,14 +26,14 @@ Evesen:
 
 ## Record
 
-The May 9, 1699, baptism of entry is found on [image 94](PET-B-1699a.md)
+The May 9, 1699, baptism of Anna Elisabeth Weilandt is found on [image 94](PET-B-1699a.md)
 of the Petzen parish *Verzeichnis der Getauften und Konfirmierten, 1641-1784*.
 
 ```{figure} images/petzen-band1a-img94.png
 :class: image-override
 ```
 
-## Transliteraion
+## Transliteration
 
 ```{div}
 :class: doc-text

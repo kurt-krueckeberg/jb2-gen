@@ -1,6 +1,6 @@
 # 1772 Albrecht Weiland of Röcke Baptism
 
-## Family Relationship and and Other Facts
+## Family Relationship and Other Facts
 
 ```{flat-table} September 27, 1772, baptism of Albrecht Weiland
 :header-rows: 1
@@ -50,13 +50,13 @@ Der Gevatter war Albrecht Stahlhut aus Röcke.
 :class: doc-text
 On September 27, Albrecht Weiland was baptized here, the son of Ludewig
 Weiland, a tailor and lodger in Röcke, and his wife Anna Christina, née
-Nergen
+Nergen. The godfather was Albrecht Stahlhut of Röcke.
 ```
 
 ## Citation
 (PET-B-1772b)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/83e2decaa0/> : 23 Aug. 2026),
-path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > Kirchenbü¼cher
+path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 237 of 322

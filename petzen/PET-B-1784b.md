@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} October 31, 1784, bpatism of Lowisa Charlotta Weiland
+```{list-table} October 31, 1784, baptism of Lowisa Charlotta Weiland
 :header-rows: 1
 
 * - Infant

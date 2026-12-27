@@ -1,4 +1,4 @@
-# 1795 Johanne Söphie Carlotte Krückeberg Confirmation
+# 1795 Johanne Sophie Carlotte Krückeberg Confirmation
 
 ## Family Relationship
 
@@ -8,14 +8,14 @@
 * - Name
   - Date of Confirmation
   - Residence
-* - Johanne Söphie Carlotte Krückeberg
+* - Johanne Sophie Carlotte Krückeberg
   - 12 April 1795 = "Dominica Quasimodogeniti"
   - Bärenbusch
 ```
 
 ## Record
 
-The confirmation of Johanne Söphie Carlotte Krückeberg, in 1795, on the 2nd
+The confirmation of Johanne Sophie Carlotte Krückeberg, in 1795, on the 1st
 Sunday after Easter, is on {ref}`page 409 <PET-C-1795a>`, entry 2, Petzen
 Kirchenbuch: Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827.
@@ -35,11 +35,11 @@ Page 407, Knaben and Start of Mädchen
     Confirmati Dominica Quasimodogeniti 1795
 
 I. Knaben
-   [entried omitted]
+   [entries omitted]
 II. Mägdchen (archaic form of Mädchen = girls)
     1, Schaumburger
       1, Sophie Caroline Wagner aus[from] Röcke
-      2, Johanne Söphie Carlotte Krückeberg aus[from] Bärenbusch
+      2, Johanne Sophie Carlotte Krückeberg aus[from] Bärenbusch
       ...
      2, Preußische (from Prussian area of Petzen parish)
 ```
@@ -47,13 +47,13 @@ II. Mägdchen (archaic form of Mädchen = girls)
 ## Translation
 
 ```text
-   Confirmed Second Sunday after Easter 1795
+   Confirmed First Sunday after Easter 1795
 I. Boys
   [entries omitted]
 II. Girls
     1, From Schaumburg
       1, Sophie Caroline Wagner aus[from] Röcke
-      2, Johanne Söphie Carlotte Krückeberg aus[from] Bärenbusch
+      2, Johanne Sophie Carlotte Krückeberg aus[from] Bärenbusch
       ...
     2, From Prussian area (of Petzen parish) 
 ```

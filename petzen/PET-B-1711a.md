@@ -10,7 +10,7 @@
   - Daughter
   - Sponsor
 * - Hans Heinrich Weÿlandts 
-  - Berenbsuch
+  - Berenbusch
   - Ilse Margaretha Weÿlandts  
   - wives of Johann Steding, Hans Herman Möchkhoff and Tönnies Kuhlman
 ```
@@ -38,7 +38,7 @@ Tönnies Kuhlmans Frauen
 
 ```{div}
 :class: doc-text
-14{sup}`th` June the daughter of Hans Heinrich Weilandt from Berenbush
+14{sup}`th` June the daughter of Hans Heinrich Weilandt from Berenbusch
 was baptized, named Ilse Margaretha. The baptismal sponsors were the wives
 of Johann Steding, Hans Herman Möchkhoff and Tönnies Kuhlman
 ```

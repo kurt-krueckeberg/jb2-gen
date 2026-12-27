@@ -9,7 +9,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/ar
 :class: image-override
 ```
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1839**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1839**.
 
 Translation of page header: **Born and Baptized in the year 1839**.
 
@@ -27,7 +27,7 @@ Translation of page header: **Born and Baptized in the year 1839**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname
@@ -87,7 +87,7 @@ Translation of page header: **Born and Baptized in the year 1839**.
   - Eighteenth (18) July ten (10) p.m. in Leeteln
   - legitimate
   - Christian Friederich Bleeke Ein[lieger] at No. 13 in Leeteln
-  - Christian Luise geb. Krückeberg fromu Beerenbusch
+  - Christian Luise geb. Krückeberg from Beerenbusch
   - Leeteln
   - Twenty first (21) July
   - Schütz

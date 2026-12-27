@@ -7,7 +7,7 @@
 
 * - Baptism Date
   - Residence/Locality
-  - Godfathers
+  - Godmother
 * - 21 February 1740
   - Ostermeier's place in Nordholz (as lodgers?)
   - Bormann's wife, Peetzen
@@ -15,7 +15,7 @@
 
 ## Record
 
-The baptism of Sophie Elisabeth Weiland in Evesen occurred on 21 Feburary 1740. 
+The baptism of Sophie Elisabeth Weiland of Nordholz occurred on 21 February 1740. 
 The baptism entry is found on [image 159](PET-B-1740a.md) of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 

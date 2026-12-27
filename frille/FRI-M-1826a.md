@@ -19,7 +19,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
 * - Nro.
   - Vor- und Zunamen
     des
-    Bräutigum.
+    Bräutigam.
   - Stand
     und Wohnort des Vaters
   - Alter des Bräuti-
@@ -109,7 +109,7 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
   - Luise Eleonore Krückeberg
   - Jobst Heinrich Krückeberg Colon No. 10 in Bärenbusch
   - 30 years
-  - verbaly
+  - verbally
   - unmarried
   - twenty six (26) Nov.
   - v. z. Pr. Schütz

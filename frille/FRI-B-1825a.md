@@ -1,4 +1,4 @@
-# 1825 Carl Friederich Wilhelm Birth
+# 1825 Carl Friederich Wilhelm Bleeke Birth
 
 This record is from the
 [Landesarchiv
@@ -11,7 +11,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1825**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1825**.
 
 Translation of page header: **Born and Baptized in the year 1825**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Born and Baptized in the year 1825**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

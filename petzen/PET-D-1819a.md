@@ -29,7 +29,7 @@
 * - **Residence**
   - no. 13 Bärenbusch
 * - **Cause of Death**
-  - penumonia/consumption
+  - pneumonia/consumption
 * - **Status**
   - Einlieger (tenant)
 * - **Husband’s Occupation**
@@ -41,11 +41,11 @@
 
 ```{note}
 Philippine Dorothee geb. Beuke Krückeberg was survived by a daughter, but it
-is not clear that Johann Heinrich Krückeberg was her daugher’s father. We
+is not clear that Johann Heinrich Krückeberg was her daughter’s father. We
 don’t have a baptism record yet.
 
 A Philippine Maria Beucke was a baptismal sponsor in 1785 at the
-[baptism of Philippiine Louise Weiland](PET-B-1785a.md).
+[baptism of Philippine Louise Weiland](PET-B-1785a.md).
 ```
 
 ## Record
@@ -114,10 +114,10 @@ labor, or they might have been "living in" as hired hands or with family.
   - Hinterbliebene
   - Bemerkung[en]
 * - 1
-  - Philippine Dorothee Krückebergs;Ehefrau des vormaligen
+  - Philippine Dorothee Krückebergs; Ehefrau des vormaligen
     Hofmeisters auf dem Reinen-Neelhof Johann Heinrich
     Krückeberg, Einlieger beÿ n.13 in Bärenbusch. Luth. Conf.
-  - starb d. 6ten Januar Nachmmittags 4 Uhr in
+  - starb d. 6ten Januar Nachmittags 4 Uhr in
     Bärenbusch, u. wurde begraben d. 9ten Jan. in Petzen
   - Brustkrankheit
   - in einem Alter von 54. Jahren
@@ -140,11 +140,11 @@ labor, or they might have been "living in" as hired hands or with family.
   - Survivors
   - Remarks
 * - 1
-  - Philippine Dorothee Krückebergs;wife of the former estate steward or manager on the Reinen-Neel estate (a manor farm) Johann Heinrich
+  - Philippine Dorothee Krückebergs; wife of the former estate steward or manager on the Reinen-Neel estate (a manor farm) Johann Heinrich
     Krückeberg, lodger (tenant) at n.13 in Bärenbusch. Luth. Conf.
   - died the 6th January 4 p.m. in Bärenbusch, and was buried the 9th of
     Jan. in Petzen
-  - penumonia/consumption
+  - pneumonia/consumption
   - 54 years old
   - married
   - surviving besides her husband, an only daughter who is married

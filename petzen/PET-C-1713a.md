@@ -32,7 +32,7 @@ Anna Elisabeth Vahlsings from Evesen_____12
 (PET-C-1713a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, *Archion* (<https://www.archion.de/p/d65adbfcf6/> : 2 Feburary
+with images, *Archion* (<https://www.archion.de/p/d65adbfcf6/> : 2 February
 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 299 of 322

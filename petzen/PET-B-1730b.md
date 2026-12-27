@@ -1,8 +1,8 @@
-# 1730 Sophia Margarthe Bleeck Baptism
+# 1730 Sophia Margarethe Bleeck Baptism
 
 ## Record
 
-The 17 December 1730 baptism of Sophia Margarthe Bleeck is found on
+The 17 December 1730 baptism of Sophia Margarethe Bleeck is found on
 {ref}`image 144 <PET-B-1730b>`, the left page, of the "Verzeichnis der
 Getauften und Konfirmierten 1641-1784".
 
@@ -19,7 +19,7 @@ Transliteration
 ```{div}
 :class: doc-text
 den 17 Decembr ist Heinrich Bleeck aus Evesen
-Töchterl[ein]. Sophia Margaretha getauft gevattet
+Töchterl[ein]. Sophia Margaretha getauft gevatterin
 ist gewesen die [j]unge Sandersche aus Berenbusch
 ```
 
@@ -27,7 +27,7 @@ Translation
 
 ```{div}
 :class: doc-text
-On 17 Decembr Sophia Margarethe, the little daugher of Heinrich Bleeck from Evesen,
+On 17 December Sophia Margarethe, the little daughter of Heinrich Bleeck from Evesen,
 was baptized. Godmother was the [young] Sandersche from Berenbusch
 ```
 

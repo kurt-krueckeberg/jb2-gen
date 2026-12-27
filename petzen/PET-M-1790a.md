@@ -32,7 +32,7 @@ Header:
 :class: image-override
 ```
 
-The marriage of Johann Heinrich Kruckeberg is recorded are on page 5 on entry 8:
+The marriage of Johann Heinrich Kruckeberg is recorded on page 5, entry 8:
 
 ```{figure} images/petzen-band2-img5-1.jpg
 :class: image-override

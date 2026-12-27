@@ -15,7 +15,7 @@ Petzen "Verzeichnis der Getaufte und Confirmirte, 1641-1784"
 :class: doc-text
 18) d 27ten Jul: ist des Johan Christian Weilands Einlieger in
     Penzen mit seiner Ehefrau Christine Ilsabei
-    geb Stediegen erzeugtes Söhnlein todtgeborhren
+    geb Stedingen erzeugtes Söhnlein todtgebohren
 ```
 
 ```{note}
@@ -28,7 +28,7 @@ Isabein is a short form of Elisabeth
 :class: doc-text
 18) On 27th July the begotten little son of Johan Christian Weiland
     lodger in Penzen [likely meaning Petzen] and his wife Christine
-    Ilsabei maiden name Stediege was stillborn
+    Ilsabei maiden name Steding was stillborn
 ```
 
 ## Citation

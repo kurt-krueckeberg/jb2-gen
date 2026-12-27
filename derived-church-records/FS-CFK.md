@@ -42,7 +42,7 @@ Gottes in hiesiger Kirche getauft, wobei als Taufzeugen erschienen:
 2) Johann Heinrich Deerberg N. 6 in Evensen,
 3) Jobst Heinrich Krueckeberg von Beerenbusch.
 
-Sein evangelishes lutheranisches Glaubensbekenntnis legte derselbe
+Sein evangelisches lutheranisches Glaubensbekenntnis legte derselbe
 ab am Sonntag Quasimodigeniti 1821.
 
 Derselbe verheiratete sich am 16ten Nov. 1834 mit Jungfrau Luise
@@ -161,7 +161,7 @@ L. Schwerdtmann of Bergkirchen.
 "Philippine Leonore, née Bleeken" is inaccurate. It should be "Philippine Leonore, née Werkmeister".
 ```
 
-Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familenschein** as **family record**.
+Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familienschein** as **family record**.
 "Familienschein des Auswanderers" thus translates as: **Emigrant’s Family Record**.
 
 At the bottom of the document is the name of an official who is "von Bergkirchen" ("from Bergkirchen"). Bergkirchen is

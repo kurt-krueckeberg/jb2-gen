@@ -2,8 +2,8 @@
 
 ## Record
 
-The baptism Maria Eleonore Bleecke occurred on 24 ovembery 1767. It appears
-on {ref}`image 33, page 61 of the baptims entries1 <FRI-B-1767a>`, of the
+The baptism of Maria Eleonore Bleecke occurred on 24 November 1767. It appears
+on {ref}`image 33, page 61 of the baptism entries <FRI-B-1767a>`, of the
 Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen (Register
 of Baptism, Marriages, Deaths) 1758-1804 ".
 
@@ -16,7 +16,7 @@ of Baptism, Marriages, Deaths) 1758-1804 ".
 ```{div}
 :class: doc-text
 64) den 24ten Nov: Maria Eleonore Blecke aus
-    Frille P. Joahn Friedrich Bleeke v. Küteman M.
+    Frille P. Johan Friedrich Bleeke v. Küteman M.
     Anna Margrete Kerckhofs, S. Cathrina Ilse Maria
     Kläsing.
 ```
@@ -29,7 +29,7 @@ terms, see {ref}`abbreviations-in-birth-records`.
 ```{div}
 :class: doc-text
 64) On 24th November Maria Eleonore Blecke from
-    Frille. Father: Joahn Friedrich Bleeke [?] Kütman Mother:
+    Frille. Father: Johan Friedrich Bleeke [?] Kütman Mother:
     Anne Margreta Kerckhof, Sponsor: Cathrina Ilse Maria
     Kläsing.
 ```

@@ -1,4 +1,4 @@
-# 1785 Philippiine Louise Weiland of Evesen Baptism
+# 1785 Philippine Louise Weiland of Evesen Baptism
 
 ## Family and Other Facts
 
@@ -11,7 +11,7 @@
   - Mother
   - Sponsor
 * - Philippina Louise Weiland
-  - Friederich Wilehlm Weiland
+  - Friederich Wilhelm Weiland
   - Evesen 
   - Philippine, widow Scheifer, geb. Waterman 
   - Philippine Maria Beuke of Meinsen 
@@ -35,12 +35,12 @@ geb. Beuke, Krückeberg](PET-D-1819a.md) that she was 54 when she died, meaning 
 been around 21 in 1785.
 
 We don't know for certain that Philippine Maria Beuke of Meinsen is
-Phlippine Dorothea Beucke of Meinsen. 
+Philippine Dorothea Beucke of Meinsen. 
 ```
 
 ## Record
 
-Philippine Louis Weiland’s baptism is found on {ref}`image 34, page 62 <PET-B-1785a>` of the Petzen 
+Philippine Louise Weiland’s baptism is found on {ref}`image 34, page 62 <PET-B-1785a>` of the Petzen 
 *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img34.jpg
@@ -52,7 +52,7 @@ Philippine Louis Weiland’s baptism is found on {ref}`image 34, page 62 <PET-B-
 ```{div}
 :class: doc-text
 29) d 10ten Jul: ist Philippina Louise Weilands des Friederich Wilhelm Weilands aus Evesen
-Einlieger mit seiner Frau Philippine Witwe Scheifer ge[boren] Watermans erzeugte Tochteer
+Einlieger mit seiner Frau Philippine Witwe Scheifer ge[boren] Watermans erzeugte Tochter
 getauft. Gevatterin war Philippine Maria Beuken Meinsen gebürtig
 ```
 

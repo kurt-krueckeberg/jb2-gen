@@ -11,8 +11,8 @@
   - Mother
   - Sponsor
 * - Johann Heinrich Weiland
-  - day laborer in Peezen (Petzen)
   - Jobst Heinrich Weiland
+  - day laborer in Peezen (Petzen)
   - Sophie Dorothee Möller
   - Christine Eleonore, widow of the late cobbler Rinne in Peezen (Petzen)
 ```

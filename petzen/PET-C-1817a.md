@@ -20,14 +20,14 @@
 ## Record
 
 The confirmation of Christine Philippine Krückeberg in 1817, on the 1st Sunday After Easter,
-known as **Sonntag Qadsimodogeniti**, appears on [image 211](PET-C-1817a.md), page 438, entry 6, among the list of Mädchen (girls) confirmed.
+known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817a.md), page 438, entry 6, among the list of Mädchen (girls) confirmed.
 
 Transliteration of Header
 
 ```{div}
 :class: doc-text
 
-Verzeichnis der am Sonntag Quadimodogeniti 1817 konfirmierte Kinder
+Verzeichnis der am Sonntag Quasimodogeniti 1817 konfirmierte Kinder
 
 Knaben
 ```
@@ -37,7 +37,7 @@ Translation of Header
 ```{div}
 :class: doc-text
 
-Register of the children confirmed on Sunday Quadimodogeniti 1817
+Register of the children confirmed on Sunday Quasimodogeniti 1817
 
 Boys
 ```
@@ -57,7 +57,7 @@ Transliteration of Mädchen Entries 5, 6 and 7
 
 Mädchen
 
-Note: Entries 1-4 and those entries after #7 are ommited.
+Note: Entries 1-4 and those entries after #7 are omitted.
 5. Caroline Philippine Windelhacken, Petzen [?ÿ] n. 25
 6. Christine Philippine Krückeberg. Bärenbusch n. 18
 7. Sophie Margarethe Wilharm. Barenbusch n. 9

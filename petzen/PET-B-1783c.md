@@ -1,8 +1,8 @@
-# 1783 Phlippina Eleonore Werkmeister Baptism
+# 1783 Philippina Eleonore Werkmeister Baptism
 
 ## Record
 
-The May 4, 1783, baptism record for Phlippina Eleonore Werkmeister Baptism is on
+The May 4, 1783, baptism record for Philippina Eleonore Werkmeister is on
 {ref}`image 287 <PET-B-1783c>`, left page, the first entry, of the "Verzeichnis
 der Getauften und Konfirmierten 1641-1784".
 
@@ -19,7 +19,7 @@ Transliteration of Baptism Record
 ```{div}
 :class: doc-text
 
-#24 d 4ten May: ist Phlippina Eleonore Werkmeistern des Heinrich Tönnies
+#24 d 4ten May: ist Philippina Eleonore Werkmeistern des Heinrich Tönnies
 Werkmeisters aus Evesen No 11 mit seiner Ehefrau Ilse Maria geb. Mollern
 erzeugte Tochter getauft. die Gevatterin war Ilse Margarethe Brauns aus
 Evesen
@@ -30,14 +30,14 @@ Translation of Baptism Record
 ```{div}
 :class: doc-text
 
-On 4th May Philippina Eleonore Werkmeister, the begotten daugther of
+On 4th May Philippina Eleonore Werkmeister, the begotten daughter of
 Tönnies Werkmeister from Evesen No. 11 and his wife Ilse Maria geb. Moller,
 was baptized. The godmother was Margarethe Braun from Evesen
 ```
 
 ```{note}
 The genitive "s" ending on the father’s and godmother’s surnames were removed, as was
-the "n" ending indicative of a female’s surname.117
+the "n" ending indicative of a female’s surname.
 ```
 
 ## Citation

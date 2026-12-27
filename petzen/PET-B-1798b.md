@@ -65,7 +65,7 @@ is the third entry from the top.
 :class: image-override
 ```
 
-## Transliteration and Translation of Entry 14 on Pages 136 and 137
+## Transliteration and Translation of Entry 24 on Pages 136 and 137
 
 ```{note}
 The dates of her marriage and death, written below her name, have been displayed separately
@@ -79,7 +79,7 @@ The dates of her marriage and death, written below her name, have been displayed
   - Namen des Kindes
   - Namen des Vaters
   - Haus Nro
-  - Orstschaft
+  - Ortschaft
   - Namen der Mutter
   - geb.
   - get.
@@ -104,25 +104,25 @@ Transliteration of dates written below her name
  gest. 11.9.1878
 ```
 
-```{list-table} birth of Anne Christine Eleonore Krückeberg in 1798
+```{list-table} Birth of Christine Louise Krückeberg in 1798
 :header-rows: 1
 
 * - On
     No.
   - Child’s Name
   - Father’s Name
-  - Haus No.
+  - House No.
   - Locality
   - Mother’s name
   - birth.
   - bap.
   - Names of godparent
-* - 3
+* - 24
   - Christine Louise Krückeberg
   - Johann Heinrich Krückeberg
   - 19
   - Evesen
-  - Katharine Sophe Krömer
+  - Katharine Sophie Krömer
   - 26
   - 29
   - Sophie Charlotte Krückeberg from Bärenbusch

@@ -20,9 +20,9 @@
 It was not **Bleeke**. Part of the explanation is
 [here](xref:ancestry/ancestry/proof-arg-philippine-eleonore-werkmeister).
 
-The mother of Philippine Eleonore Werkmesiter was Ilse Marie geb. Möller, who
+The mother of Philippine Eleonore Werkmeister was Ilse Marie geb. Möller, who
 had two marriages. The first was to Johann Heinrich Bleke, on 18
-Februray 1770, with whom she had three daughters.
+February 1770, with whom she had three daughters.
 
 When Johann Heinrich Bleke died in 1779, she married Heinrich Tönnis Werkmeister
 in 1780, and they had a daughter, Philippine Eleonore Werkmeister, who was
@@ -87,7 +87,7 @@ Friedrich Krückeberg’s mother.
 ```
 
 ```{important}
-The baptism sponsor,Hans Heinrich Wilharm of no. 11 Evesen, was Carl
+The baptism sponsor, Hans Heinrich Wilharm of no. 11 Evesen, was Carl
 Friedrich Gottlieb’s brother-in-law. Technically he was his half
 brother-in-law. Here briefly is the explanation.
 
@@ -95,7 +95,7 @@ Hans Heinrich Wilharm was born on [27 August 1760](PET-B-1760a.md). On
 May 8, 1796, he [married Anne Marie Philippine
 Blecke](PET-M-1796a.md), who lived at no. 11 Evesen. Her mother was Ilse Marie Möller, who
 married Johann Heinrich Bleke of no. 11 Evesen on 18 February 1770.
-Together they had three daughters together, the first daughter was Anne
+Together they had three daughters; the first daughter was Anne
 Marie Philippine Blecke, who was born on 11 July 1773. She married Hans
 Heinrich Wilharm on [27 August 1797](PET-M-1797a.md).
 
@@ -103,7 +103,7 @@ She [died on 11 April 1797](PET-D-1797a.md), the day after their
 child, Hans Heinrich Wilharm was [born on 10 April
 1779](PET-B-1797a.md).
 
-After Hans Heinrich Wilharms first wife, Anne Marie Philippine Blecke died,
+After Hans Heinrich Wilharm’s first wife, Anne Marie Philippine Blecke died,
 he married her sister, Sophie Ernestine Blecke, on [27
 August 1797](PET-M-1797a.md).
 
@@ -119,10 +119,10 @@ Thus Carl Friedrich Gottlieb Krückeberg’s mother-in-law, Ilse Marie geb.
 Möller, was also the mother-in-law of Hans Heinrich Wilharm.
 
 Carl Friedrich Gottlieb Krückeberg’s wife, Philippine Eleonore Werkmeister,
-was the half sister of Hans Heinrich Wilharm wife, Sophie Ernestine Blecke.
+was the half sister of Hans Heinrich Wilharm’s wife, Sophie Ernestine Blecke.
 
 Ilse Marie then married Heinrich Tönnis Werkmeister, and they resided at
-no. 11 Evesen. We know this because their
+no. 11 Evesen.
 ```
 
 :::{admonition} Meaning of Einlieger
@@ -131,7 +131,7 @@ no. 11 Evesen. We know this because their
 things: his trade (tailor) and his social/tenurial position (Einlieger). An
 Einlieger in early-19th-century rural Germany was typically a lodger or
 subtenant without a full farm or house place of their own—part of the
-unterbäuerliche (sub-peasant) strata who lived “in” an existing palce/holding rather
+unterbäuerliche (sub-peasant) strata who lived “in” an existing place/holding rather
 than as the recognized holder of it.
 
 So “Einlieger in Nr. 14” very strongly suggests that Carl Friedrich Gottlieb
@@ -240,7 +240,7 @@ As mentioned above, the maiden name **Bleeken** is in error in the church regist
 * - 20
   - Carl Friedrich Krückeberg
   - the 2nd child and 1st son
-  - Born 21th May 8 o’clock in the evening in Bärenbusch
+  - Born 21st May 8 o’clock in the evening in Bärenbusch
   - baptized the 24th May in the church
   - Carl Friedrich Gottlieb Krückeberg. Tailor and free farm laborer in n. 14 in Bärenbusch. Luth. Conf.
   - Philippine Leonore born Blecken from no. 11 in Evesen, Luth Conf.

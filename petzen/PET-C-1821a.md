@@ -14,7 +14,7 @@ Quasimodogeniti Sunday in 1821 was on April 8th, 1821.
 
 * - Name
   - Address
-  - Date of Confrimation
+  - Date of Confirmation
   - Approximate Age
   - Approximate Birth Year
 * - Carl Friedrich Krückeberg
@@ -43,7 +43,7 @@ Transliteration of Header for page 449
 ```{div}
 :class: doc-text
 
-Verzeichnis der am Sonntage Quasidmodgeniti
+Verzeichnis der am Sonntage Quasimodogeniti
 1821 Confirmierten Kinder - aus dem Schaumb.[Schaumburg inferred]
 ```
 

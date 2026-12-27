@@ -3,7 +3,7 @@
 ## Record
 
 The baptism of Hans Otto is on [image 89](PET-B-1696a.md), right-hand page,
-2nd entry from the "Register of Baptism and Confirmed of the Petzen
+2nd entry from the "Register of Baptisms and Confirmations of the Petzen
 Parish, 1641-1784".
 
 ```{figure} images/petzen-band1a-img89.jpg
@@ -32,7 +32,7 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 ```{div}
 :class: doc-text
 
-Anna Elisbeth Notmaier, with Kückeberg from Bückeburg,
+Anna Elisabeth Notmaier, with Kückeberg from Bückeburg,
 an illegitimately begotten little son named Hans Otto,
 baptized on February 2nd.
 Godparent: Notmaÿer in Berenbusch.

@@ -12,7 +12,7 @@ The 28 February 1745 burial of Henrich Wilhelm Weiland from Behrenbusch is on {r
 
 ```{div}
 :class: doc-text
-d 28t Dito Jost Henirch Weiland in Behrenbusch ein Söhnlein [Henrich?] Wilhem begraben laßen 2 Jahr 16 [Wochen/Tage?]
+d 28t Dito Jost Henrich Weiland in Behrenbusch ein Söhnlein [Henrich?] Wilhelm begraben laßen 2 Jahr 16 [Wochen/Tage?]
 ```
 
 
@@ -21,7 +21,7 @@ d 28t Dito Jost Henirch Weiland in Behrenbusch ein Söhnlein [Henrich?] Wilhem b
 
 ```{div}
 :class: doc-text
-On February 28, the little son of Jost Henrich Weiland of Behrenbusch, Henrich Wilhem,
+On February 28, the little son of Jost Henrich Weiland of Behrenbusch, Henrich Wilhelm,
   was buried. [age] 2 years 16 [weeks/days?]
 ```
 

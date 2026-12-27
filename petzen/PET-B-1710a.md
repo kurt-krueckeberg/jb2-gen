@@ -3,7 +3,7 @@
 ## Record
 
 The baptism of Henrich Bleecke is on [image 117](PET-B-1710a.md), left-hand
-page, 3nd entry from the top, of the Petzen "Verzeichnis der Getauften
+page, 3rd entry from the top, of the Petzen "Verzeichnis der Getauften
 und Konfirmierten 1641-1784".
 
 ## Image 117

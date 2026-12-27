@@ -28,7 +28,7 @@ The May 8, 1757, burial of Anna Maria Krückeberg from Berenbusch appears on {re
 
 ```{div}
 :class: doc-text
-d 8t Maii Anna Maria Krückebergs aus Berenbusch begraben alt 56 Jarhe
+d 8t Maii Anna Maria Krückebergs aus Berenbusch begraben alt 56 Jahre
 ```
 
 ## Translation

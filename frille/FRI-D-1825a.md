@@ -34,7 +34,7 @@ Translation of page header: **Deaths in 1825**.
   - Ob der Verstorbene einen
     Gatten und majorenne
            oder
-    minorennne Kinder hinterlassen.
+    minorenne Kinder hinterlassen.
   - Tag und Stunde
        des Todes
     in Buchstaben und
@@ -72,7 +72,7 @@ Translation of page header: **Deaths in 1825**.
   - Masern
   - Kein Arzt
     gebe
-  - Fünfzehten (15)
+  - Fünfzehnten (15)
        Maÿ
   - Frille
 ```
@@ -101,7 +101,7 @@ Translation of page header: **Deaths in 1825**.
 * - 14
   - Carl Friederich Bleeke
     third son of Johann
-    Heinrich Bleeke, colonist at No. 16
+    Heinrich Bleeke, Colon at No. 16
     in Leteln
   - 
   - 1
@@ -119,7 +119,7 @@ Translation of page header: **Deaths in 1825**.
 
 ## Record
 
-Evangelische Gemeinde Frille, Kreis Minden, "Verstorbene im Jarh 1825", entry #14 for Carl Friederich Bleeke, died
+Evangelische Gemeinde Frille, Kreis Minden, "Verstorbene im Jahr 1825", entry #14 for Carl Friederich Bleeke, died
 11 May 1825, Kirchenbuchduplikat, B 168 (GHT 1815–1830), Personenstandsarchiv Westfalen-Lippe,
 Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe, Detmold.
 Digital images: Landesarchiv NRW, [www.archive.nrw](https://www.archive.nrw.de) (accessed 6 December 2025).

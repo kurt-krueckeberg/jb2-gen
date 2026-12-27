@@ -1,4 +1,4 @@
-# 1730 Hans Hermann Weiland of Berenbsuch Marriage
+# 1730 Hans Hermann Weiland of Berenbusch Marriage
 
 ## Family and Other Facts
 
@@ -43,13 +43,13 @@ The 17 September 1730 marriage record is found on {ref}`image 38 <1730a>` of the
 
 ```{div}
 :class: doc-text
-Den 17ten Septemb. ist Hanß Hermann Weÿland auß Berenbusch so Schloß-Granadier zu Bückeburg mit Ilsen Marien Vahllsings auß Everen copuliret
+Den 17ten Septemb. ist Hanß Hermann Weÿland auß Berenbusch so Schloß-Granadier zu Bückeburg mit Ilsen Marien Vahlsings auß Everen copuliret
 ```
 
 ## Translation
 
 ```{important}
-Because the Count of Schumaburg-Lippe personally ruled Schaumburg-Lippe
+Because the Count of Schaumburg-Lippe personally ruled Schaumburg-Lippe
 from his court, the palace was also, in a broader sense, the **political and
 administrative center of the county**. But *Schloss* itself does not mean “seat
 of government” as an institution; it means the **palace or castle-residence

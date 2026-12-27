@@ -9,7 +9,7 @@
   - Father
   - Baptism Date
   - Residence
-* - Rudolphian Margaretha Elisabeth
+* - Rudolphina Margaretha Elisabeth
   - Johann Heinrich
   - 13 Jan. 1731
   - Berenbusch
@@ -46,7 +46,7 @@ last entry on the page, of the Petzen *Verzeichnis der Getauften und Konfirmiert
 ```{div}
 :class: doc-text
 13 Januarÿ ist Johann Heinrich Krückeberg aus Berenbusch Töchterl[ein]:
-Rudolphina Margaretha Elisabeth getafut. Gevatterin sind gewesen Rudolpha
+Rudolphina Margaretha Elisabeth getauft. Gevatterin sind gewesen Rudolpha
 Mönhkhoffs, Margaretha Elisabeth Bormanns, Anna Elisabeth Weÿland, und
 Anna Margareth Stedings aus Berenbusch
 ```
@@ -56,7 +56,7 @@ Anna Margareth Stedings aus Berenbusch
 ```{div}
 :class: doc-text
 On 13 January Johann Heinrich Krückeberg from Berenbusch's little
-daughter Rudolphian Margaretha Elisabeth was baptized. Sponsors were
+daughter Rudolphina Margaretha Elisabeth was baptized. Sponsors were
 Rudolphine Mönhkhoff, Margaretha Elisabeth Bormann, Anna Elisabeth
 Weÿland, and Anna Margareth Steding from Berenbusch
 ```

@@ -9,7 +9,7 @@ Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/ar
 :class: image-override
 ```
 
-Transliteration of page header: **Geborne und Getaufte im Jarhe 1836**.
+Transliteration of page header: **Geborne und Getaufte im Jahre 1836**.
 
 Translation of page header: **Born and Baptized in the year 1836**.
 
@@ -27,7 +27,7 @@ Translation of page header: **Born and Baptized in the year 1836**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

@@ -12,7 +12,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{important}
 Based on the age at death of one year and six months, and the fact that no other children
-were born to this couple until 1808, we know that **Anne Philipiine** is the same as
+were born to this couple until 1808, we know that **Anne Philippine** is the same as
 **Philippine Caroline** Weiland, who was {ref}`born in 1805 <pet-b-1805a>`. 
 Furthermore, the given name Philippine is shared in common.
 ```
@@ -26,7 +26,7 @@ Furthermore, the given name Philippine is shared in common.
   - Name, Religion, Gewerbe, Eltern, Geburts- und Wohnort des
     Verstorbenen
   - Zeit u. Ort des Todes und des Begräbnisses
-  - Usrache des
+  - Ursache des
     Todes
   - Alter
   - Ledig oder verheÿrathet
@@ -46,7 +46,7 @@ Furthermore, the given name Philippine is shared in common.
 :header-rows: 1
 
 * - No.
-  - Name, Religion, Trade, Parents, Birth and Residence of the Descedent
+  - Name, Religion, Trade, Parents, Birth and Residence of the Decedent
   - Time and Place of Death and of Burial
   - Cause of Death
   - Age

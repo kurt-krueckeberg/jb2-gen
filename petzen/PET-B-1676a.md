@@ -44,7 +44,7 @@ Kiesen [Riesen?] Nahmens Anna
 :class: doc-text
 Wolter Weiland’s daughter, Anna Catharina Eleonora, was baptized on 27
 August. Sponsors were Johan Halvekop’s sister and a girl from the [Reisen?
-(the name of a farm of holding?)] named Anna.  
+(the name of a farm or holding?)] named Anna.  
 ```
 
 ## Citation

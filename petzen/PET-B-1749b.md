@@ -19,7 +19,7 @@
 
 ## Record
 
-The 29 September, 1749, baptism of Johann Henrich Weiland is on {ref}`image 179 <PET-B-1749b>` from the "Register of Baptism and Confirmed of the
+The 29 September, 1749, baptism of Johann Henrich Weiland is on {ref}`image 179 <PET-B-1749b>` from the "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784".
 
 ```{figure} images/petzen-band1a-img179.jpg
@@ -27,8 +27,6 @@ Petzen Parish, 1641-1784".
 ```
 
 ## Transliteration
-
-**TODO:** Check Safferberg
 
 ```{div}
 :class: doc-text
@@ -40,8 +38,8 @@ Sohn getauft: Gevattern Stahlhut Sen., Sassenberg u Brand
 
 ```{div}
 :class: doc-text
-On Sept. 29, Johann Henrich, son of Johan Henrich Weiland innkeeper/tavern keeper
-at Nammen, was baptized. Godfathers: Stahlhut senrior, Sassenberg and Brand.  
+On Sept. 29, Johann Henrich, son of Johan Herman Weiland, innkeeper/tavern keeper
+at Nammen, was baptized. Godfathers: Stahlhut senior, Sassenberg and Brand.  
 ```
 
 ## Citation

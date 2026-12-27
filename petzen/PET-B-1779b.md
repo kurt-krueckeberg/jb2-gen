@@ -39,7 +39,7 @@ Carl Friedrich Gottlieb Kruckeberg was baptized on April 18, 1779, in Petzen.
 
 Carl Friderich Gottlieb Kruckeberg’s (this is how the surname was spelled in
 his baptism entry) baptism is on {ref}`image 264, right page, entry no.  15 <PET-B-1779b>`
-from the  "database with images (Register of Baptism and Confirmed of the Petzen Parish,
+from the  "database with images (Register of Baptisms and Confirmations of the Petzen Parish,
 1641-1784)".
 
 
@@ -51,7 +51,7 @@ from the  "database with images (Register of Baptism and Confirmed of the Petzen
 
 A *Hofmeister* is defined in Thode’s German-English Genealogical Dictionary as:
 
-"adminstrator of a manorial estate; child's tutor"
+"administrator of a manorial estate; child's tutor"
 
 In the entry, Otto Rösener is the *Hofmeister auf der Hockersaue*. "Hocker
 Aue" also appears in image 274 in the baptism record of 
@@ -111,7 +111,7 @@ baptism record it appears as **aue**, **Höckersaue**.
 
 * - 15)         
     `+`  13 [May] 1838  
-  -  On 18th April[of 1779] April Carl Friderich Gottlieb Kruckeberg was
+  -  On 18th April[of 1779] Carl Friderich Gottlieb Kruckeberg was
      baptized, the begotten son of Johann Heinrich Krückeberg from Berenbusch,
      by his wife Anna Maria geb. Schekel
      The godfather was Otto Rösener estate administrator[or: child's tutor]

@@ -30,7 +30,7 @@
 
 This baptism is recorded on {ref}`image 52 on Archion <PET-B-1791a>` of Petzen Kirchenbuch volume 2.
 
-## Image of Baptism Recrd
+## Image of Baptism Record
 
 ```{figure} images/petzen-band2-img52-header.jpg
 :class: image-override
@@ -52,16 +52,16 @@ Transliteration and translation of entry 12, baptism of Friderich Wilhelm Krück
 12) d. 25ten Apr: ist getauft Friderich Wilhelm Krückeberg
 des Johann Heinrich Krückebergs aus Evesen Noo
 mit seiner Ehefrau Catherine Margaretha geb.
-Crömern ergeugter Sohn. Gevatter war Johann
+Crömern erzeugter Sohn. Gevatter war Johann
 Heinrich Krückeberg aus Berenbusch
 ```
 
 ```{div}
 :class: doc-text
 
-12) One 25th Apr. Friderich Wilhelm Krückeberg was baptized,
+12) On 25th Apr. Friderich Wilhelm Krückeberg was baptized,
 the begotten son of Johann Heinrich Krückebergs from Evesen Num.
-and his wife Ehefrau Catherine Margaretha born
+and his wife Catherine Margaretha born
 Crömer. Godfather was Johann Heinrich Krückeberg from Berenbusch
 ```
 

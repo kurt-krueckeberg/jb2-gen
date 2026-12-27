@@ -1,4 +1,4 @@
-# 1718 Hans Henrich Weÿland of Berenbsuch Burial
+# 1718 Hans Henrich Weÿland of Berenbusch Burial
 
 ## Record
 
@@ -14,7 +14,7 @@ Getrauten und Gestorbenen 1641-1784*.
 
 ```{div}
 :class: doc-text
-d. 13. Febr: Nachmittags ist Hanß Henrich Weÿland auß Bernebusch beerdiget
+d. 13. Febr: Nachmittags ist Hanß Henrich Weÿland auß Berenbusch beerdiget
 seines alters 37 Jahr 6 Wochen.
 ```
 
@@ -40,7 +40,7 @@ precise day cannot be deciphered. See Hans Henrig Weiland's [1680 baptism record
 
 ```{div}
 :class: doc-text
-On 13 February, in the afternoon, Hans Heinrich Weiland of Bernebusch was
+On 13 February, in the afternoon, Hans Heinrich Weiland of Berenbusch was
 buried, aged 37 years and 6 weeks.
 ```
 

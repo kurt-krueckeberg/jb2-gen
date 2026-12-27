@@ -2,7 +2,7 @@
 
 ## Record
 
-The baptism record Anne Marie Christine Wilharm is found on {ref}`image 71 <PET-B-1798c>` of the Petzen parish’s Verzeichnis der Getauften, Konfirmierten, Getrauten und
+The baptism record of Anne Marie Christine Wilharm is found on {ref}`image 71 <PET-B-1798c>` of the Petzen parish’s Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827.
 
 ## Image of Baptism Record

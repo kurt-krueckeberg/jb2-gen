@@ -52,17 +52,17 @@ no. 11 Evesen.
 ```{list-table} 11 April 1797 Death Record fo Anne Marie Philippine Wilharm
 :header-rows: 1
 
-* - Anzahl
-  - Nahmen
-  - Ortschaft
-  - Hausnummer
-  - Krankheit
-  - Alter
-    Jahre
-  - Alter
-    Wochen
-  - gestorben
-  - begraben
+* - Number
+  - Name
+  - Locality
+  - House No.
+  - Illness
+  - Age
+    in Years
+  - Age
+    in Weeks
+  - died
+  - buried
 * - 17
   - Anne Marie Philippine Wilharm, wife of Hans Heinrich Wilharm
   - Evesen

@@ -1,9 +1,9 @@
-# 1785 Stillborn son of John Heinrich of No. 21 Evesen Weiland
+# 1785 Stillborn Son of Johann Heinrich Weiland of No. 21 Evesen
 
 ## Record
 
-The stillborn son of Johann Heinrich Weiland’s is on image 34 
-{ref}`page 63 <PET-B-1785b>`, entry 38, of Petzen Kirchenbuch volume 2.
+The stillborn son of Johann Heinrich Weiland is on image 34 
+{ref}`page 63 <PET-B-1785b>`, entry 38, of the Petzen Kirchenbuch volume 2.
 
 ```{figure} images/petzen-band2-img34-right.jpg
 :class: image-override
@@ -21,8 +21,8 @@ auf die Welt gekommen
 
 ```{div}
 :class: doc-text
-38) On 23th Sept: the begotten son of Johann Heinrich Weilands from Evesen 
-No 21 and his wife Katheine Elisabeth 
+38) On 23rd Sept: the begotten son of Johann Heinrich Weilands from Evesen 
+No 21 and his wife Katherine Elisabeth 
 born Bornemann came into the world dead.
 ```
 

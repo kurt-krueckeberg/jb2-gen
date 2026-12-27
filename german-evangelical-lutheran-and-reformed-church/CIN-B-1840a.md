@@ -1,4 +1,4 @@
-# 1840 Carl Freidrich Wilhelm Bleeke Confirmation
+# 1840 Carl Friedrich Wilhelm Bleeke Confirmation
 
 The confirmation is recorded on {ref}`page 172, of the PDF of volume 1 <CIN-B-1840b>`, of the Kirchenbuch of the
 Deutsche Evangelisch-Lutherische und Reformierte Kirche (North German Lutheran Church) of Cincinnati.
@@ -45,7 +45,7 @@ Its translation:
 
 (CIN-B-1840b)=
 
-[CIN-B-1840b] German Evangelical Lutheran and Reformed Church(Nord deutschlische lutheranische Kirche), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
+[CIN-B-1840b] German Evangelical Lutheran and Reformed Church(Nord deutsche lutheranische Kirche), 1814-1848. Kirchenbuch 1814-1848, Volume 1.
 ([http:753629](http://hdl.handle.net/2374.UC/753629) : 25 February 2025), path: The Archives and Rare Books Library, University of Cincinnati > Third German Protestant Church Records >
 German Evangelical Lutheran and Reformed Church, 1814-1848 >  page 172 of PDF
 

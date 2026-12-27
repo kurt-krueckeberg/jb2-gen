@@ -21,7 +21,7 @@ d 29t Decembris Wilhelm Weiland von Sanders Stette zu Berenbusch begraben æt. 3
 
 ```{div}
 :class: doc-text
-On December 29, Wilhelm Weiland of Sander's place at Berenbsuch was buried age 36.
+On December 29, Wilhelm Weiland of Sander's place at Berenbusch was buried age 36.
 ```
 
 ## Citation
@@ -29,5 +29,5 @@ On December 29, Wilhelm Weiland of Sander's place at Berenbsuch was buried age 3
 (PET-D-1751b)=
 
 "Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<https://www.archion.de/p/3e5aa91246/> : 11 Spetember 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
+with images, *Archion* (<https://www.archion.de/p/3e5aa91246/> : 11 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 173 of 239

@@ -1,6 +1,6 @@
 # 1822 Heinrich Friedrich August Krückeberg Baptism
 
-The birth record for Heinrich Friedrich August Krückeberg of Thüste is found on {ref}`image 114 <WAL-B-1822a>` of the Wallensen parishs church register volume for the
+The birth record for Heinrich Friedrich August Krückeberg of Thüste is found on {ref}`image 114 <WAL-B-1822a>` of the Wallensen parish church register volume for the
 years 1807 to 1848. Below is the image:
 
 ```{figure} images/wallensen-krichenbuch-1807-1848-img114.jpg
@@ -26,7 +26,7 @@ years 1807 to 1848. Below is the image:
     Zeug[en]: Christian Marhen[cke] Wilh.
     Ohlbotters [??], Heinrich Muh[d/s], Friedrich
     Douns [??]
-  - Krüeckeberg Thuste
+  - Krückeberg Thuste
 ```
 
 ## Citations

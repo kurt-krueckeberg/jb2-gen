@@ -1,13 +1,13 @@
-# 1760 Charlotte Louse Henriette Bleeke Baptism
+# 1760 Charlotte Louise Henriette Bleeke Baptism
 
 ## Record
 
-The baptism Charlotte Loyse[Louise] Heiniette Bleecke occurred on 18 July
+The baptism of Charlotte Loyse[Louise] Henriette Bleecke occurred on 18 July
 1760. It appears on {ref}`page 16, on image 11 <FRI-B-1760a>`, of the
 Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
 (Register of Baptism, Marriages, Deaths) 1758-1804 ", on image 11 of 388.
 
-The birth and baptism of Charlotte Loyse(Louise) Heinriette Bleeckeis
+The birth and baptism of Charlotte Loyse(Louise) Henriette Bleecke is
 recorded on entry number 33 on {ref}`page 16 <FRI-B-1760a>` (of the baptism
 pages).
 
@@ -19,7 +19,7 @@ pages).
 
 :::{admonition} Remarks on Entry 33
 
-**Kriegesrätin** is the or widow of a **Kriegsrat**, a war councillor.
+**Kriegesrätin** is the wife or widow of a **Kriegsrat**, a war councillor.
 :::
 
 ```{record}

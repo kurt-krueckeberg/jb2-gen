@@ -38,8 +38,8 @@ The January 19, 1744, baptism entry of Johann Henrich Krückeberg is found on {r
 ```
 
 ```{note}
-Due to the poor quality of the text, it is unclear word precedes "Johann
-Henrich". Is it the first of three given names? It is might be
+Due to the poor quality of the text, it is unclear which word precedes "Johann
+Henrich". Is it the first of three given names? It might be
 **benahmsen**, with **benahmsen** likely just another form of **benamsen**,
 colloquial for *benennen*, "to name somebody or something after, or for".
 ```
@@ -50,7 +50,7 @@ colloquial for *benennen*, "to name somebody or something after, or for".
 :class: doc-text
 Anno 1744
 
-[First three entries from 1744 ommitted...]
+[First three entries from 1744 omitted...]
 
 d. 19 dito Krückeberg ein Söhnlein taufen laßen
 benamset Johann Henrich. Gevatter sind G[eorg]
@@ -59,8 +59,8 @@ Sohn von Nordholtz.
 ```
 
 ```{note}
-- **dito** means **ditto** and thus the month of **Janua** (Janmuary).
-- The verb **benahmset** is apparently **benamset**, whose inifinitive is benennt meaing **to name**.
+- **dito** means **ditto** and thus the month of **Janua** (January).
+- The verb **benahmset** is apparently **benamset**, whose infinitive is benennen meaning **to name**.
 - There are a few undecipherable words are written very small, raised above the line
 that begin before the word 'Sohn'
 ```
@@ -71,7 +71,7 @@ that begin before the word 'Sohn'
 :class: doc-text
 In the year 1744
 
-[First three entries from 1744 ommitted...]
+[First three entries from 1744 omitted...]
 
 On the 19th of the same month [January], Krückeberg had a little son baptized,
 named Johann Henrich. The sponsors were Georg

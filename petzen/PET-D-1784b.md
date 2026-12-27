@@ -1,8 +1,8 @@
-# 1784 Philippine Eleonore Weiland of not specified Burial
+# 1784 Philippine Eleonore Weiland Burial
 
 ## Record
 
-The 4 May 1784 burial of Philippine Eleonore Weiland from not specified is on {ref}`image 236 <PET-D-1784b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 4 May 1784 burial of Philippine Eleonore Weiland is on {ref}`image 236 <PET-D-1784b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img236-weiland1.png
 :class: image-override

@@ -32,7 +32,7 @@ Konfirmierten 1641-1784*.
 d 7t Octobr hat die h. Tauffe empfangen des Johann Heinrich
 Blecken aus Evesen No 11 mit seiner Ehefrau Anna
 Maria Elisabeth Moellern erzeugtes Söhnlein. Er wurde
-benant Johan Heinrich von dem jünigsten Bleken des
+benant Johan Heinrich von dem jüngsten Bleken des
 Kindes Vaters Brüdern.
 ```
 
@@ -52,7 +52,7 @@ Bleken, the brother of the child's father.
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/cb78f2bd89/> : 2 Feb.
-2026), path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > KirchenbÃ¼cher
+2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 231 of 322
 

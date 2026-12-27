@@ -47,7 +47,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
   - Friedrich Wilhelm
     Weiland Colonus aus n. 31
     Röcke Luth. Conf.
-  - Caroliine Louise geb.
+  - Caroline Louise geb.
     Lauen aus Röcke
   - wohnen
     auf n. 31
@@ -78,7 +78,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
     Parents
   - Baptism Witnesses
 * - 34.
-  - Wilhelmine Lenore Weilands
+  - Wilhelmine Lenore Weiland
     married Schmöë in Bergdorf 1839
   - the 3rd
     child and
@@ -93,7 +93,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
   - Friedrich Wilhelm
     Weiland Colon from n. 31
     in Röcke. Luth. Conf.
-  - Caroliine Louise born
+  - Caroline Louise born
     Lauen from Röcke
   - live
     at n. 31

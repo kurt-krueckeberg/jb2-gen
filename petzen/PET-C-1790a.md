@@ -4,11 +4,11 @@
 
 The confirmation of Friderich Wilhelm Weiland, in 1790, on Quasimodogeniti
 (the 1st Sunday After Easter), is found on [ANNO 1790 entry 8](PET-C-1790a.md) of Petzen Kirchenbuch volume Verzeichnis der Getauften, Konfirmierten,
-Getrauten und Gestorbenden 1785-1827.
+Getrauten und Gestorbenen 1785-1827.
 
 ## Confirmation Image
 
-Image 190 shows the recorded name of Christina Krückebergen of Berenbusch listed as entry 10 among those confirmed in 1789:
+The image shows the recorded name of Friderich Wilhelm Weiland of Evesen No. 20, listed as entry 8 among those confirmed in 1790:
 
 ```{figure} images/petzen-band2-img190-fwweiland.jpg
 :class: image-override

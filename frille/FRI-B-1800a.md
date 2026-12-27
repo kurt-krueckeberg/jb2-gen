@@ -4,7 +4,7 @@
 
 Christian Friderich Bleeke’s baptism and birth is recorded on page 283 of
 the Frille parish "Verzeichnis der Getauften, Getrauten, Gestorbenen
-(Register of Baptism, Marriages, Deaths) 1758-1804 ", image 152 of 388 It
+(Register of Baptism, Marriages, Deaths) 1758-1804 ", image 152 of 388. It
 is on {ref}`image 152 <FRI-B-1800a>`. The birth and baptism year appears on
 page 283. His birth and baptism is the 70th of the year.
 
@@ -20,7 +20,7 @@ on image 152:
 ```{record}
 70)  d. 25tn/28ten Dec. Christian Friderich Bleeke aus
 Pr[eußen]  Leteln. P. Christian Friderich Bleeke. M. Anne
-Margarthe Volckenings. Sp[for godparent]. Carl Friderich Hartman
+Margarethe Volckenings. Sp[for godparent]. Carl Friderich Hartman
 ```
 
 **Pr.** below the record number stands for Preußen (Prussia), the state in which the
@@ -31,7 +31,7 @@ member lived. For why the parish noted this, and a map of the border, see
 terms, see {ref}`abbreviations-in-birth-records`.
 
 ```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
+The parish of Frille had members from two different states, Preußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
 Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**
@@ -43,7 +43,7 @@ written immediately below the entry number to denote the state of subject of the
 ```{record}
 70)  On 25th/28th Dec. Christian Friderich Bleeke from
 Pr[ussia]  Leteln. Father: Christian Friderich Bleeke. Mother: Anne
-Margarthe Volckening. Sponsor: Carl Friderich Hartman
+Margarethe Volckening. Sponsor: Carl Friderich Hartman
 ```
 
 ## Citation

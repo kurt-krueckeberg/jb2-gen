@@ -11,7 +11,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 ## Transliteration and Translation
 
-Transliteration of page header: **Geborene und Getaufte im Jarhe 1823**.
+Transliteration of page header: **Geborene und Getaufte im Jahre 1823**.
 
 Translation of page header: **Born and Baptized in the year 1823**.
 
@@ -29,7 +29,7 @@ Translation of page header: **Born and Baptized in the year 1823**.
     ehelich
     oder
     unehelich.
-  - Vor- and Zuname
+  - Vor- und Zuname
     des Vaters,
     auch Stand desselben
   - Vor- und Zuname

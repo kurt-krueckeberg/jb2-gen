@@ -43,10 +43,10 @@ Kirchenbuch: Verzeichnis der Getauften und Konfirmierten 1641-1784.
 
 ```{div}
 :class: doc-text
-d 17t Mart. hat dhl [die heilige] Taufe empfangen des Friderich Wilhelm Wilands aus Evesen
+d 17t Mart. hat dhl [die heilige] Taufe empfangen des Friderich Wilhelm Weilands aus Evesen
 No. 20 mit seiner Ehefrau Anna Maria geb. Weilands erzeugtes Töchterlein.
 Sie wurde genannt Anna Philippina Maria von des Deerbergs aus Evesen
-Ehefrau und Möllers aus Heßen [Heeßen]Ehefrau wie auch des Bruns Ehefrau aus
+Ehefrau und Möllers aus Heßen [Heeßen] Ehefrau wie auch des Bruns Ehefrau aus
 Berenbusch.
 ```
 
@@ -54,7 +54,7 @@ Berenbusch.
 
 ```{div}
 :class: doc-text
-On 17 March, the little daughter of Friderich Wilhelm Wiland of Evesen No.
+On 17 March, the little daughter of Friderich Wilhelm Weiland of Evesen No.
 20 and his wife Anna Maria, geb. Weiland, received holy baptism. She was
 given the name Anna Philippina Maria by Deerberg’s wife of Evesen, Möller’s
 wife of Heeßen, and Brun’s wife of Berenbusch.

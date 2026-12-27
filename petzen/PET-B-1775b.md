@@ -46,13 +46,13 @@ Getauften und Konfirmierten, 1641-1784".
     Berenbusch
 ```
 
-## Trasnlation
+## Translation
 
 ```{div}
 :class: doc-text
 10) On September 10th Anna Christina Maria Krückeberg was
-    baptized, the begotton daughter of Johann Heinrich Krückeberg
-    from Berenbusch, by his wife Marie Elisabeth born Schekele
+    baptized, the begotten daughter of Johann Heinrich Krückeberg
+    from Berenbusch, by his wife Anna Marie Elisabeth born Schekele
     The godmother was the young Mostin from Berenbusch
 ```
 

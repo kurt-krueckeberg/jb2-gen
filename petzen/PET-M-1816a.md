@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Decmeber 1, 1816, Marriage of Christine Louise Krückeberg
+```{list-table} December 1, 1816, Marriage of Christine Louise Krückeberg
 :header-rows: 1
 
 * - 
@@ -116,65 +116,15 @@ Transliteration of pages 704 and 705 header
 ```
 
 ```{note}
-The address of the bride is not actually given, only the adrress of her later father. She is described as:
+The address of the bride is not actually given, only the address of her late father. She is described as:
 
 ```{div}
 :class: doc-text
 
-Maiden Christine Louise Krückebergs, the surving daugher of the late Johann Heinrich Krückeberg n. 19 in Evesen
+Maiden Christine Louise Krückebergs, the surviving daughter of the late Johann Heinrich Krückeberg n. 19 in Evesen
 ```
 
-```{list-table} Facts for Groom’s Father
-:header-rows: 1
-
-* - Name
-  - Address
-* - Johann Heinrich Krückeberg
-  - no. 22 in Röckae
-```
-
-```{list-table} Factrs for Bride’s Late Father
-:header-rows: 1
-
-* - Name
-  - Address
-  - Status
-* - Albrecht Klöpper
-  - mo. 19 Evesen
-  - Deceased
-```
-
-## Record
-
-On 1 December 1816 Christine Louise Krückeberg, daughter of Johann Heinrich
-Krückeberg, married Johann Heinrich Klöpper.
-This marriage is found on {ref}`image 339, on pages 704 and 705 <PET-M-1816a>` in the
-Petzen Kirchenbuch: Verzeichnis der Getauften, Konfirmierten, Getrauten und
-Gestorbenen 1785-1827.
-
-## Pages 704 and 705
-
-Page heading on page 704:
-
-```{figure} images/petzen-band2-img339-704.jpg
-:class: image-override
-```
-
-Page 705 heading portion:
-
-```{figure} images/petzen-band2-img339-705.jpg
-:class: image-override
-```
-
-Transliteration of pages 704 and 705 header
-
-```{div}
-:class: doc-text
-
-704             Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)          im Jahr (in year) 1816                      705
-```
-
-```{list-table} Marriage entry No. 1.
+```{list-table} Marriage entry No. 8.
 :header-rows: 1
 
 * - Zahl
@@ -182,16 +132,16 @@ Transliteration of pages 704 and 705 header
   - Name, Religion Geburts u. Wohnort der Braut
   - Zeit u. Ort  der Proclamation
   - Zeit u. Ort der Kopulation
-  - der kopulirende Prädiger
+  - der kopulirende Prediger
   - Kopulations Zeugen
   - Bemerkungen
 * - 8
-  - Jungeselle Johann Heinrich Klöpper, ehelicher Sohn des Albrecht Klöpper no. 22 in Röcke. Luth. Conf.  u. jetzt 29
+  - Junggeselle Johann Heinrich Klöpper, ehelicher Sohn des Albrecht Klöpper no. 22 in Röcke. Luth. Conf.  u. jetzt 29
     Jahre alt
     get. 10.10.1790
     gest. 25.12.1853
   - Jungfrau Christine Louise
-    Krückebergs, des verstorbeneen Johann Heinrich Krückeberg n. 19 in Evesen hinterlassene eheliche Tochter. Luth.
+    Krückebergs, des verstorbenen Johann Heinrich Krückeberg n. 19 in Evesen hinterlassene eheliche Tochter. Luth.
     Conf. u. jetzt 19. Jahr alt
     geb. 26.4.1798
     gest. 11.9.1878

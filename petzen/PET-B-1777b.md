@@ -46,7 +46,7 @@ Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 :class: doc-text
 29) d 26t Octobr ist getauft Johann Heinrich Wilhelm Weilandt des Johann
 Heinrich Wilhelm Weilands aus Nordholtz mit seiner Ehefrau Anna Philippina
-Margaretha geb. Rust erzeuter Sohn. Die Gevattern waren Johann Heinrich
+Margaretha geb. Rust erzeugter Sohn. Die Gevattern waren Johann Heinrich
 Sickmeier aus Evesen No. 2, Wilhelm Schmidt aus Peezen, Johann Heinrich
 Ahldag aus Evesen No 1 und Otto Rust aus Peezen No 6.
 ```

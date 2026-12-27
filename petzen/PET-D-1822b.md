@@ -15,7 +15,7 @@
   - Schusteramtsmeister\
     (Guild Master of the Shoemakers)
 * - **Death Date**
-  - 21 OCt. 1822
+  - 21 Oct. 1822
 * - **Burial Date**
   - 24 Oct. 1822 
 * - **Residence**
@@ -23,7 +23,7 @@
 * - **Place of Death**
   - Bärenbusch 
 * - **Cause of Death**
-  - Convulsions & Hemorrhanging
+  - Convulsions & Hemorrhaging
 * - **Place of Burial**
   - Petzen
 * - **Religion**
@@ -46,7 +46,7 @@
 
 :::{admonition} What is a Schusteramtsmeister?
 
-Jobst Heinrich’s occupation was a **Schusteramtsmeiter**. This is a compound German word:
+Jobst Heinrich’s occupation was a **Schusteramtsmeister**. This is a compound German word:
 
 - **Schuster:** Shoemaker or cobbler
 - **Amt:** Office, guild, or administrative authority
@@ -79,7 +79,7 @@ The **Amtsmeister** was typically:
   - enforcement of craft ordinances,
   - representation of the craft before authorities.
 
-In territories like Schaumburg-Lippe, small villages such as Berenbusch did not have independent guilds. Instead:
+In territories like Schaumburg-Lippe, small villages such as Berenbusch did not have independent guilds.
 
 The pastor could have written simply “Schuster”. The fact that he did not, in both 1806 and 1822, tells us:
 
@@ -91,7 +91,7 @@ The pastor could have written simply “Schuster”. The fact that he did not, i
 
 ## Record
 
-The death of Jobst Heinrich Krückeberg, on October 21, 1822, is recorded on {ref}`image 314, on pages 654 and 654 <PET-D-1822b>` of Petzen Kirchenbuch:
+The death of Jobst Heinrich Krückeberg, on October 21, 1822, is recorded on {ref}`image 314, on pages 654 and 655 <PET-D-1822b>` of Petzen Kirchenbuch:
 Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827.
 
 ## Death Record Pages 654 and 655
@@ -114,16 +114,16 @@ Page 655:
 :header-rows: 1
 
 * - Zahl
-  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Vestorbene
-  - Zeit u. Ort des Todes u. des Begräbenises
+  - Name, Stand, Religion, Gewerbe, Geburts u. bisheriger Wohnort des Verstorbene
+  - Zeit u. Ort des Todes u. des Begräbnisses
   - Ursach[e] des Todes
   - Alter
   - Ledig oder verheÿrathet
-  - Hinterbliebende
-  - Bemerkerungen
+  - Hinterbliebene
+  - Bemerkungen
 * - 14
   - Jobst Heinrich Krückeberg Schusteramtsmeister aus n. 10 in Bärenbusch. Luth. Conf.
-  - starb d. 21ten Octbr. nachmittages 2 Uhr in Bärenbusch u.  wurde begraben d. 24tn Octbr. in Petzen
+  - starb d. 21ten Octbr. nachmittages 2 Uhr in Bärenbusch u.  wurde begraben d. 24ten Octbr. in Petzen
   - Krämpsen u. Blutsturz
   - in einem Alter von 58 Jahren
   - Ehemann
@@ -137,7 +137,7 @@ Page 655:
 * - No.
   - Name, Status, Religion, Trade, Birth- and previous Residence of the Deceased
   - Time and Place of Death and of the Funeral[Burial]
-  - Cauase of Death
+  - Cause of Death
   - Age
   - Single or Married
   - Survivors
@@ -148,7 +148,7 @@ Page 655:
   - convulsions and hemorrhaging
   - at the age of 58 years old
   - husband
-  - survived by his widow 4 children, namely 3 daughters and 1 son
+  - survived by his widow and 4 children, namely 3 daughters and 1 son
   - his widow died 8 [May?] 1849
 ```
 

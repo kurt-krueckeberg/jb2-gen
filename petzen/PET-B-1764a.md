@@ -23,7 +23,7 @@
 Although this record lists the family of Philippine Sophia Weiland as
 living in Berenbusch, we know they do *not* have a place (Stätte) of their own. The
 father is an **Einlieger**, a lodger who rents on another's holding, where he
-and his family live 
+and his family live. 
 ```
 
 ## Record

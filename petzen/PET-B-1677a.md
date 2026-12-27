@@ -1,4 +1,4 @@
-# 1677 Anna Elisbeth Becker Baptism
+# 1677 Anna Elisabeth Becker Baptism
 
 ## Record
 
@@ -12,7 +12,7 @@ The baptism of Anna Elisabeth Becker is on {ref}`image 56 <PET-B-1677a>` of the 
 
 ```{div}
 :class: doc-text
-[?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getauftt den
+[?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getaufft den
 2 Decemb: Gevatter des Kindes Mutters Schwester
 ```
 

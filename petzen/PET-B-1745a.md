@@ -5,7 +5,7 @@
 
 ## Record
 
-The April 4, 1745, baptism of Sophi Margaret Weiland of Peetzen is on [image 170](PET-B-1745a.md) of
+The April 4, 1745, baptism of Sophia Margareta Weiland of Peetzen is on [image 170](PET-B-1745a.md) of
 the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img170-weiland-left-page.jpg

@@ -1,8 +1,8 @@
-# 1707 Hans Heinrich Weyland of  Confirmation
+# 1707 Hans Heinrich Weiland Confirmation
 
 ## Record
 
-The 1707 confirmation of Hans Heinrich Weyland from  is on {ref}`image 297 <PET-C-1707a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1707 confirmation of Hans Heinrich Weiland is on {ref}`image 297 <PET-C-1707a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 
 

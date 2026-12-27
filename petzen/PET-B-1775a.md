@@ -9,7 +9,7 @@ entry, of the Petzen "Verzeichnis der Getauften und Konfirmierten
 
 :::{admonition} Marriage Required Approval
 
-Marriage required approval. Marriage was not so much about personal choice or falling love. It was done for maintaining or improving
+Marriage required approval. Marriage was not so much about personal choice or falling in love. It was done for maintaining or improving
 the family’s social and economic status however modest it might be. If a couple could not obtain approval because of their
 modest income, they sometimes started a family anyway. This might have been the case here, where the parents marry a month before
 their child is born.
@@ -34,13 +34,13 @@ Die Gevatterin war Anna Maria Elisabeth Bleken
 des Johann Heinrich Bleken aus Evesen Ehefrau.
 ```
 
-:::{admonition} Meaining of Latin "āī huj"
+:::{admonition} Meaning of Latin "āī huj"
 
-**"āī huj"** is an Latin abbreviation, very common in 18th-century German church records.
+**"āī huj"** is a Latin abbreviation, very common in 18th-century German church records.
 
 Meaning:
 
-- **"āī"** = anni—​the genitive singular of of "annus" (Latin for "year"), with the bar over the "ai"
+- **"āī"** = anni—​the genitive singular of "annus" (Latin for "year"), with the bar over the "ai"
 indicating abbreviation.
 - **"huj:"** = huius — Latin for "this" (as in "of this year").
 

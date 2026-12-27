@@ -20,7 +20,7 @@ This is the transliteration of the top-most header that spans pages 178 and 179
 
 1833 Geborene und Getaufte (1833 Births and Baptisms)            in Kirchspiel Windheim 1833 (in the parish Windheim 1833)
 
-The registerd information extends across both the left and right page. The left page image is below:
+The registered information extends across both the left and right page. The left page image is below:
 
 ```{figure} images/windheim-band4-img182-left-side.jpg
 :class: image-override
@@ -32,7 +32,7 @@ And this is the right page, page 179:
 :class: image-override
 ```
 
-The translitration of old German script into contemporary latin-based German is below.
+The transliteration of old German script into contemporary latin-based German is below.
 
 ```{list-table} Baptism Entry No. 128
 
@@ -121,7 +121,7 @@ The translation follows below:
   - How long
     the Parents
     married?
-  - Baptism Sponsers[godparents]
+  - Baptism Sponsors[godparents]
     [uncertain] of the
     child born
   - Sex und Family
@@ -151,7 +151,7 @@ The translation follows below:
     Christine Wilhelmine Dörmanns 22
   - 28 Nov.
     1830
-  - 18 Janary 1831
+  - 18 January 1831
     Conrad Dörmann 78.
     Friedrich Buuck 47
   - Ernst Friedrich Conrad

@@ -6,7 +6,7 @@ Marie Louise Bleeke’s baptism and birth is recorded on {ref}`page 317, entry 4
 image 70 of 388.
 
 ## Baptism Image
-The baptism year of 1804 is written on the top of page 302 (of the baptism pages), which on image 168:
+The baptism year of 1804 is written on the top of page 302 (of the baptism pages), which is on image 168:
 
 ```{figure} images/frille-band2-img168-302.jpg
 :class: image-override
@@ -22,7 +22,7 @@ The baptism entry for Marie Louise Bleeke is entry 44, on page 317 (of the bapti
 
 ```{record}
 43)  d 29ten Sept. Marie Louise Bleecken aus
-Pr.  Leteln. P. Christian Fridrich Bleccke. M.
+Pr.  Leteln. P. Christian Fridrich Bleecke. M.
      Anne Margarethe Volckenings. Sp. Catherine
      Louise Volckenings.
 ```
@@ -35,7 +35,7 @@ member lived. For why the parish noted this, and a map of the border, see
 terms, see {ref}`abbreviations-in-birth-records`.
 
 ```{note} 
-The parish of Frille had members from two different states, Peußen (Prussia) and
+The parish of Frille had members from two different states, Preußen (Prussia) and
 Schaumburg-Lippe, because the border ran straight through the middle of Frille.
 
 Each numbered baptism entry has either **Pr** for Preußen or "Sch" for **Schaumburg-Lippe**

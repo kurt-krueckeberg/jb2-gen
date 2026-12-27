@@ -34,13 +34,15 @@ The August 29, 1773, burial of Anna Christina Kruckeberg, age 36, wife of Johann
 appears on {ref}`image 210 <PET-D-1773b>`, on the right-hand page of the Petzen "Verzeichnis der Getrauten und Gestorbenen,
 1641-1784".
 
-## Transliteration 
+## Image of Burial Record
 
 ```{figure} images/petzen-band1b-img210.jpg
 :class: image-override
 ```
 
-## Translation
+## Transliteration and Translation
+
+Transliteration
 
 ```{div}
 :class: doc-text

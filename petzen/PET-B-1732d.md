@@ -10,7 +10,7 @@
   - Baptism Date
   - Residence
 * - Rudolphina Maria Weÿlandt 
-  - Han Hermann Weÿlandt 
+  - Hans Hermann Weÿlandt 
   - 2 Nov. 1732 
   - not given
 ```
@@ -49,7 +49,7 @@ Ehefrau und Jobst Henrich Weÿlandts aus Berenbusch Ehefrau.
 
 ```{div}
 :class: doc-text
-On Novenber 2nd, the daugher of Hans Hermann Weÿlandt Palace soldier at
+On November 2nd, the daughter of Hans Hermann Weÿlandt Palace soldier at
 Bückeburg, Rudolphina Maria, was baptized. Sponsors the wife of the shepherd at the 
 Höckersau and the wife of Jobst Henrich Weÿlandt from Berenbusch.
 ```

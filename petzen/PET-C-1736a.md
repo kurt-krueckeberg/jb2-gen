@@ -1,8 +1,8 @@
-# 1736 Weiland of no residenece given Confirmation
+# 1736 Weiland of no residence given Confirmation
 
 ## Record
 
-The 1736 confirmation of Weiland from no residenece given is on {ref}`image 301 <PET-C-1736a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1736 confirmation of Weiland from no residence given is on {ref}`image 301 <PET-C-1736a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 
 

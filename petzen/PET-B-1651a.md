@@ -1,8 +1,8 @@
-# 1651 Hans Weiland's Daughter of  Baptism
+# 1651 Hans Weiland's Daughter Ilschen Baptism
 
 ## Record
 
-The 11 April 1651 baptism of Hans Weiland's Daughter from  is on {ref}`image 12 <PET-B-1651a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 11 April 1651 baptism of Hans Weiland's daughter Ilschen is on {ref}`image 12 <PET-B-1651a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img12-weiland.png
 :class: image-override

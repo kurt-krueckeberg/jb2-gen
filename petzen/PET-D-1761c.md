@@ -29,5 +29,5 @@ On October 14, Jobst Heinrich Weiland of Berenbusch age 59 [was buried].
 (PET-D-1761c)=
 
 "Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<https://www.archion.de/p/c43da5eb71/> : 12 Spetember 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
+with images, *Archion* (<https://www.archion.de/p/c43da5eb71/> : 12 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 186 of 239

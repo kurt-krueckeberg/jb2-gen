@@ -1,4 +1,4 @@
-# 1770 Christina Mararetha Weiland of Evesen Baptism
+# 1770 Christina Margaretha Weiland of Evesen Baptism
 
 ## Family Relationships and Other Facts
 
@@ -26,7 +26,7 @@
 
 ## Record
 
-The December 16, 1770, baptism of Christina Mararetha Weiland is on {ref}`image 230 <PET-B-1770e>` of the
+The December 16, 1770, baptism of Christina Margaretha Weiland is on {ref}`image 230 <PET-B-1770e>` of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img232-weiland1.jpg
@@ -61,6 +61,6 @@ Petzen.
 (PET-B-1770e)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/0f4766ddbd/> : 21 Aug.  2026),
-path: Niedersachsen > NiedersÃ¤chsisches Landesarchiv > Kirchenbü¼cher
+path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 232 of 322
