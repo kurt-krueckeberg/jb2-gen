@@ -1,4 +1,4 @@
-# Explanatory Notes for Petzen Parrish
+# Explanatory Notes for Petzen Parish
 
 
 ```{figure} images/petzen-parish-border-map.jpg
