@@ -1,6 +1,6 @@
 # TODO
 
-## See remaining-issues.md 
+## See remaining-issues.md  and proofreading-issues.md
 
 ## Supply Images for These Markdown Files
 
