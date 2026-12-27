@@ -22,10 +22,11 @@ The marriage entry for  Anna Maria Weiland is on the [image 6, page 6, entry 8](
 
 ## Translation
 
-```text
-8) On the same day[20th Nov.] Hans Heinrich Teller a widower
+```{div}
+:class: doc-text
+8) On the same day[20th Nov.] Hans Heinrich Tellermann a widower
    and up to now life annuitant in Eisbergen  No 14 with
-   the window Anna Maria Weiland from Evesen No. 20.
+   the widow Anna Maria Weiland from Evesen No. 20.
 ```
 
 ## Citation
