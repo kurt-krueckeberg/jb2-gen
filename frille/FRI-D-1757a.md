@@ -12,21 +12,21 @@ Deaths) 1664-1757.
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
-Transliteration
-
-```{code-block} text
+```{div}
+:class: doc-text
 
 48) den 11t Sept: Johan Heinrich Vahlsing, Schäfer
 in Päpinghausen, alt 63 Jahr.
 ```
 
-Translation
+## Translation
 
-```{code-block} text
+```{div}
+:class: doc-text
 
-48) On 11 September: Johann Heinrich Vahlsing, sheperd in
+48) On 11 September: Johann Heinrich Vahlsing, shepherd in
 Päpinghausen [died], age 63 years.
 ```
 

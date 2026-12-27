@@ -21,14 +21,18 @@ when February 18, 1700, was followed my March 1, 1700, skipping the dates
 of February 19 through February 28.
 ```
 
-```{code-block} text
+```{div}
+:class: doc-text
+
 15 Dom: Jub: den 29 Apr: hat der Schäfer in Papinghausen, Johann
 Vahlsing, seines Söhnlein Johann Heinrich taufen lassen
 ```
 
 ## Translation
 
-```{code-block} text
+```{div}
+:class: doc-text
+
 15. On Jubilate Sunday, the 29th of April, the shepherd in Papinghausen,
 Johann Vahlsing, had his little son Johann Heinrich baptized.
 ```
