@@ -12,7 +12,8 @@ The 14 February 1745 marriage of Henrich Weiland from Behrenbusch is on {ref}`im
 
 ```{div}
 :class: doc-text
-Ao 1745 Februarÿ d. 14 Henrich Weiland von Behrenbusch mit Sophia Elisabeth [Rösner?] verwitwet Bünten copuliret.
+Ao 1745 Februarÿ d. 14 Henrich Weiland von Behrenbusch mit Sophia Elisabeth [Rösner?] verwitwet
+Bünten [aus] Nammen copuliret.
 ```
 
 
@@ -21,7 +22,8 @@ Ao 1745 Februarÿ d. 14 Henrich Weiland von Behrenbusch mit Sophia Elisabeth [R�
 
 ```{div}
 :class: doc-text
-in the year 1745, on February 14, Henrich Weiland of Behrenbusch married Sophia Elisabeth [Rösner?] widow of Bünte.
+in the year 1745, on February 14, Henrich Weiland of Behrenbusch married Sophia Elisabeth
+[Rösner?] widow of Bünte [from?] Nammen.
 ```
 
 ## Citation
