@@ -15,6 +15,8 @@ The 19 January 1779 burial of Johann Heinrich Weiland from sand-pit area of Eves
 3) d 19t Jan. ist beerdigt Johann Heinrich Weilandt des Johann Heinrich Weilands aus Evesen von der Sandkuhle ehelicher Sohn. Er starb an den Blattern alt 2 Jahr 10 Wochen.
 ```
 
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 
 
 ## Translation

@@ -41,6 +41,8 @@ Evesen bei der Sandkuhle Sohn. Gevattern. der junge Deierberg, Buschen,
 Hartman aus Evesen und der Soldat Rinn aus Petzen.
 ```
 
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 ## Translation
 
 ```{div}

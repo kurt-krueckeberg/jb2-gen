@@ -33,18 +33,15 @@ Petzen " Verzeichnis der Getrauten und Gestorbenen 1641-1784".
 
 ## Transliteration
 
-```{important}
-**Sandkuhle**--sand pit (or sand excavation site)--also occurs in the
-[1727 burial record for Hans Henirch Weÿland](PET-D-1727a.md).
-```
-
-## Transliteration
-
 ```{div}
 :class: doc-text
 d. 28ten Juni Friedrich Wilhelm Weiland aus Ephesen [Evesen] bei der Sandkuhle mit Anna Ilsabei Deierbergs
 aus Ephesen [Evesen]
 ```
+
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+The word also occurs in the
+[1727 burial record for Hans Henrich Weÿland](PET-D-1727a.md).
 
 Translation
 

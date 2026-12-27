@@ -45,6 +45,9 @@ Möllern, ihr gebohrner Sohn. Gevatter war Johann
 Friederich Altmeyer Hofmeister auf dem Hofe [sub?] No. 2
 ```
 
+**Geschwächt** ("weakened") is a euphemism: the father had had premarital sexual relations with
+his wife. For more on this word, see {ref}`petzen-geschwaecht`.
+
 ## Translation
 
 ```{div}

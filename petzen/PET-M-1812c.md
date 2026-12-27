@@ -82,6 +82,9 @@ Translation of page header
       Bräutigum vorher geschwächt[uncertain]
 ```
 
+**Geschwächt** ("weakened") is a euphemism: the groom had had premarital sexual relations with
+the bride. For more on this word, see {ref}`petzen-geschwaecht`.
+
 ```{flat-table} Marriage entry No. 1.
 :header-rows: 1
 :widths: 1 3 3 3 3 3 3 3

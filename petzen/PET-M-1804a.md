@@ -41,6 +41,9 @@ Gestorbenen 1785-1827".
   - 18
 ```
 
+**Geschwächt** ("weakened") is a euphemism: the groom had had premarital sexual relations with
+the bride. For more on this word, see {ref}`petzen-geschwaecht`.
+
 ## Translation 
 
 ```{flat-table} Marriage entry 3

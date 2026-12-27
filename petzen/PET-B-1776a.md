@@ -54,6 +54,8 @@ Kuhlmann aus Evesen, Conrad Alfmeier Bauermeister in Peezen und der
 Amtsdiener Heisterberg aus Röcke. zu früh
 ```
 
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 ## Translation
 
 ```{div}

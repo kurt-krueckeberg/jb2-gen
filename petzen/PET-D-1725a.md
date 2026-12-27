@@ -17,6 +17,8 @@ Getrauten und Gestorbenen 1641-1784".
 den 25. April ist Hanß Henrich Weÿlandts von Sandkuhle Söhnlein begraben.
 ```
 
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 ## Translation
 
 ```{div}
