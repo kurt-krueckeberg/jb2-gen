@@ -2,7 +2,7 @@
 
 ## Record
 
-The baptism record of Carl Friedrich Wilhelm Wilharm is found on {ref}`image 112 <PET-B-1810a>` of the Verzeichnis der Getauften, Konfirmierten, Getrauten und
+The baptism record of Carl Friedrich Wilhelm Wilharm is found on {ref}`image 113 <PET-B-1810a>` of the Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827.
 
 ## Image of Baptism Record

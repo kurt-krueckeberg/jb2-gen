@@ -20,12 +20,12 @@
 ## Record
 
 The confirmation of Sophie Caroline Krückeberg in 1817, on the 1st Sunday After Easter,
-known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817b.md), page 438,
+known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817b.md), page 447,
 entry 12, among the list of Mädchen (girls) confirmed.
 
 ## Confirmation Record
 
-**Sophia Caroline Krückeberg** is the 9th Mädchen (girl) listed.
+**Sophia Caroline Krückeberg** is the 12th Mädchen (girl) listed.
 
 ```{figure} images/petzen-band2-img211-447-3.jpg
 :class: image-override

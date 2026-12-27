@@ -28,4 +28,4 @@ Jobst Heinrich Weiland of Röcke
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/7b50caa5f3/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 317 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 317 of 322

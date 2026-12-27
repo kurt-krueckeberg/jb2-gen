@@ -26,7 +26,7 @@
 
 ## Record
 
-The December 16, 1770, baptism of Christina Margaretha Weiland is on {ref}`image 230 <PET-B-1770e>` of the
+The December 16, 1770, baptism of Christina Margaretha Weiland is on {ref}`image 232 <PET-B-1770e>` of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img232-weiland1.jpg

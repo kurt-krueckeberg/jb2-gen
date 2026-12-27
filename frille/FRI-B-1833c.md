@@ -93,7 +93,7 @@ Translation of page header: **Born and Baptized in the year 1833**.
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Gebohrne und Getaufte im
-Jahre 1833 Kirchspiel Frille königlich Preußlich Anteils" [sic.], Nr. 28, Marie Luise Leonore Bleeke, born 15 Nov.
+Jahre 1833 Kirchspiel Frille königlich Preußlich Anteils" [sic.], Nr. 48, Marie Luise Leonore Bleeke, born 15 Nov.
 1833, baptized 25 Nov. 1833, daughter of Johann Heinrich Bleeke and Christine Marie Schwier; Landesarchiv Nordrhein-Westfalen,
 Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1831–1845);
 digital images, Archivsuche – Archive in NRW (DFG-Viewer), Image 38 of 210 (accessed 18 September 2025); duplicate register;

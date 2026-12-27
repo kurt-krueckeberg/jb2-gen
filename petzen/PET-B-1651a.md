@@ -28,4 +28,4 @@ Hans Weiland's daughter Ilschen [Ilse]. Godparent: Ilse Sander [Sander's wife] o
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/621a0af765/> : 30 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 12 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 12 of 322

@@ -28,4 +28,4 @@ Johann Heinrich Weiland of Nordholtz Berenbusch
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/f433693d9a/> : 27 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 321 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 321 of 322

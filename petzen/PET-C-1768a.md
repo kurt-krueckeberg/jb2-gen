@@ -28,4 +28,4 @@ Friederich Wilhelm Weiland of Berenbusch
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/88fcbde3e9/> : 26 August), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 315 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 315 of 322

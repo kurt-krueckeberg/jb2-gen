@@ -34,5 +34,5 @@ The sponsor was the mother’s brother, Mönckhoff, also called Jägers, from Ev
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/94819feefd/>: 18 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 208 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 208 of 322
 

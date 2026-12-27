@@ -2,7 +2,7 @@
 
 ## Record
 
-The baptism of Anna Maria Elisabeth Bleek[e] is on {ref}`image 132 <image136>`, right hand page, 5th entry from the top, of the "Verzeichnis der
+The baptism of Anna Maria Elisabeth Bleek[e] is on {ref}`image 136 <image136>`, right hand page, 5th entry from the top, of the "Verzeichnis der
 Getauften und Konfirmierten (Register of Baptisms and Confirmations of the
 Petzen Parish) 1641-1784".
 

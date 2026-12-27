@@ -3,7 +3,7 @@
 ## Record
 
 The birth and baptism of Carl Friedrich Ernst Weiland is entry 2 on
-{ref}`image 148, pages 288-2897 <PET-B-1819a>`
+{ref}`image 148, pages 288-289 <PET-B-1819a>`
 of Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".
 

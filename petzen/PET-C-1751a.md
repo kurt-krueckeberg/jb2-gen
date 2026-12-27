@@ -28,4 +28,4 @@ Friederich Wilhelm Weiland of Nordholz
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/43f1621379/> : 26 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 308 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 308 of 322

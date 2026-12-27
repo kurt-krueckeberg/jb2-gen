@@ -27,7 +27,7 @@
 
 ## Record
 
-The September 27, 1772, baptism of Albrecht Weiland is on {ref}`image 235 <PET-B-1772b>`
+The September 27, 1772, baptism of Albrecht Weiland is on {ref}`image 237 <PET-B-1772b>`
 of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img237-weiland.jpg

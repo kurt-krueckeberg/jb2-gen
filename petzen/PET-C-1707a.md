@@ -28,4 +28,4 @@ Hans Heinrich Weiland____13
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/da82da13db/> : 25 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 297 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 297 of 322

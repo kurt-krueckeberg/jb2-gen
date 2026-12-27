@@ -20,7 +20,7 @@
 ## Record
 
 The confirmation of Christine Philippine Krückeberg in 1817, on the 1st Sunday After Easter,
-known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817a.md), page 438, entry 6, among the list of Mädchen (girls) confirmed.
+known as **Sonntag Quasimodogeniti**, appears on [image 211](PET-C-1817a.md), page 447, entry 6, among the list of Mädchen (girls) confirmed.
 
 Transliteration of Header
 
@@ -44,7 +44,7 @@ Boys
 
 ## Page 447, Entry 6 of Mädchen (Girls)
 
-Christine Philippine Krückeberg is the 9th Mädchen (girl) listed.
+Christine Philippine Krückeberg is the 6th Mädchen (girl) listed.
 
 ```{figure} images/petzen-band2-img211-447-2.jpg
 :class: image-override

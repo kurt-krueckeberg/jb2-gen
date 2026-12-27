@@ -53,4 +53,4 @@ Mrs. Mier of Röcke, Daniel Vogt’s wife, and the wife of Rödemeister in Nordh
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/b655e6998b/> : 30 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 56 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 56 of 322

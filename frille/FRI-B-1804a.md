@@ -3,7 +3,7 @@
 ## Record
 
 Marie Louise Bleeke’s baptism and birth is recorded on {ref}`page 317, entry 43 <FRI-B-1804a>`, of Frille "Verzeichnis der Getauften, Getrauten, Gestorbenen (Register of Baptism, Marriages, Deaths) 1758-1804 ",
-image 70 of 388.
+image 170 of 388.
 
 ## Baptism Image
 The baptism year of 1804 is written on the top of page 302 (of the baptism pages), which is on image 168:
@@ -12,7 +12,7 @@ The baptism year of 1804 is written on the top of page 302 (of the baptism pages
 :class: image-override
 ```
 
-The baptism entry for Marie Louise Bleeke is entry 44, on page 317 (of the baptism pages), on image 170:
+The baptism entry for Marie Louise Bleeke is entry 43, on page 317 (of the baptism pages), on image 170:
 
 ```{figure} images/frille-band2-img170-317.jpg
 :class: image-override

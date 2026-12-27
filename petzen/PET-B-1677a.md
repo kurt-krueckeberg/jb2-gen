@@ -35,6 +35,6 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 with images, *Archion* (<https://www.archion.de/p/6ff3aec22b/>: 3 July 
 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784 1785-1827 > Image 56
+Verzeichnis der Getauften und Konfirmierten 1641-1784 > Image 56
 of 322
 

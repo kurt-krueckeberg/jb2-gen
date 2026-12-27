@@ -17,7 +17,7 @@
 ## Record
 
 The confirmation of Christina Krückeberg, on 19 April 1789, on
-Quasimodogeniti (the 1st Sunday After Easter), is found on {ref}`page 415 entry 10 <PET-C-1789a>` of Petzen Kirchenbuch volume Verzeichnis der Getauften,
+Quasimodogeniti (the 1st Sunday After Easter), is found on {ref}`page 405 entry 10 <PET-C-1789a>` of Petzen Kirchenbuch volume Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827.
 
 ## Image of Confirmation

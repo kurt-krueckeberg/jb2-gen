@@ -54,4 +54,4 @@ Maria Jacobi, wife of the pastor in Meinsen; N. Köpper of Achum.
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/e3a8b2db39/> : 28 August 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 10 of 239
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 10 of 322

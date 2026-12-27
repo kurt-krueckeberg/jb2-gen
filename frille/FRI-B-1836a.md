@@ -94,7 +94,7 @@ Translation of page header: **Born and Baptized in the year 1836**.
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Geborne und Getaufte
-im Jahr 1836 Kirchspiel Frille" [sic.], Nr. 19, Christian Heinrich Bleeke, born
+im Jahr 1836 Kirchspiel Frille" [sic.], Nr. 8, Christian Heinrich Bleeke, born
 28 Jan. 1836, baptized 31 Jan. 1836; Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe (Detmold),
 Personenstandsarchiv Westfalen-Lippe; P 1 B-D, B 168 (Jg. 1831-1845); digital images, Archivsuche – Archive in NRW
 (DFG-Viewer), Image 100 of 180 (accessed 20 September 2025); duplicate register; provenance: Land- und Stadt- bzw.
