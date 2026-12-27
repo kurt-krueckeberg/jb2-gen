@@ -7,7 +7,7 @@ first entry of the right-hand page in the Petzen "Verzeichnis der Getauften und 
 1641-1784" on [Archion.de](https://archion.de).
 
 ```{figure} images/petzen-band1a-img120-vahlsing.png
-:class: overrides.css
+:class: image-override
 ```
 
 ## Transliteration
