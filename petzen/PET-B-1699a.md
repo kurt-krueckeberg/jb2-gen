@@ -16,7 +16,8 @@
 ```
 
 ```{note}
-We know from other records that the sand-pit of sand hallow area was in Evesen: 
+We know from other Weiland Petzen church records that the sand-pit of sand hallow area was in
+Evesen: 
 
 - [](PET-B-1740b.md)
 - [](PET-B-1762a.md)
@@ -49,6 +50,8 @@ baptized on 9 May. The godmother was the child’s mother’s sister, Lisabeth.
 
 (PET-B-1699a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/007b4b3434/> : 19 Aug. 2026),
-path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der
-Getauften und Konfirmierten, 1641-1784 > Image 94 of 322
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/007b4b3434/> : 19 Aug. 2026), path: Niedersachsen >
+Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche
+Schaumburg-Lippe > Petzen > Verzeichnis der Getauften und Konfirmierten, 1641-1784 > Image 94
+of 322
