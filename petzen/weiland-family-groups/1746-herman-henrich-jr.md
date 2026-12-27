@@ -17,7 +17,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Mother
   - Anna Sabina Breier (Breiner) of Warber
   - m. 3 Nov 1746
-  - [PET-M-1746a](../PET-M-1746a.md), [PET-M-1746b](../PET-M-1746b.md)
+  - [PET-M-1746a](../PET-M-1746a.md)
 * - Child
   - Charlotta Louisa
   - bap. 5 Apr 1747; bur. 8 Nov 1747, aged 5 m 2 w
