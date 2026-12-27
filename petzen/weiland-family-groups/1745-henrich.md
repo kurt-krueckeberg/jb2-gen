@@ -17,7 +17,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Mother
   - Sophia Elisabeth Rüser, widow Bünte, of Nammen
   - m. 14 Feb 1745
-  - [PET-M-1745a](../PET-M-1745a.md), [PET-M-1745b](../PET-M-1745b.md)
+  - [PET-M-1745a](../PET-M-1745a.md)
 * - Child
   - Johann Henrich *(possible)*
   - bap. 15 Oct 1747 (father Henrich Weiland, lodger in Peetzen)

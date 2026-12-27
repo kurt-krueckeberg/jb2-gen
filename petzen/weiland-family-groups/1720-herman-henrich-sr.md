@@ -25,7 +25,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Child (1st m.)
   - Herman Henrich (Jr.) → [1746 family](1746-herman-henrich-jr.md)
   - bap. 1723; m. 3 Nov 1746; bur. 31 Jan 1770, aged 47
-  - [PET-B-1723b](../PET-B-1723b.md), [PET-M-1746a](../PET-M-1746a.md), [PET-M-1746b](../PET-M-1746b.md), [PET-D-1770a](../PET-D-1770a.md)
+  - [PET-B-1723b](../PET-B-1723b.md), [PET-M-1746a](../PET-M-1746a.md), [PET-D-1770a](../PET-D-1770a.md)
 * - Child (1st m.)
   - Heinrich Ludowig → [1753 family](1753-heinrich-ludowig-sr.md) *(possible)*
   - bur. 24 Feb 1775, aged 48 (b. c. 1727)

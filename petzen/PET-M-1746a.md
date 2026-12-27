@@ -13,7 +13,7 @@
 * - 3 Nov. 1746  
   - Herman Henrich Weiland
   - Evesen
-  - Anna Sabine Breier
+  - Anna Sabina Breier
   - Warber 
 ```
 
@@ -29,7 +29,7 @@ Getrauten und Gestorbenen 1641-1784".
 ## Transliteration
 
 ```{record}
-d 3t  Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabine Breiers
+d 3t  Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabina Breiers
       aus Warber copuliret worden.
 ```
 
@@ -37,7 +37,7 @@ d 3t  Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabine Breiers
 
 ```{div}
 :class: doc-text
-On November 3, 1746, Herman Henrich Weiland has been married to Sabine
+On November 3, 1746, Herman Henrich Weiland has been married to Sabina
 Breier from Warber.
 ```
 
