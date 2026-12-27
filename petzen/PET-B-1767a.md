@@ -32,7 +32,7 @@ The baptism of Johann Heinrich Wilhelm Kruckeberg occurred on July 5, 1767.
 
 * - Name
   - Locality
-* - Jobst Wilhelm Weiland
+* - Jobst Heinrich Weiland
   - Berenbusch
 ```
 

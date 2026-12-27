@@ -153,5 +153,5 @@ people and too little land to go around.
 
 "Archion Protestant Kirchenbücher Portal", database with images,
 (<http://www.archion.de/p/de1fdbc46c/> : 26 October 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen
- Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 3487 of 357
+ Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 348 of 357
 

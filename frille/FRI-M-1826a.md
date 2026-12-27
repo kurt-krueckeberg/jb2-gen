@@ -104,12 +104,12 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1826**.
   - Christian Friederich Bleeke, Einlieger in Leeteln
   - Christian Friederich Bleeke Colon No. 1[3] in Leeteln
   - 25 years
-  - verbally
+  - of age
   - unmarried
   - Luise Eleonore Krückeberg
   - Jobst Heinrich Krückeberg Colon No. 10 in Bärenbusch
   - 30 years
-  - verbally
+  - of age
   - unmarried
   - twenty six (26) Nov.
   - v. z. Pr. Schütz

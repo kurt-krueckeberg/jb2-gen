@@ -14,7 +14,7 @@
   - Jobst Heinrich Weiland
   - day laborer in Peezen (Petzen)
   - Sophie Dorothee Möller
-  - Christine Eleonore, widow of the late cobbler Rinne in Peezen (Petzen)
+  - Johann Friederich Altmeyer, steward on farm no. 2
 ```
 
 ```{list-table} Other facts
@@ -28,7 +28,7 @@
 ## Record
 
 The baptism of Johann Heinrich Weiland, on 20 February 1789, is on
-{ref}`image 45 <PET-B-1789a>`, the right page, entry #67.
+{ref}`image 45 <PET-B-1789a>`, the right page, entry #6.
 
 ```{figure} images/petzen-band2-img45-85.jpg
 :class: image-override
