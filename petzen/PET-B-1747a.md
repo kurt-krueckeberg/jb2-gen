@@ -28,11 +28,11 @@
 
 ## Record
 
-The baptism of Anna Philippine Vahlsing is on {ref}`image 144 <PET-B-1747a>`, 
+The baptism of Anna Philippine Vahlsing is on {ref}`image 174 <PET-B-1747a>`, 
 of the Petzen "Verzeichnis der Getauften und Konfirmierten 1641-1784" from the
 [Archion.de](https://www.archion.de) database of Protestant Kirchenbücher digital images.
 
-```{figure} images/petzen-band1a-img146.jpg
+```{figure} images/petzen-band1a-img174-right.png
 :class: image-override
 ```
 
