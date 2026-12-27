@@ -34,7 +34,7 @@ their marriage. The bride was a **Jungfrau**, someone not previously
 married. The groom was a widower, whose first marriage was to Anne Marie
 Philippine Blecke of no. 11 Evesen. This strongly implies the bride was the
 sister of Hans Heinrich’s first wife, Anne Marie Philippine Blecke, who
-[died on 11 April 1779](PET-D-1797a.md), the day after the
+[died on 11 April 1797](PET-D-1797a.md), the day after the
 [10 April 1797 birth of their first child
 Hans Heinrich Wilharm](PET-B-1797a.md).
 ```

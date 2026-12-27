@@ -2,7 +2,7 @@
 
 ## Record
 
-The 5 June 1678 burial of Johann Heinrich Weiland from Evesen No. 20 is on {ref}`image 199 <PET-D-1678b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 5 June 1768 burial of Johann Heinrich Weiland from Evesen No. 20 is on {ref}`image 199 <PET-D-1678b>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img199-weiland.png
 :class: image-override

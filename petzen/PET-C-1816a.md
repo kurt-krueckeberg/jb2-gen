@@ -11,7 +11,7 @@
   - Approx Age
   - Approx. Birth Year
 * - Sophie Wilhelmine Krückebergs
-  - 31 March 1816 = Sonntag Quasimodogeniti
+  - 21 April 1816 = Sonntag Quasimodogeniti
   - no. 10 Bärenbusch
   - 14
   - 1801-1802

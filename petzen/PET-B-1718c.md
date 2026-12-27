@@ -59,7 +59,7 @@ Petzen.
 
 ## Citation
 
-(PET-B-1718d)=
+(PET-B-1718c)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/50d39f6003/> : 10 August

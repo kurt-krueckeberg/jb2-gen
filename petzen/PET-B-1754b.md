@@ -17,7 +17,7 @@ image, on the right hand page (not shown).
 
 ## Transliteration and Translation
 
-1758 Baptism of Jobst Heinrich Weiland
+1754 Baptism of Anna Ilse Margaret Weiland
 
 ```{div}
 :class: doc-text

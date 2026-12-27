@@ -18,7 +18,7 @@
 
 ## Record
 
-The baptism of Catharina Maria Weÿlandt is on {ref}`image 125 <PET-B-1718c>`, of the Petzen "Verzeichnis der
+The baptism of Catharina Maria Weÿlandt is on {ref}`image 125 <PET-B-1718b>`, of the Petzen "Verzeichnis der
 Getauften und Konfirmierten 1641-1784".
 
 
@@ -49,7 +49,7 @@ the [middle?] daughter of Johann Brandts from Nammen, and the surviving eldest d
 
 ## Citation
 
-(PET-B-1718c)=
+(PET-B-1718b)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/bf026e0632/> : 10 August

@@ -21,13 +21,13 @@
 :header-rows: 1
 
 * - Fact
-* - Johann Heinrich Weiland is the twin brother of [Christine Eleonora Weiland](PET-B-1789c.md).
+* - Johann Heinrich Weiland is the twin brother of [Christine Eleonora Weiland](PET-B-1789b.md).
 * - The twins were conceived out of wedlock
 ```
 
 ## Record
 
-The baptism of Johann Heinrich Weiland, on 20 September 1789, is on
+The baptism of Johann Heinrich Weiland, on 20 February 1789, is on
 {ref}`image 45 <PET-B-1789a>`, the right page, entry #67.
 
 ```{figure} images/petzen-band2-img45-85.jpg

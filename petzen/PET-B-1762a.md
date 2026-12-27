@@ -1,4 +1,4 @@
-# 1760 Friderich Wilhelm Weiland of Evesen by the Sand Pit Baptism
+# 1762 Friderich Wilhelm Weiland of Evesen by the Sand Pit Baptism
 
 ## Family and Other Relationship Facts
 

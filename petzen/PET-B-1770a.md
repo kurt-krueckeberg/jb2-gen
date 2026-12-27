@@ -39,7 +39,7 @@
 
 ## Record
 
-The , 1770, baptism of Weiland is on {ref}`image 229 <PET-B-1770a>` of the
+The January 28, 1770, baptism of Hans Heinrich Weiland is on {ref}`image 229 <PET-B-1770a>` of the
 *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img229-weiland1.jpg

@@ -13,11 +13,11 @@
     of marriage)
 * - **Groom**
   - Johan Henrich Krückeberg
-  - Sep. 29 1758
+  - Jan. 29 1758
   - Berenbusch
 * - **Bride**
   - Ilse Margarethe Rösener
-  - Sep. 29 1758
+  - Jan. 29 1758
   - Evesen
 ```
 

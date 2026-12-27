@@ -2,7 +2,7 @@
 
 ## Record
 
-The 10 August April 1725 of likely a family member of "Schäfer Vahlsing" was buried. The burial is the
+The 10 August 1725 burial of likely a family member of "Schäfer Vahlsing" is at the
 bottom of {ref}`image 141 <PET-D-1725c>` of the Petzen Kirchenbuch *Verzeichnis der
 Getrauten und Gestorbenen 1641-1784*. Neither the name nor the relationship
 is given, and the word buried (begraben) is omitted.

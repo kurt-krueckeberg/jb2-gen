@@ -6,7 +6,7 @@ top left column of confirmed **Knaben** or boys. He is listed third.
 ## Family Relationship and Other Facts
 
 ```{note}
-Quasimodogeniti Sunday in 1821 was on April 8th, 1821.
+Quasimodogeniti Sunday in 1821 was on April 29th, 1821.
 ```
 
 ```{list-table} Family Facts

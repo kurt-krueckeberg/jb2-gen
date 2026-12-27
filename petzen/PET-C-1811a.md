@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 14 April 1811 Confirmant’s Family Group
+```{list-table} 21 April 1811 Confirmant’s Family Group
 :header-rows: 1
 
 * - Role
@@ -27,13 +27,13 @@
   - Date of Confirmation
 * - Anne Christine Lenore Krückeberg
   - Feb. 14, 1798
-  - April 7, 1811
+  - April 21, 1811
 ```
 
 ## Record
 
-The confirmation of Anne Christine Lenore Krückeberg, on 14 April 1811, on the
-2nd Sunday after Easter (Quasimodogeniti) is entry 20, on {ref}`pages 438 and 439 <PET-C-1811a>`, on entry #20, of Petzen Kirchenbuch "Verzeichnis der
+The confirmation of Anne Christine Lenore Krückeberg, on 21 April 1811, on the
+1st Sunday after Easter (Quasimodogeniti) is entry 20, on {ref}`pages 438 and 439 <PET-C-1811a>`, on entry #20, of Petzen Kirchenbuch "Verzeichnis der
 Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ### Header Pages 438 Header

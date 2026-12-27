@@ -28,7 +28,7 @@ and his family live.
 
 ## Record
 
-The 2 February, 1764, baptism record for Anna Philippine Sophia Weiland is on
+The 26 February, 1764, baptism record for Anna Philippine Sophia Weiland is on
 {ref}`image 208 <PET-M-1764a>` of the Petzen *Verzeichnis
 der Getauften und Konfirmierten 1641-1784*.
 

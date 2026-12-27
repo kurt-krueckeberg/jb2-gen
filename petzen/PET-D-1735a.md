@@ -43,7 +43,7 @@ Weiland, soldier, buried, aged 6 [years] and 39 weeks.
 (PET-D-1735a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, (<https://www.archion.de/p/4bf7e8ccab/> : 3 September 1735), path:
+with images, (<https://www.archion.de/p/4bf7e8ccab/> : 3 September 2026), path:
 Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getrauten und Gestorbenen 1641-1784 > Image 153 of 239

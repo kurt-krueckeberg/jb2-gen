@@ -55,11 +55,11 @@ Simply display them chronologically in timeline form.
   - Evesen Nr. 20
   - ?
 * - Caroline Sophie
-  - 1808 – 2nd, daughter
+  - [1808 – 2nd, daughter](../petzen/PET-B-1808a.md)
   - Evesen Nr. 20
   - Cath. Elisabeth Döpking, Wülpke Nr. 1
 * - Louise Dorothee
-  - [1811 – 3rd, daughter](../petzen/PET-B-1808a.md)
+  - [1811 – 3rd, daughter](../petzen/PET-B-1811a.md)
   - Evesen Nr. 20
   - Anne Catharine Drinkuth
 * - Stillborn Male

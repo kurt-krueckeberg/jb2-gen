@@ -2,7 +2,7 @@
 
 ## Record
 
-The baptism of Johann Wilhelm Weÿland is on [image 117](PET-B-1710a.md), left-hand
+The baptism of Johann Wilhelm Weÿland is on [image 118](PET-B-1710b.md), left-hand
 page, 3rd entry from the top, of the Petzen "Verzeichnis der Getauften
 und Konfirmierten 1641-1784".
 

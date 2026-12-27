@@ -6,7 +6,7 @@ The 1 May 1770 burial of Friederich Wilhelm Weiland from Evesen No. 20 is on
 {ref}`image 202 <PET-D-1770b>` of the Petzen *Verzeichnis der Getrauten und
 Gestorbenen 1641-1784*.
 
-```{figure} images/petzen-band1b-img201-weiland1.png
+```{figure} images/petzen-band1b-img202-weiland1.png
 :class: image-override
 ```
 

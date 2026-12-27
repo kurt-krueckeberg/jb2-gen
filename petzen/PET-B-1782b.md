@@ -57,7 +57,7 @@ Steding, was baptized. The godfather was Friederich Weiland, a servant in
 Evesen.
 
 **Marginal notes:**\
-Married April 22, 1807.\
+Married April 22, 1804.\
 Died April 11, 1848.
 ```
 

@@ -11,7 +11,7 @@
   - Approximate Age
   - Approximate Birth Year
 * - Sophie Caroline Krückeberg
-  - 6 April 1817
+  - 13 April 1817
   - no. 19 Evesen
   - 14
   - 1802 to 1804

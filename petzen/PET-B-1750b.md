@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} 16 Dec. 1950 Baptism of Philippine Margareta Weiland
+```{list-table} 16 Dec. 1750 Baptism of Philippine Margareta Weiland
 :header-rows: 1
 
 * - Infant

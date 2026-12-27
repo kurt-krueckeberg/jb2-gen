@@ -30,7 +30,7 @@
 
 ## Record
 
-The October 17, 1745, baptism of Johann Henrich Weiland of Evesen is on [image 170](PET-B-1745a.md) of
+The October 17, 1745, baptism of Johann Henrich Weiland of Evesen is on [image 171](PET-B-1745b.md) of
 the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img171-weiland.jpg

@@ -19,6 +19,6 @@ marriage, and the sole child born to her second marriage.
 - [](PET-D-1779a.md)
 - [Her marriage to Heinrich Tönnis Werkmeister](PET-M-1780a.md)
   - Children:
-    - [](PET-B-1783a.md)
+    - [](PET-B-1783c.md)
 - [1803 marriage of Philippine Eleonore to Carl Friedrich Gottlieb Krückeberg](PET-M-1803a.md)
 - [](PET-D-1814a.md) 

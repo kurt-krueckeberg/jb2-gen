@@ -11,7 +11,7 @@ Minden, Nr. B 168 Jg. 1815-1830](https://www.archive.nrw.de/archivsuche?link=VER
 
 Transliteration of page header: **Aufgebotene und Getraute (die bei einer Kirche bloß aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1826.**
 
-Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
+Translation of page header: **Proclaimed (banns) and Married in the year 1826**.
 
 ```{list-table} Transliteration of 1826 Marriage of Christian Friedrich Bleeke to Luise Leonore Krückeberg
 :header-rows: 1

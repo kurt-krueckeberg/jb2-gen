@@ -33,7 +33,7 @@ the day after giving birth](PET-D-1797a.md).
 
 ## Record
 
-The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>` of the [Archion](https:archion.de) digital images of the Petzen
+The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>` of the [Archion](https://archion.de) digital images of the Petzen
 *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 1785-1827*.
 

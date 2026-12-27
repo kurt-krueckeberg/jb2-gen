@@ -26,7 +26,7 @@
 * - Philippine Louise Leonore
   - no. 19 Evesen
   - 21 April 1793
-  - 20 March 30 1806
+  - 13 April 1806
 ```
 
 ## Record

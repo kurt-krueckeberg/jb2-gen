@@ -1,6 +1,6 @@
 # 1822 Philippine Louise Eleonore Krückeberg Marriage
 
-On 12 March 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Heinrich Krückeberg, married widower Johann Heinrich Klöpper.
+On 12 May 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Heinrich Krückeberg, married widower Friedrich Wilhelm Drifftmeier.
 
 ## Family Relationship and Other Facts
 

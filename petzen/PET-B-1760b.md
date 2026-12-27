@@ -33,7 +33,7 @@
 
 ## Record
 
-The 29 Aug 1760 baptism record for Hans Heinrich Wilharm is on
+The 27 Aug 1760 baptism record for Hans Heinrich Wilharm is on
 {ref}`image 202 <PET-M-1760b>` of the Petzen Kirchenbuch volume "Verzeichnis
 der Getauften und Konfirmierten 1641-1784".
 

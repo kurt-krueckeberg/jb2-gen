@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} December 1, 1812 Birth
+```{list-table} December 2, 1812 Birth
 :header-rows: 1
 
 * - Name
@@ -61,7 +61,7 @@
 :header-rows: 1
 
 * - Baptism
-* - [4 May 1783](PET-B-1783a.md)
+* - [4 May 1783](PET-B-1783c.md)
 ```
 
 ```{list-table} Baptismal Sponsors

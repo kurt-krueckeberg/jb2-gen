@@ -98,7 +98,7 @@ Translation of page header: **Born and Baptized in the year 1843**.
 ## Record
 
 Evangelische Gemeinde Frille (Kreis Minden), Kirchenbuchduplikate, section headed "Geborne und Getaufte im Jahr
-1843 in Kirchspiel Frille" [sic.], Nr. 56, Christine Marie Leonore Bleeke, born 24 Dec. 1843, baptized 31 Dec. 1841;
+1843 in Kirchspiel Frille" [sic.], Nr. 56, Christine Marie Leonore Bleeke, born 24 Dec. 1843, baptized 31 Dec. 1843;
 Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe (Detmold), Personenstandsarchiv Westfalen-Lippe;
 P 1 B-D, B 168 (Jg. 1831-1845); digital images, Archivsuche – Archive in NRW (DFG-Viewer), Image 171/180
 (accessed 20 September 2025); duplicate register; provenance: Land- und Stadt- bzw.  Kreisgericht Minden.

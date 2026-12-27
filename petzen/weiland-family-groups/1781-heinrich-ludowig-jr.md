@@ -20,11 +20,11 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-M-1781a](../PET-M-1781a.md)
 * - Child
   - Friderich Wilhelm → [1804 family](1804-friedrich-wilhelm-lauen.md)
-  - bap. 24 Mar 1782; margin: married 22 Apr 1807, d. 11 Apr 1848
+  - bap. 24 Mar 1782; margin: married 22 Apr 1804, d. 11 Apr 1848
   - [PET-B-1782b](../PET-B-1782b.md)
 * - Child
   - Lowisa Charlotta
-  - bap. 12 Oct 1784 (father named Johann Heinrich)
+  - bap. 31 Oct 1784 (father named Johann Heinrich)
   - [PET-B-1784b](../PET-B-1784b.md)
 ```
 

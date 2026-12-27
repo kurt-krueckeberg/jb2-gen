@@ -2,7 +2,7 @@
 
 ## Record
 
-The 22 Aug 1764 baptism record for Hans Heinrich Weiland is on
+The 22 January 1764 baptism record for Hans Heinrich Weiland is on
 {ref}`image 208 <PET-M-1764b>` of the Petzen *Verzeichnis
 der Getauften und Konfirmierten 1641-1784*.
 

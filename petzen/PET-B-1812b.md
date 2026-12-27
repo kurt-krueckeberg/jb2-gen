@@ -64,8 +64,8 @@ Page 245:
 ```
 
 ```{important}
-The date following the name of the father, his address and religion is apparently **18.4.79** (March 18, 1879)
-This seems to be the date of his death, and it is likely prefixed with **ges** for *gestorben(deceased)*.
+The date following the name of the father, his address and religion is apparently **18.4.79** (April 18, 1779).
+This is the date of his [baptism](PET-B-1779b.md), and it is likely prefixed with **get** for *getauft* (baptized).
 ```
 
 ```{flat-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245

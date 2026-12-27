@@ -22,7 +22,7 @@
 
 ## Record
 
-The February 2, 1765, baptism of Anna Sophia Maria Weilands is on
+The February 26, 1765, baptism of Anna Philippina Sophia Weiland is on
 {ref}`image 208 <PET-B-1765a>` of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*. 
 
 

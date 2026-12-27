@@ -25,7 +25,7 @@ entry, of the "Verzeichnis der Getauften und Konfirmierten 1641-1784".
 ```
 
 The year **1736** appears on the previous image, image number 152, toward
-the bottom of the left-hand page, where the baptisms for 1737 begin to be
+the bottom of the left-hand page, where the baptisms for 1736 begin to be
 listed.
 
 ## Transliteration

@@ -14,7 +14,7 @@ top-right column of confirmed **Knaben** (boys). He is listed first.
   - Approx Age
   - Approx Birth Year
 * - Johann Heinrich Krückeberg
-  - 2 April 1820 = 1st Sunday after Easter 1820
+  - 9 April 1820 = 1st Sunday after Easter 1820
   - Bärenbusch
   - 14
   - 1805-1807

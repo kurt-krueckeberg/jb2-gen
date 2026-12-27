@@ -22,7 +22,7 @@
 The 29 September, 1749, baptism of Johann Henrich Weiland is on {ref}`image 179 <PET-B-1749b>` from the "Register of Baptisms and Confirmations of the
 Petzen Parish, 1641-1784".
 
-```{figure} images/petzen-band1a-img179.jpg
+```{figure} images/petzen-band1a-img179-right.jpg
 :class: image-override
 ```
 

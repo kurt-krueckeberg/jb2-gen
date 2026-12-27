@@ -19,7 +19,7 @@
 
 ## Record 
 
-This baptism of Christine Maria Weiland is on {ref}`image 46 <PET-B-1789a>` of the
+This baptism of Christine Maria Weiland is on {ref}`image 46 <PET-B-1789c>` of the
 Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img46-87.jpg
@@ -50,7 +50,7 @@ Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785
 
 ## Citation
 
-(PET-B-1789b)=
+(PET-B-1789c)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, **Archion**
 ([<https://www.archion.de/p/ed0ebd924b/>](https://www.archion.de/p/ed0ebd924b/) : 22 September 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen
