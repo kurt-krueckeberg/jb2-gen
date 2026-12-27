@@ -28,10 +28,9 @@ Getrauten und Gestorbenen 1641-1784".
 
 ## Transliteration
 
-```{div}
-:class: doc-text
-d 3t Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabine Breiers
-aus Warber copuliret worden.
+```{record}
+d 3t  Novembr ist Herman Henrich Weiland aus Evesen mit Anna Sabine Breiers
+      aus Warber copuliret worden.
 ```
 
 ## Translation
