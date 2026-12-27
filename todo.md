@@ -1,8 +1,8 @@
 # TODO
 
-## supply images for these files
+## Supply Images for These Markdown Files
 
-These 42 record pages have transliteration and translation sections but no `{figure}`
+These 34 confirmation records have transliteration and translation sections but no `{figure}`
 directive. I checked them against the current files on main, and all are in the `petzen`
 folder.
 
@@ -43,9 +43,6 @@ folder.
 | Weiland  | PET-C-1779a.md |
 | Weiland  | PET-C-1783a.md |
 | Weiland  | PET-C-1784a.md |
-
-In PET-D-1761a.md, both sections are headed "Transliteration", so the second heading probably
-should be "Translation".
 
 ## The content of frille/explanatory-notes.md
 
