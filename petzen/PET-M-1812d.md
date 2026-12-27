@@ -12,7 +12,7 @@
   - Religion
 * - **Groom**
   - Anton Otto Vogt
-  - No. 3 Nammen
+  - No. 3 Stemmen
   - 27
   - Lutheran
 * - **Bride**
@@ -76,7 +76,7 @@ Gestorbenen 1785-1827".
   - Bemerkungen
 * - 4
   - Junggeselle Anton Otto Vogt, Sohn des verstorbene Heinrich Tönnis Vogt n.
-    3 in Nammen  Luth. Conf. und jetzt 27 Jahre alt
+    3 in Stemmen  Luth. Conf. und jetzt 27 Jahre alt
   - Ilse Margarethe Blecken, Tochter des verstorbenen Johann Heinrich Blecken
     n. 11 in Eversen. Luth. Conf. und jetzt 36 Jahre alt
     gest. 1846
@@ -100,7 +100,7 @@ Gestorbenen 1785-1827".
   - Remarks
 * - 4
   - Bachelor Anton Otto Vogt, son of the late Heinrich Tönnis Vogt No. 3 in
-    Nammen. Lutheran confession, and now 27 years old.
+    Stemmen. Lutheran confession, and now 27 years old.
   - Ilse Margarethe Blecken, daughter of the late Johann Heinrich Blecken, No. 11 in Eversen. Lutheran confession, and now 36 years old.
   - were announced in the churches of Petzen and Oberkirchen on 15th, 22nd and 30th March
   - and married May 10th

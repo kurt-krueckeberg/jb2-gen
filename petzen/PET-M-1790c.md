@@ -36,7 +36,7 @@
 ## Record
 
 On 12 October 1790, Jobst Heinrich Krückeberg, a cobbler from Berenbusch No
-10, married Philippine Christine Eleonore Tegtmeyern from Meissen No 4.
+10, married Philippine Christine Eleonore Tegtmeyern from Meissen No 41.
 The marriage is recorded on the [5 image, page 5, entry 13](PET-M-1790c.md)
 of the Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".

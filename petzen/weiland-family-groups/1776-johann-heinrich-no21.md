@@ -15,7 +15,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - bap. 15 Jul 1749; conf. 1763
   - [PET-B-1749a](../PET-B-1749a.md), [PET-C-1763a](../PET-C-1763a.md)
 * - Mother (1st)
-  - Sophia Elisabeth Astweh (Aßweh) of Petzen
+  - Sophia Elisabeth Aßweh of Petzen
   - m. 5 May 1776; bur. 21 Apr 1779, aged 27
   - [PET-M-1776a](../PET-M-1776a.md), [PET-D-1779d](../PET-D-1779d.md)
 * - Mother (2nd)

@@ -1,20 +1,18 @@
-# 1833 Sophie Luise Kruckeberg Marriage
+# 1833 Sophie Luise Krückeberg Marriage
 
 This record is from the
 [Landesarchiv NRW Abteilung Ostwestfalen-Lippe
 P 1 B-D / Kirchenbuchduplikate und Zivilstandsregister des Regierungsbezirks Minden, Nr. B 168 Jg. 1831-1845](https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-Vz_0248b6a4-ed8c-41ef-8e2b-f61ac1448763&mandant=10003)
 
-TODO: Change all; this  from other record:
-
 ```{figure} images/FRI-M-1833a.png
 :class: image-override
 ```
 
-Transliteration of page header: **Aufgebotene und Getraute (die bei einer Kirche bloß aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1826.**
+Transliteration of page header: **Aufgebotene und Getraute (Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden.) im Jahr 1833.**
 
-Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
+Translation of page header: **Proclaimed (banns) and Married (couples whose banns were only read at one church and who were married elsewhere must be entered without a number) in the year 1833**.
 
-```{list-table} Transliteration of 1833 Marriage of …​..??????
+```{list-table} Transliteration of 1833 Marriage of Christian Friedrich Kellermeÿer to Sophie Luise Krückeberg
 :header-rows: 1
 
 * - Nro.
@@ -57,28 +55,31 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
   - Name des Predigers,
     der
     die Kopulation verrichtet.
-* - 7
-  - Christian Friederich Bleeke, Einlieger in Leeteln
-  - Christian
-    Friederich Bleeke Col[o]n No. 1[3]
-    in Leeteln
-  - 25 Ja.
+* - 1
+  - Christian Friedrich
+    Kellermeÿer Col. v. No. 18
+    in Päpinghausen
+  - Johann Heinrich
+    Kellermeÿer Col. v. No. 18
+    in Päpinghausen. (Verstorb. [uncertain])
+  - 29 J.
   - Mündig
   - Unverehlicht
-  - Luise Eleonore
-    Krückeberg
-  - Jobst Heinrich
-    Krückeberg Colon No.
-    10 in Bärenbusch
-  - 30 Ja.
+  - Sophie Luise
+    Krückeberg von No. 10
+    in Berenbusch
+  - Johann Heinrich
+    Krückeberg Col. v. No. 10
+    in Berenbusch
+  - 30 J.
   - Mündig
   - Unverehlicht
-  - Sechs und zwanzigsten (26)
-    Novemb.
-  - v. z. Pr. Schütz
+  - Vier und zwanzigsten (24)
+    Februar
+  - Schütz
 ```
 
-```{list-table} Translation of 1826 Marriage of Christian Friedrich Bleeke to Luise Leonore Krückeberg
+```{list-table} Translation of 1833 Marriage of Christian Friedrich Kellermeyer to Sophie Luise Krückeberg
 :header-rows: 1
 
 * - No.
@@ -94,26 +95,26 @@ Translation of page header: **Proclaimed (banns) and Married in the year 1820**.
   - Whether they were already married and how the marriage was dissolved.
   - Date of marriage (in words and numbers).
   - Name of the preacher performing the marriage.
-* - 7
-  - Christian Friederich Bleeke, Einlieger in Leeteln
-  - Christian Friederich Bleeke Colon No. 1[3] in Leeteln
-  - 25 years
-  - verbally
+* - 1
+  - Christian Friedrich Kellermeyer, Colon of No. 18 in Päpinghausen
+  - Johann Heinrich Kellermeyer, Colon of No. 18 in Päpinghausen (deceased [uncertain])
+  - 29 years
+  - of age
   - unmarried
-  - Luise Eleonore Krückeberg
-  - Jobst Heinrich Krückeberg Colon No. 10 in Bärenbusch
+  - Sophie Luise Krückeberg of No. 10 in Berenbusch
+  - Johann Heinrich Krückeberg, Colon of No. 10 in Berenbusch
   - 30 years
-  - verbally
+  - of age
   - unmarried
-  - twenty six (26) Nov.
-  - v. z. Pr. Schütz
+  - twenty-fourth (24) February
+  - Schütz
 ```
 
 ## Record
 
-Evangelische Gemeinde Frille, Kreis Minden, “Aufgebotene und Getraute im Jahr 1826, Kirchspiel Frille,”
-entry for Christian Friederich Bleeke and Luise Eleonore Krückeberg, 26 Nov. 1826,
-Kirchenbuchduplikat, B 168 (GHT 1815–1830), Personenstandsarchiv Westfalen-Lippe,
+Evangelische Gemeinde Frille, Kreis Minden, “Aufgebotene und Getraute im Jahr 1833,”
+entry #1 for Christian Friedrich Kellermeyer and Sophie Luise Krückeberg, married 24 Feb. 1833,
+Kirchenbuchduplikat, P 1 B-D, B 168 (Jg. 1831–1845), Personenstandsarchiv Westfalen-Lippe,
 Landesarchiv Nordrhein-Westfalen, Abteilung Ostwestfalen-Lippe, Detmold.
 Digital images: Landesarchiv NRW, [www.archive.nrw](https://www.archive.nrw.de) (accessed 6 December 2025).
 

@@ -12,7 +12,7 @@ The 27 July 1778 burial of Stillborn Weiland son from Peezen is on {ref}`image 2
 
 ```{div}
 :class: doc-text
-13) d. 17t Jul. ist des Johann Christian Weilands in Peezen todtgebohrenes Söhnlein begraben.
+13) d. 27t Jul. ist des Johann Christian Weilands in Peezen todtgebohrenes Söhnlein begraben.
 ```
 
 
@@ -21,7 +21,7 @@ The 27 July 1778 burial of Stillborn Weiland son from Peezen is on {ref}`image 2
 
 ```{div}
 :class: doc-text
-On July 17, Johann Christian Weiland’s stillborn little son in Peezen was buried.
+On July 27, Johann Christian Weiland’s stillborn little son in Peezen was buried.
 ```
 
 ## Citation

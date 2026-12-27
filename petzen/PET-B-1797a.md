@@ -22,7 +22,7 @@
 
 * - Name
   - Residence
-* - Johann Heinrich Brands
+* - Johann Heinrich Bruns
   - no. 10 Evesen
 ```
 
@@ -75,7 +75,7 @@ The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>
   - Anne Marie Philipp: Blecke
   - 10
   - 11
-  - Johann Heinrich Brands von Nr. 10 in Evesen
+  - Johann Heinrich Bruns von Nr. 10 in Evesen
 ```
 
 ```{list-table} birth of Hans Heinrich Wilharm on 10 April 1797
@@ -101,7 +101,7 @@ The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>
     10
   - Apr.
     11
-  - Johann Heinrich Brands from No. 10 in Evesen
+  - Johann Heinrich Bruns from No. 10 in Evesen
 ```
 
 ## Citation

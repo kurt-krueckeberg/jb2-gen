@@ -38,7 +38,7 @@ I. Knaben
    [entries omitted]
 II. Mägdchen (archaic form of Mädchen = girls)
     1, Schaumburger
-      1, Sophie Caroline Wagner aus[from] Röcke
+      1, Sophie Caroline Werner aus[from] Röcke
       2, Johanne Sophie Carlotte Krückeberg aus[from] Bärenbusch
       ...
      2, Preußische (from Prussian area of Petzen parish)
@@ -52,7 +52,7 @@ I. Boys
   [entries omitted]
 II. Girls
     1, From Schaumburg
-      1, Sophie Caroline Wagner aus[from] Röcke
+      1, Sophie Caroline Werner aus[from] Röcke
       2, Johanne Sophie Carlotte Krückeberg aus[from] Bärenbusch
       ...
     2, From Prussian area (of Petzen parish) 

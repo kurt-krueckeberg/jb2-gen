@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} March 10, 1811, marriage of Philippine Louise Weiland
+```{list-table} March 17, 1811, marriage of Philippine Louise Weiland
 :header-rows: 1
 
 * - Groom 
@@ -27,7 +27,7 @@
 
 ## Record 
 
-The March 10, 1811, marriage of Philippine Louise Weiland, daughter of the deceased Friedrich Weiland, 
+The March 17, 1811, marriage of Philippine Louise Weiland, daughter of the deceased Friedrich Weiland, 
 to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ```{figure} images/petzen-band2-img26-left-2.jpg
@@ -68,13 +68,14 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
       Petzen u. zu Bückeburg proclamiert
       d. 17. u. 24
       Febr. u. d. 3 März
-  - u. Kopuliert d. 10       März
+  - u. kopulirt d. 17t März
+    in der Kirche zu Petzen
   - von dem
     zeitigen Prediger
     Stille
   - in Gegenwart
      des zeitigen Küsters
-     Crömer u. einiger Konfitenten
+     Crömer u. einiger Confitenten
   - Die Braut war von dem Bräutigam vorher geschwächt
 ```
 
@@ -115,8 +116,8 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
     Petzen and at Bückeburg
     date 17th and 24th
     Febr. and date 3rd March
-  - and married the 10th
-    March
+  - and married the 17th
+    March in the church at Petzen
   - by the
     current pastor
     Stille

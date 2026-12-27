@@ -1,4 +1,4 @@
-# 1794 Marie Philippine Krückeberg Marriage
+# 1794 Marie Philippine Krückeberg Birth, from Her 1812 Marriage Record
 
 ## Family Relationship and Other Facts
 

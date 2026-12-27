@@ -39,7 +39,7 @@ The baptism record is on image 45, [page 85](#cite-PET-B-1789c), entry 7.
 :class: doc-text
 7) d 20ten Feb Christine Eleonore Weiland der oben benannte
 Eltern Tochter. Gevatterin war Frau Christine Eleonore,
-Wittwe Rinne, des Schusters in Peezen Haushalterin zu fünf
+Wittwe Rinne, des Schusters in Peezen Haushalterin. zu früh
 ```
 
 ## Translation
@@ -47,8 +47,8 @@ Wittwe Rinne, des Schusters in Peezen Haushalterin zu fünf
 ```{div}
 :class: doc-text
 7)  On February 20, Christina Eleonora Weiland, daughter of the above-named parents. The godmother was
-Mrs. Christina Eleonora Rinne, widow, housekeeper to the shoemaker Meyer in Petzen, 
-in a household of five [or: at No. 5]
+Mrs. Christina Eleonora Rinne, widow, housekeeper to the shoemaker Meyer in Petzen.
+Too early [the child was born too early]
 ```
 
 ## Citation

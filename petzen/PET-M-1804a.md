@@ -28,16 +28,16 @@ Gestorbenen 1785-1827".
   - Name des Bräutigams
   - Ort
   - N
-  - Name des Brauts
+  - Name der Braut
   - Ort
   - N
-* - {cspan}`6` am 11 Nov.
+* - {cspan}`6` am 22ten April
 * - 3
   - Jggs: Fridr: Wilhelm Weyland
-  - Petzen
+  - Pezen
   - 2
-  - Caroline Louise Lauen, von ihm geschwächt
-  - Röcke
+  - Caroline Luise Lauen, von ihm geschwächt
+  - Röke
   - 18
 ```
 
@@ -56,12 +56,12 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
   - Name of Bride
   - Place
   - Num
-* - {cspan}`6` On 11th Nov.
+* - {cspan}`6` On 22nd April
 * - 3
   - Bachelor Fridr: Wilhelm Weyland
   - Petzen
   - 2
-  - Caroline Louise Lauen,who had had premarital relations with him
+  - Caroline Luise Lauen, who had had premarital relations with him
   - Röcke
   - 18
 ```

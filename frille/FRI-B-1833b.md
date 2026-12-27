@@ -54,7 +54,7 @@ Translation of page header: **Births and Baptisms in the year 1833**.
   - Christian Friedrich
     Bleeke Tagelöhner und
     Ein[wohner?]. beÿ N: 17 in Leeteln
-  - Christian Marie
+  - Christine Marie
     Krückeberg aus
     Leeteln
   - Leeteln beÿ
@@ -86,7 +86,7 @@ Translation of page header: **Births and Baptisms in the year 1833**.
   - twenty one (21) May nine (9) a.m. in Leeteln
   - legitimate
   - Christian Friedrich Bleeke day-laborer and resident at No. 17 in Leeteln
-  - Christian Marie Krückeberg from Leeteln
+  - Christine Marie Krückeberg from Leeteln
   - Leeteln at N. 17
   - twenty seven (27) May
   - Schütz

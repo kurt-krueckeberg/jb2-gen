@@ -11,7 +11,7 @@
   - Mother
   - Residence
 * - Heinrich Tönies Friderich Wilhelm
-  - Wilhelm Weiland
+  - Friederich Wilhelm Weiland
   - Anna Catharina née Weiland
   - Evesen No. 20
 ```
@@ -45,7 +45,7 @@ The September 19, 1773, baptism record of Heinrich Tönies Friderich Wilhelm Wei
 ```{div}
 :class: doc-text
 d 19t Septbr. ist getaufft Heinrich Tönies Friderich Wilhelm Weilandt
-Wilhelm Weilandt aus Evesen No. 20 mit seiner Ehefrau Anna
+Friederich Wilhelm Weiland aus Evesen No. 20 mit seiner Ehefrau Anna
 Catharina geb. Weilands erzeugter Sohn. Gevattern waren Wilhelm Falke aus
 Nordholtz, Johann Tönnis Kuhlmann aus Evesen No. 3, Johann Heinrich
 Engelking aus Nordholtz und Conrad Korff aus Nammen.
@@ -56,7 +56,7 @@ Engelking aus Nordholtz und Conrad Korff aus Nammen.
 ```{div}
 :class: doc-text
 On 19 September, Heinrich Tönies Friderich Wilhelm Weiland was baptized,
-the son of Wilhelm Weiland of Evesen No. 20 and his wife Anna Catharina,
+the son of Friederich Wilhelm Weiland of Evesen No. 20 and his wife Anna Catharina,
 née Weiland. The baptismal sponsors were Wilhelm Falke of Nordholtz, Johann
 Tönnis Kuhlmann of Evesen No. 3, Johann Heinrich Engelking of Nordholtz,
 and Conrad Korff of Nammen.

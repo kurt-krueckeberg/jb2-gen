@@ -20,7 +20,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-M-1785a](../PET-M-1785a.md)
 * - Child
   - Philippina Louise
-  - bap. 10 Jul 1785; m. 10 Mar 1811 Carl Mensching, aged 25
+  - bap. 10 Jul 1785; m. 17 Mar 1811 Carl Mensching, aged 25
   - [PET-B-1785a](../PET-B-1785a.md), [PET-M-1811a](../PET-M-1811a.md)
 ```
 

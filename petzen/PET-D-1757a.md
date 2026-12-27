@@ -3,7 +3,7 @@
 ## Family Group and Other Facts
 
 This is prospectively [Anna Louisa Eleonore Kruekeberg who was born
-26 October 1746](PET-B-1746b.md). She would have been 10 years old by 26 January 1757.
+26 October 1746](PET-B-1746b.md). She would have been 10 years old by 28 January 1757.
 
 ```{list-table} Family Relationship Information
 :header-rows: 1
@@ -15,12 +15,12 @@ This is prospectively [Anna Louisa Eleonore Kruekeberg who was born
 * - Krückebergs at Berenbusch
   - Louisa Eleonore (born blind)
   - 10
-  - Jan. 26, 1757
+  - Jan. 28, 1757
 ```
 
 ## Burial Record
 
-The January 16, 1757, burial of the born-blind Louisa Eleonore Krückeberg
+The January 28, 1757, burial of the born-blind Louisa Eleonore Krückeberg
 of the "Krückebergs at Berenbusch" appears on {ref}`image 178 <PET-D-1757a>`,
 on the left-hand page, of the Petzen "Verzeichnis der Getrauten und
 Gestorbenen, 1641-1784".

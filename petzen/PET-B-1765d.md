@@ -1,4 +1,4 @@
-# 1765 Johann Ernst Ludwig of Berenbusch Baptism
+# 1765 Johann Ernst Ludwig Weiland of Röcke Baptism
 
 ## Family Relationship and Other Facts
 
@@ -9,15 +9,15 @@
   - Father
   - Residence
   - Baptism Date
-* - 
-  - 
-  - 
-  - 
+* - Johann Ernst Ludwig Weiland
+  - Ludwig Weiland, tailor and swineherd
+  - Röcke
+  - 24 November 1765
 ```
 
 ## Record
 
-The November 24, 1765 baptism of Johann Ernst Ludwig Weiland is on
+The November 24, 1765 baptism of Johann Ernst Ludwig Weiland, son of Ludwig Weiland of Röcke, is on
 {ref}`image 212 <PET-B-1765d>` of the *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img212.jpg
@@ -28,17 +28,20 @@ The November 24, 1765 baptism of Johann Ernst Ludwig Weiland is on
 
 ```{div}
 :class: doc-text
-24 Mar[tz] Jobst Heinrich Krückeberg Johann Heinrich Krückebergs aus Berenbusch ehelich Sohn getauft.
-   Gevatter war Rösener aus Evesen im kurzen Bruche.
+d 24t Novembr. Johann Ernst Ludewig Weilandt
+des Ludewig Weilands Schneiders und Schweinhirten
+in Röcke eheleibl. Sohn. Gevattern waren Nerge
+der Bauermeister in Pezen, und Ernst Meier
+aus Röcke.
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-24 March Jobst Heinrich Krückeberg legitimate son of Johann Heinrich
-   Krückeberg from Berenbusch was baptized.
-   Godfather was Rösener from Evesen in the "kurzen Bruche" [short marshland or thicket]
+On 24 November, Johann Ernst Ludwig Weiland, legitimate son of Ludwig
+Weiland, tailor and swineherd in Röcke. The godfathers were Nerge, the
+village headman in Petzen, and Ernst Meier of Röcke.
 ```
 
 ## Citation

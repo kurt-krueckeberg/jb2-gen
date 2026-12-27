@@ -34,7 +34,7 @@ Translation of page header
 50                 Marriages in the Parish Petzen          |                      in the year 1812                   51
 ```
 
-```{flat-table} Marriage entry No. 1.
+```{flat-table} Marriage entry No. 6.
 :header-rows: 1
 :widths: 1 3 3 3 3 3 3 3
 
@@ -54,14 +54,14 @@ Translation of page header
   - Kopulations
       Zeugen
   - Bemerkungen
-* - 1.
+* - 6
   - Junggeselle Friedrich
     Wilhelm Wilkening
     Sohn des Friedrich Gottlieb
-    Wilkening, Schneider aus n. 21
+    Wilkening, Schneider auf n. 21
     in Röcke, Luth. Conf. u. jetzt
     25 Jahre alt.
-  - Jungfrau Philippine Louise Wei-
+  - Philippine Louise Wei-
     lands, uneheliche Tochter
     des Jobst Heinrich Wei-
     land, Einliegers in Petzen
@@ -70,22 +70,22 @@ Translation of page header
     +27. Jan 1850
   - sind in der Kirche zu
     Petzen proclamiert
-    d. 3ten 10ten u. 18ten März
+    d. 3ten 10ten u. 18ten Maÿ
   - u. Kopuliert d. 31. Maÿ
   - von dem
     zeitigen Pre
     diger Stille
   - In Gegenwart
       des Küsters Crömer
-      u. der Beichentende
-  - der Braut war von dem
-      Bräutigam vorher geschwächt[uncertain]
+      u. der Beichtenden
+  - Die Braut war von dem
+      Bräutigam vorher geschwächt
 ```
 
 **Geschwächt** ("weakened") is a euphemism: the groom had had premarital sexual relations with
 the bride. For more on this word, see {ref}`petzen-geschwaecht`.
 
-```{flat-table} Marriage entry No. 1.
+```{flat-table} Marriage entry No. 6.
 :header-rows: 1
 :widths: 1 3 3 3 3 3 3 3
 
@@ -103,12 +103,14 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
     ciating Minister
   - Marriage Witnesses
   - Remarks
-* - 1.
+* - 6
   - Bachelor Friedrich
-    Wilhelm Wilkening, tailor from n. 21
+    Wilhelm Wilkening,
+    son of Friedrich Gottlieb
+    Wilkening, tailor at n. 21
     in Röcke. Luth. Conf. and now
     25 years old
-  - Maiden Philippine Louise Wei-
+  - Philippine Louise Wei-
     land, illegitimate daughter
     of Jobst Heinrich Wei-
     land, free agricultural laborer in Petzen
@@ -117,7 +119,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
     +27 Jan 1850
   - Marriage banns proclaimed in the church at
     Petzen
-    on the 3rd, 10th and 18th March
+    on the 3rd, 10th and 18th May
   - and married the 31st May
   - by the
     current pastor
@@ -125,8 +127,8 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
   - in the presence
       of the parish clerk/sacristan Crömer
       and the Confessing
-  - the bride was previously [uncertain: weakened?, enfeebled?]
-      by the groom
+  - The bride had previously had relations
+      with the groom
 ```
 
 ## Citation

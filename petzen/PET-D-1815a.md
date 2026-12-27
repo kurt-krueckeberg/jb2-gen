@@ -27,8 +27,8 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
   -  des Friedrich Wilhelm Weiland n. 20 in Evesen, und der Anne Cathrine geb, Drinckuths
     todtgebornes Töchterchen 
   - todtgeboren d. 2t. Jan. Nachmittags 4 Uhr in Evesen u. wurde begraben d. 4t. Jan. in Petzen
-  - Schürchen
-  - in einem Alter von 1 Jahr u. 6 Monate
+  - 
+  - 
   - 
   - 
 ```
@@ -48,8 +48,8 @@ the [Archion](https://archion.de) database of images of the Petzen Kirchenbuch v
 * - 1
   - stillborn little daughter of Friedrich Wilhelm Weiland, No. 20 in Evesen, and of Anne Cathrine, née Drinckuth
   - still born Jan. 2{sup}`nd` at 4 p.m. in Evesen and was buried on Jan. 4{sup}`th` in Petzen
-  - convulsions
-  - age one year and six months
+  - 
+  - 
   - 
   - 
 ```

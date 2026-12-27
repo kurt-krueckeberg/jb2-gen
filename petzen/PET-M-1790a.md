@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table} Family Relationship Facts for August 2, 1790 Marriage
+```{list-table} Family Relationship Facts for August 8, 1790 Marriage
 :header-rows: 1
 
 * - 
@@ -18,7 +18,7 @@
 
 ## Record
 
-On 2 August 1790, Johann Heinrich Krückeberg from Berenbusch No 10 married
+On 8 August 1790, Johann Heinrich Krückeberg from Berenbusch No 10 married
 Anna Catharine Sophia Krömer from Evesen No 19. The marriage is entry 8 on
 {ref}`image 5 <PET-M-1790a>`, entry 8, of the Petzen Kirchenbuch volume
 "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
@@ -61,7 +61,7 @@ Transliteration
 ```{div}
 :class: doc-text
 
-8) d 2 Aug ist copuliert Johann Heinrich Kruckeberg
+8) d 8t Aug ist copuliert Johann Heinrich Kruckeberg
     aus Berenbusch No 10 mit Jfr[Jungfrau] Anna Catharine Sophia
     Krömern aus Evesen No 19.
 ```
@@ -73,7 +73,7 @@ Translation
 ```{div}
 :class: doc-text
 
-8) date 2 Aug Johann Heinrich Kruckeberg
+8) date 8 Aug Johann Heinrich Kruckeberg
     from Berenbusch No 10 was married to maiden Anna Catharine Sophia
     Krömer from Evesen No 19.
 ```
