@@ -1,21 +1,6 @@
 # TODO
 
-## Change files sitll using "```text".
-
-Change them to use
-
-````
-```{div}
-:class: doc-text
-...
-````
-or to use
-
-````
-```{record}
-...
-```
-````
+## See remaining-issues.md 
 
 ## Supply Images for These Markdown Files
 
