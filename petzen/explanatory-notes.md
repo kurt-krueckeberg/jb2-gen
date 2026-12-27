@@ -1,7 +1,6 @@
 # Explanatory Notes for Petzen Parrish
 
 
-
 ```{figure} images/petzen-parish-border-map.jpg
 :class: map-image 
 
