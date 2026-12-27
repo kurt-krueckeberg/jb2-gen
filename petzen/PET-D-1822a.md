@@ -35,8 +35,8 @@
 ```{important}
 Johann Heinrich Krückeberg, Leibzüchter of No. 10 Berenbusch, who died in
 Berenbusch on 21 March 1822 and was buried in Petzen on 24 March, may be
-identical with the xref:PET-B-1744a.adoc[Johann Henrich Krückeberg baptized
-in Petzen on 19 January 1744]. The identification is plausible because the
+identical with the [Johann Henrich Krückeberg baptized
+in Petzen on 19 January 1744](PET-B-1744a.md). The identification is plausible because the
 names are essentially the same, because a child born or baptized in January
 1744 would have been exactly 78 years old in March 1822, and because the
 Petzen baptism is most plausible location for Berenbusch, where Krückebergs

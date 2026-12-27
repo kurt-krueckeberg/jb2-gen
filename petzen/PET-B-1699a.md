@@ -42,6 +42,8 @@ Anna Elisabeth, getaufft den 9 Maji, gevatter
 des Kindes Mutter Schwester Lisabeth.
 ```
 
+**Sant Kuhle** (Sandkuhle) means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 ## Translation
 
 ```{div}

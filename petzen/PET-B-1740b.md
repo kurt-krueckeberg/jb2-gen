@@ -32,6 +32,8 @@ d. 27 dito Weiland in Evesen beÿ der Sandkuhle ein Söhnlein Hanß Henrich
 tauffen und [nennen?] laßen durch Gerd Henrich Bormann in Peetzen
 ```
 
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+
 ## Translation
 
 ```{div}

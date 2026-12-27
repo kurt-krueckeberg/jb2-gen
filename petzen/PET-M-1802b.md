@@ -59,8 +59,7 @@ occurred on that date, the first of which is at the bottom of the prior page.
 The word "geschwächt" is ambigous in the image, but it does resemble in its
 wording another marriage record where **geschwächt** is clearer, that of
 [1804 Fridrich Wilhelm Weyland of Petzen no. 2 Marriage](PET-M-1804a.md).
-While "geschwächt" means "weakened", the sense is idomatic. It refers to
-premartial sexual relations.
+For what it means, see {ref}`petzen-geschwaecht`.
 ```
 
 ```{list-table} Johann Heinrich Krückeberg Marriage, on 11 April 1802, entry number 10, page 19:

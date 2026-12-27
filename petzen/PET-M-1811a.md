@@ -78,6 +78,9 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
   - Die Braut war von dem Bräutigam vorher geschwächt
 ```
 
+**Geschwächt** ("weakened") is a euphemism: the groom had had premarital sexual relations with
+the bride. For more on this word, see {ref}`petzen-geschwaecht`.
+
 ## Translation
 
 ```{list-table} Marriage entry 2

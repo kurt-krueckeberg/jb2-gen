@@ -89,3 +89,9 @@ prove that she was pregnant**.
 
 - The abbreviation **Jfr** stands for Jungfrau or maiden.
 - The **†** symbol denotes a death date.
+
+(petzen-sandkuhle)=
+### Sandkuhle
+
+**Sandkuhle** — sand pit (or sand excavation site). We know from the Weiland Petzen church
+records that the sand pit was in Evesen.

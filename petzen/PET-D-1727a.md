@@ -12,16 +12,15 @@ Getrauten und Gestorbenen 1641-1784".
 
 ## Transliteration
 
-```{important}
-**Sandkuhle**--sand pit (or sand excavation site)--also occurs in the
-1761 Weiland marriage record for the marriage of [Friedirch Wilhelm Weiland to Anna Ulsabeir Deirberg](PET-M-1761b.md).
-```
-
 ```{div}
 :class: doc-text
 17. den 16ten Novembr ist Hanß Henrich Weÿland von
 der Sandkuhlen begraben.
 ```
+
+**Sandkuhle** means a sand pit. For where it was, see {ref}`petzen-sandkuhle`.
+The word also occurs in the 1761 marriage record of
+[Friedrich Wilhelm Weiland and Anna Ilsabei Deierberg](PET-M-1761b.md).
 
 ## Translation
 
