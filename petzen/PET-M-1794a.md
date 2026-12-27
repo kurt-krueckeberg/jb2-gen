@@ -46,39 +46,6 @@ Page 48 portion
 Page 49 portion
 ```
 
-```{note}
-- **hinterlassen** — is a verb meaning: to leave something to somebody, to bequesth something, to leave somebody a legacy of
-something; to leave hind. As an adjective is can mean "bereaved" or "survivor (of someone deceased)". **hinterlassener** would
-be the adjective form used for a male survior: ein hinterlassener Sohn (a surviving son).
-- **Anerbe** — comes from **Anerbenrecht**, which is:
-  "inheritance law keeping farms intact (in northern Germany and old
-  Bavaria)." — from Thode’s German-English Genealogical Dictionary. In Schaumburg-Lippe, "Anerbe" had a
-  specific legal and social meaning rooted in German inheritance practices:
-  - Anerbe refers to the designated heir (often the eldest son, but not always) who
-    inherits the entire farm or family holding.
-  - This was part of the tradition of Anerbenrecht (hereditary right of
-    succession), which was common in rural parts of Germany, especially in northern
-    and central regions like Schaumburg-Lippe.
-  - Instead of dividing property among all children (which would fragment farms
-    into uselessly small plots), one heir (the "Anerbe") would inherit the holding
-    to keep it intact. Other siblings were typically given monetary settlements or other
-    smaller arrangements ("Abfindung").
-  - The **Anerbe** took on responsibility for supporting aging parents and sometimes
-    helping siblings until they could establish themselves elsewhere.
-  
-  In a Kirchenbuch entry, if someone is called an "Anerbe," it likely signals that:
-  - He was the successor to a farmstead or property.
-  - He had a certain social and financial standing in the village.
-  - His status could affect marriage prospects, taxes, and legal responsibilities.
-- **Benner** — cooper (Thode's).
-- **Leibzüchtner**(male)/**Leibzüchtnerin**(female) — Thode’s definition
-  is: "person on life estate". He defines Leibzucht as: "life annuity;
-  pension; life estate".
-
-See this more detailed explantion:
-[What is a Lieftucht/Leibzucht?](https://christofspannhoff.wordpress.com/2015/04/17/was-ist-eine-lieftuchtleibzucht/).
-```
-
 ```{list-table} Marriage entry No. 3.
 :header-rows: 1
 
@@ -122,6 +89,10 @@ See this more detailed explantion:
     Crömer
   - [empty of text]
 ```
+
+**Hinterlassener** Sohn means a surviving son, and the **Anerbe** was the principal heir, who
+inherited the entire farm. A **Leibzüchter** was a person on a life estate. For more on these
+terms, see {ref}`petzen-hinterlassen-anerbe`.
 
 ```{list-table} Marriage entry No. 3.
 :header-rows: 1

@@ -22,6 +22,9 @@ Anna Ilse Margaretha Mönchhofs Pichtsmeiers Evesen.
 Philippina Maria Hofs aus Röcke
 ```
 
+**Ilsabey** is a regional form of Elisabeth, and **Ilse** is a shortened form of Ilsabey. For
+more on these names, see {ref}`petzen-ilsabey`.
+
 Translation
 
 ```{div}
@@ -29,13 +32,6 @@ Translation
 Anna Ilsabey (Elisabeth) Möllers from Peetzen
 Anna Ilse Margaretha Mönchhof, Pichtsmeier [house], Evesen
 Philippina Maria Hofs aus Röcke
-```
-
-```{note}
-- **Ilsabey** is a **regional, phonetic compound form of Elisabeth**
-(Ilsa/Ilse + reduced -beth → -bey / -beÿ).
-- **Ilse** and **Ilsa** are **shortened forms derived from the first element of
-Ilsabey.**
 ```
 
 ## Citation

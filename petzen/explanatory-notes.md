@@ -37,7 +37,7 @@ In 19th-century German church records:
   associated with the father in these records.
 
 (petzen-hinterlassen-anerbe)=
-### Hinterlassen, Anerbe, Benner and Leibzüchtner
+### Hinterlassen, Anerbe, Benner and Leibzüchter
 
 - **hinterlassen** — is a verb meaning: to leave something to somebody, to bequeath something,
   to leave somebody a legacy of something; to leave behind. As an adjective it can mean
@@ -64,7 +64,7 @@ In 19th-century German church records:
   - He had a certain social and financial standing in the village.
   - His status could affect marriage prospects, taxes, and legal responsibilities.
 - **Benner** — cooper (Thode's).
-- **Leibzüchtner**(male)/**Leibzüchtnerin**(female) — Thode’s definition is: "person on life
+- **Leibzüchter**(male)/**Leibzüchterin**(female) — Thode’s definition is: "person on life
   estate". He defines Leibzucht as: "life annuity; pension; life estate".
 
 See this more detailed explanation:

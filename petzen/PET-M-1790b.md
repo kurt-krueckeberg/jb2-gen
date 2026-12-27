@@ -28,12 +28,6 @@ recorded are on pages 4 and 5 on entries 8 and 10:
 :class: image-override
 ```
 
-```{note}
-1. The **†** symbol denotes a death date. The **+1849** above the name of *Philippine Christine Eleonore Tegtmeyern* below
-indicates she died in 1849.
-2. The abbreviation **Jfr** stands for Jungfrau or maiden.
-```
-
 ## Transliteration and Translation
 
 ```{div}
@@ -42,6 +36,8 @@ indicates she died in 1849.
      Berenbush No 1 mit Jfr Anna Catharina Margaretha
      Mohtin aus Berenbush No 7.
 ```
+
+**Jfr** stands for Jungfrau (maiden). See {ref}`petzen-jfr-dagger`.
 
 Translation
 

@@ -35,15 +35,9 @@ On 12 March 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Hein
   - Lutheran
 ```
 
-```{note}
-In 19th-century German church records:
-
-- Individuals were often identified by village and house number associated with the head of household — usually the father.
-- This applied to both deceased and living fathers, and often included professions (like "Leibzüchter") or inheritance status
-(like "Anerbe").
-- Even if the son or daughter still lived at that house, the address is still formally associated with the father in these
-records.
-```
+The bride's house number is given with her father's name, although she may still have
+lived at that house herself. For how church records of this time identified people, see
+{ref}`petzen-house-numbers`.
 
 ```{list-table} Bride Philippine Louise Eleonore Krückeberg’s Father Facts
 :header-rows: 1

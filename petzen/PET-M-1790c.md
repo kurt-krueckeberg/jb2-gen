@@ -57,12 +57,6 @@ Page 5:
 
 The transliteration of the header for page 5 and marriage entries 8, 10 and 13 are below:
 
-```{note}
-1. The + sign denotes a death date. The **+1849** above the name of *Philippine Christine Eleonore Tegtmeyern* below
-indicates she died in 1849.
-2. The abbreviation **Jfr** stands for Jungfrau or maiden.
-```
-
 ## Transliteration
 
 ```{div}
@@ -75,8 +69,12 @@ indicates she died in 1849.
     Tegtmeyern aus Meissen[faded, ambiguous] N:41
 ```
 
+**Jfr** stands for Jungfrau (maiden), and **†** marks a death date: **†1849** above the name of
+*Philippine Christine Eleonore Tegtmeyern* indicates that she died in 1849. See
+{ref}`petzen-jfr-dagger`.
+
 ```{note}
-The † dagger (or cross sign) denotes a death date. The apparent death date of Jobst Heinrich
+The apparent death date of Jobst Heinrich
 is denoted with the preceding gest., meaning **gestorben** (died).
 ```
 

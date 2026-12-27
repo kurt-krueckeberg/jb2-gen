@@ -28,21 +28,15 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 
 ## Transliteration
 
-```{important}
-Thee dates in this record are Julian calendar dates. Schaumburg-Lippe
-adopted the Gregorian calendar in 1700, along with the Protestant Imperial
-Estates of the Holy Roman Empire, when February 18, 1700, was followed my March 1,
-1700—the intervening dates were omitted.
-
-The dates in this record are therefore 10 days earlier than dates in Petzen
-records beginning March 1, 1700.
-```
-
 ```{div}
 :class: doc-text
 Wolter Weilandt zu Petzen, Söhnlein, Hans Hinrig getauft
 den 21 Decemb:, gefattern, Hans [Bradschader?], der Krüs:er, und Johann Däher zu Petzen
 ```
+
+The date in this record is a Julian date, 10 days earlier than our current calendar.
+Schaumburg-Lippe changed calendars in 1700, along with the Protestant Imperial Estates of the
+Holy Roman Empire. For the details, see {ref}`petzen-julian-dates`.
 
 ## Translation
 
