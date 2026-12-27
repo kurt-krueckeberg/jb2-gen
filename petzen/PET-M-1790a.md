@@ -38,10 +38,6 @@ The marriage of Johann Heinrich Kruckeberg is recorded are on page 5 on entry 8:
 :class: image-override
 ```
 
-```{note}
-The abbreviation **Jfr** stands for Jungfrau or maiden.
-```
-
 ## Transliteration and Translation
 
 Transliteration of Page Header
@@ -69,6 +65,8 @@ Transliteration
     aus Berenbusch No 10 mit Jfr[Jungfrau] Anna Catharine Sophia
     Krömern aus Evesen No 19.
 ```
+
+**Jfr** stands for Jungfrau (maiden). See {ref}`petzen-jfr-dagger`.
 
 Translation
 

@@ -59,17 +59,9 @@
   - n. 10 Bärenbusch
 ```
 
-```{note}
-In 19th-century German church records:
-
-- Individuals were often identified by village and house number associated
-with the head of household — usually the father.
-- This applied to both deceased and living fathers, and often included
-professions.
-- Even if the son or daughter still lived at that house, the address (when
-  it immediately follows the father’s name) is still formally associated
-with the father in these records.
-```
+The bride's house number is given immediately after her father's name, although she may still have
+lived at that house herself. For how church records of this time identified people, see
+{ref}`petzen-house-numbers`.
 
 ## Record
 

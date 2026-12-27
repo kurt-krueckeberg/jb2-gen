@@ -6,19 +6,15 @@
 :class: image-override
 ```
 
-```{important}
-The dates are Julian dates. They are therefore 10 days earlier than our
-current calendar. Schaumburg-Lippe adopted the Gregorian calendar in 1700,
-when February 18, 1700, was followed my March 1, 1700, skipping the dates
-of February 19 through February 28.
-```
-
 ## Transliteration
 
 ```{div}
 :class: doc-text
 Hans Weilandt den 20 Martii begraben
 ```
+
+The date in this record is a Julian date, 10 days earlier than our current calendar. For when
+Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
 ## Translation
 ```{div}

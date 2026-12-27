@@ -2,13 +2,6 @@
 
 ## Record
 
-```{note}
-- **Ilsabey** is a **regional, phonetic compound form of Elisabeth**
-  (Ilsa/Ilse + reduced -beth → -bey / -beÿ).
-- **Ilse** and **Ilsa** are **shortened forms derived from the first element of
-  Ilsabey.**
-```
-
 Ilse Marie Werkmeister, geb. Möller, was the mother-in-law of Carl Friedrich
 Gottlieb Krückeberg, who married her daugher, Philippine Eleonore
 Werkmeister, on [13 March 1803](PET-M-1803a.md).
@@ -52,6 +45,9 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - hinterläßt 3 verheÿrathet Töchter
   - 
 ```
+
+**Ilse** is a shortened form of Ilsabey, a regional form of Elisabeth. For more on these names,
+see {ref}`petzen-ilsabey`.
 
 ```{list-table} 26 January 1814 Death and 31 Jnanuary Burial
 :header-rows: 1

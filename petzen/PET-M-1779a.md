@@ -12,18 +12,15 @@ Bornemann from Peezen no. 5 is on {ref}`image 64 <PET-M-1779a>` of the Petzen
 
 ## Transliteration
 
-```{note}
-The phrase **„der von ihm geschwächten“** literally uses *schwächen* (“to weaken”), but in 18th-century church
-records it is a euphemism indicating that the man had **had premarital sexual relations with the woman**. It
-can sometimes imply pregnancy, but the wording itself does **not prove that she was pregnant**.
-```
-
 ```{div}
 :class: doc-text
 6) d 28t Novbr ist Johann Heinrich Weilandt aus Evesen No 21 mit der vom
 ihm geschwächten Anna Catharina Elisabeth Bornemanns aus Peezen No. 5
 copulirt
 ```
+
+**Geschwächten** ("weakened") is a euphemism: the groom had had premarital sexual relations with
+the bride. For more on this phrase, see {ref}`petzen-geschwaecht`.
 
 ## Translation
 

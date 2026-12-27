@@ -34,15 +34,9 @@
   - 
 ```
 
-```{note}
-In 19th-century German church records:
-
-- Individuals were often identified by village and house number associated with the head of household — usually the father.
-- This applied to both deceased and living fathers, and often included professions (like "Leibzüchter") or inheritance status
-(like "Anerbe").
-- Even if the son or daughter still lived at that house, the address is still formally associated with the father in these
-records.
-```
+The house numbers are given with the fathers' names, although the bride and groom may still have
+lived at those houses themselves. For how church records of this time identified people, see
+{ref}`petzen-house-numbers`.
 
 ```{list-table} Nachträge for Groom Friedrich Wilhelm Raulfing
 :header-rows: 1
@@ -102,42 +96,6 @@ Page 49 portion:
 :class: image-override
 ```
 
-```{note}
-- **hinterlassen** — is a verb meaning: to leave something to somebody, to bequesth something, to leave somebody a legacy of
-something; to leave hind. As an adjective is can mean "bereaved" or "survivor (of someone deceased)". **hinterlassener** would
-be the adjective form used for a male survior: ein hinterlassener Sohn (a surviving son).
-- **Anerbe** — is defined in [dict.cc](https://www.dict.cc/?s=Anerbe) as:
-  - principal heir[to a landed estate]
-  - single heir.
-    **Anerbe** comes from **Anerbenrecht**, which is:
-    "inheritance law keeping farms intact (in northern Germany and old Bavaria)." — from Thode’s German-English Genealogical Dictionary
-    Chatgpt explained how **Anerbenrecht** operated in Schaumburg-Lippe:
-    > In 1826, in Schaumburg-Lippe, "Anerbe" had a specific legal and social meaning
-    > rooted in German inheritance practices. Here’s what it meant in your context:
-    >
-    > - Anerbe refers to the designated heir (often the eldest son, but not always) who
-    > inherits the entire farm or family estate.
-    > - This was part of the tradition of Anerbenrecht (hereditary right of
-    > succession), which was common in rural parts of Germany, especially in northern
-    > and central regions like Schaumburg-Lippe.
-    > - Instead of dividing property among all children (which would fragment farms
-    > into uselessly small plots), one heir (the "Anerbe") would inherit the main
-    > estate to keep it intact. Other siblings were typically given monetary
-    > settlements or other smaller arrangements ("Abfindung").
-    > - The Anerbe took on responsibility for supporting aging parents and sometimes
-    > helping siblings until they could establish themselves elsewhere.
-    >
-    > In a Kirchenbuch entry, if someone is called an "Anerbe," it likely signals
-    > that:
-    >
-    > - He was the successor to a farmstead or property.
-    > - He had a certain social and financial standing in the village.
-    > - His status could affect marriage prospects, taxes, and legal responsibilities.
-- **Benner** — Thode’s defines this as: cooper.
-- **Leibzüchtner**(male)/**Leibzüchtnerin**(female) — Thode’s definition is: "person on life estate". He defines Leibzucht as: "life annuity; pension; life estate".
-See this more detailed explantion: [What is a Lieftucht/Leibzucht?](https://christofspannhoff.wordpress.com/2015/04/17/was-ist-eine-lieftuchtleibzucht/).
-```
-
 ```{flat-table} Marriage entry No. 3.
 :header-rows: 1
 :widths: 1 3 3 3 3 2 3 3
@@ -186,6 +144,10 @@ See this more detailed explantion: [What is a Lieftucht/Leibzucht?](https://chri
     Crömer
   - [empty of text]
 ```
+
+**Hinterlassener** Sohn means a surviving son, and the **Anerbe** was the [principal heir](https://www.dict.cc/?s=Anerbe), who
+inherited the entire farm. A **Leibzüchter** was a person on a life estate. For more on these
+terms, see {ref}`petzen-hinterlassen-anerbe`.
 
 ```{flat-table} Marriage entry No. 3.
 :header-rows: 1

@@ -10,18 +10,14 @@ The baptism of Anna Elisabeth Becker is on {ref}`image 56 <PET-B-1677a>` of the 
 
 ## Transliteration
 
-```{important}
-The dates given are Julian dates. They are therefore 10 days earlier than our
-current calendar. Schaumburg-Lippe adopted the Gregorian calendar in 1700,
-when February 18, 1700, was followed my March 1, 1700, skipping the dates
-of February 19 through February 28.
-```
-
 ```{div}
 :class: doc-text
 [?aust] Wilhelm Beckers Tochter zu Evesen Anna Elisabeth getauftt den
 2 Decemb: Gevatter des Kindes Mutters Schwester
 ```
+
+The date in this record is a Julian date, 10 days earlier than our current calendar. For when
+Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
 ## Translation
 
