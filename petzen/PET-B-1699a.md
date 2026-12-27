@@ -29,6 +29,10 @@ Evesen:
 The May 9, 1699, baptism of entry is found on [image 94](PET-B-1699a.md)
 of the Petzen parish *Verzeichnis der Getauften und Konfirmierten, 1641-1784*.
 
+```{figure} images/petzen-band1a-img94.png
+:class: image-override
+```
+
 ## Transliteraion
 
 ```{div}
@@ -42,8 +46,8 @@ des Kindes Mutter Schwester Lisabeth.
 
 ```{div}
 :class: doc-text
-Hans Weilandt’s little daughter of the sand pit area, Anna Elisabeth, was
-baptized on 9 May. The godmother was the child’s mother’s sister, Lisabeth.
+Hans Weilandt, at the sand pit, his little daughter Anna Elisabeth, baptized the 9th of May.
+Godparent: the child's mother's sister, Lisabeth.
 ```
 
 ## Citation

@@ -1,9 +1,8 @@
 # 1745 Henrich Weiland of Berenbusch Marriage
 
-
 ```{important}
-At the time of his marriage the groom is "of Berenbusch". We don't know
-that is where he lived after the marriage.
+At the time of his marriage the groom is "of Berenbusch". We don't know where he lived after
+the marriage.
 ```
 
 ## Family and Other Facts
@@ -27,6 +26,11 @@ that is where he lived after the marriage.
 
 The 14 February 1745 marriage record is found on {ref}`image 44 <1745a>` of the
 "Verzeichnis der Getrauten und Gestorbenen 1641-1784". 
+
+
+```{figure} images/petzen-band1b-img44.jpg
+:class: image-override
+```
 
 ## Transliteration
 
