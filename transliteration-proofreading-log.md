@@ -585,6 +585,8 @@ Image has "Henrich" throughout (father, child, sponsors), "Friederich" and "Nord
 
 Update, 27 December, pull request 15: no longer on the page: "17tj".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1755a.md
 
 **First sponsor reads "Wilhelm Scheve", not "Sch[ere]"** (the v matches the v in Evesen).
@@ -699,6 +701,8 @@ description.
 Update, 27 December, pull request 15: small corrections made on this page.
 
 Update, 27 December, pull request 16: no longer on the page: "pages ??".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### kleinenbremen/KLE-B-1778a.md
 
@@ -854,6 +858,8 @@ is unclear word precedes", "It is might be".
 
 Update, 27 December, pull request 15: no longer on the page: "ommitted", "Janmuary",
 "inifinitive", "meaing", "it is unclear word precedes", "It is might be".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1746b.md
 
@@ -1042,6 +1048,8 @@ section ("Meissen No 4") should follow it, with No 41.** The death year of the g
 "22" with a correction below. "aus Berenbusch" reads "von Berenbusch"; date "12ten Octobr".
 
 Update, 27 December, pull request 16: corrected from the image.
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1791a.md
 
@@ -1254,6 +1262,8 @@ Elisabeth Stedings", and her mother is "geb. Wöbkings", not "Wöbklings". Entry
 Update, 27 December, pull request 15: no longer on the page: "Chrisinte Louise", "Heinrch",
 "Qadsimodogeniti", "Petzenm", "Wohort", "Bermerkungen".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-C-1811b.md
 
 Same heading word: "Fürstl.", and "Kinder" is missing. **The confirmation date 7 April 1811
@@ -1263,6 +1273,8 @@ Mutter", "Childs".
 
 Update, 27 December, pull request 15: no longer on the page: "Quadsimodogeniti", "Wohort",
 "Bermerkungen", "Name of the Father Vaters", "Name of the Mother Mutter", "Childs".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1812a.md
 
@@ -1316,6 +1328,8 @@ am Sonntage Quasimodogeniti 1816 konfirmirten Kinder". Typos: "Quadsimodogeniti"
 
 Update, 27 December, pull request 15: no longer on the page: "Quadsimodogeniti",
 "Quadimodogeniti", "onm".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-M-1816a.md
 
@@ -1546,6 +1560,8 @@ uncertain. "Das Schepers" is "Des Schepers" (genitive: "the shepherd's little da
 
 Update, 27 December, pull request 15: no longer on the page: "Schäfter", "from of", "sheperd".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1703a.md
 
 **The bracketed words are right: "Gevatter des Schepers seine Schwester", the shepherd's
@@ -1631,6 +1647,8 @@ uncertain), not "Waltenraden". "Get." should be "Gev." Typos: "Wilehm", "Transla
 
 Update, 27 December, pull request 15: no longer on the page: "Wilehm", "Translatation".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1732a.md
 
 **"aus der Höckersau" is "auff der Höckersau"** (shepherd at, not from). The child is "Johann
@@ -1666,6 +1684,8 @@ ist gewes[en] Hinrich Van Haren. p." So "dieser" is "dessen", and the child is "
 "Arends". Typo: "followed my".
 
 Update, 27 December, pull request 15: no longer on the page: "followed my".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-M-1812d.md
 
@@ -1822,6 +1842,8 @@ Wedeking, der Mejer zu Selliendorff, sindt alle gefatter worden".** They are sep
 divided by commas. The endings of Hegeman and Hermering, and the place Selliendorff (Sülbeck?
 Seggebruch? not identified), are uncertain.
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-M-1687a.md
 
 **The unread words are "zu Eversen": "Anna Catharina Bormans zu Eversen den 7 Maji
@@ -1896,6 +1918,8 @@ Update, 27 December, pull request 15: no longer on the page: "The baptism of  is
 "what preciesly what".
 
 Update, 27 December, pull request 16: no longer on the page: "Deher".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1711a.md
 
@@ -2290,6 +2314,8 @@ Confirmations).
 
 Update, 27 December, pull request 15: no longer on the page: "Baptism and Confirmed".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-D-1748a.md
 
 **The age is 10 years, not 18: "10 Jahr".** This fits the baptism of Sophia Margareta Weiland
@@ -2574,6 +2600,8 @@ Anna Sophia Maria; the entry has 26 February and Anna Philippina Sophia.** "ehel
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1765b.md
 
 Correct in content; "ehelicher" is "eheleibl." **"Altarman" is a church elder or churchwarden,
@@ -2688,6 +2716,8 @@ image 230; the file is image 232. Typo: "Mararetha" (title and Record).
 Update, 27 December, pull request 15: no longer on the page: "Mararetha".
 
 Update, 27 December, pull request 16: no longer on the page: "Baumeisters".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-M-1770b.md
 
@@ -2813,6 +2843,8 @@ January 1775.** The Record says 2 January; the entry says 16 January. The page a
 than your text shows ("Soph. Phil: Eleon:", "Wilh:", "11t W."). "eheliche" is "eheleibl."
 
 Update, 27 December, pull request 15: small corrections made on this page.
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-M-1776a.md
 
@@ -2946,6 +2978,8 @@ April 22, 1807.** "gest." is a safe reading. An "NB." stands above the marginal 
 
 Update, 27 December, pull request 15: no longer on the page: "MArch".
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1783a.md
 
 "aus" is missing before "Peezen No. 5"; "Christina" is "Christinen". Typos: "getafut",
@@ -2963,6 +2997,8 @@ slip). Typos: "Catharain", "begotton", "SChultze", "Elisbeth".
 
 Update, 27 December, pull request 15: no longer on the page: "Catharain", "begotton",
 "SChultze", "Elisbeth".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1783d.md
 
@@ -3046,6 +3082,8 @@ child's sponsor was Alffmeyer. The twin link goes to PET-B-1789c but should go t
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
+
 ### petzen/PET-B-1789b.md
 
 **The last words are "zu früh", not "zu fünf"; the translation "in a household of five [or: at
@@ -3068,6 +3106,8 @@ link points to the label PET-B-1789a; please check it. Typo: "24zen", "Gavatteri
 translation keeps "d 24th May" and "born Bornemans".
 
 Update, 27 December, pull request 15: no longer on the page: "24zen".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1790b.md
 
@@ -3097,6 +3137,8 @@ Minden: in PET-B-1785a the same clerk writes "Meinsen" with an n.** The note tha
 "copulirt". Typo: "Margarthea".
 
 Update, 27 December, pull request 15: no longer on the page: "Margarthea".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1790a.md
 
@@ -3134,6 +3176,8 @@ an Anna Margaretha from Meißen, there called Harren; she may be this widow (a g
 "Abrecht".
 
 Update, 27 December, pull request 15: no longer on the page: "Sophie Margaretha", "Abrecht".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-M-1804a.md
 
@@ -3195,6 +3239,8 @@ corrected text the bride is the "dritte" (third) legitimate daughter, and the mo
 on PET-B-1784a. Typos: "Phlippine", "21th", "chruch", "The groom father".
 
 Update, 27 December, pull request 15: no longer on the page: "Phlippine", "chruch".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1808a.md
 
@@ -3269,6 +3315,8 @@ Update, 27 December, pull request 15: no longer on the page: "Schneider from n. 
 
 Update, 27 December, pull request 16: no longer on the page: "Jungfrau", "[uncertain]", "der
 Beichentende".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1815a.md
 
@@ -3448,6 +3496,8 @@ Update, 27 December, pull request 15: no longer on the page: "died on 11 Arpil 1
 Correct. Typos: "Gavattern"; "The baptism record Anne Marie" lacks "of".
 
 Update, 27 December, pull request 15: no longer on the page: "The baptism record Anne Marie".
+
+Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
 ### petzen/PET-B-1810a.md
 
