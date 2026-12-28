@@ -10,7 +10,6 @@ FRI files in `frille/`.
 
 | Record | Approved Y/N | Correction |
 |---|---|---|
-| PET-D-1678a |  | "[?ert] Weilandt" → "Woltert Weilandt". |
 | PET-B-1679a |  | "Cuhman [?????]" → "Culeman zu Evessen"; the last sponsor is the miller at Nammen. |
 | PET-M-1687a |  | "[???]" after the bride's name → "zu Eversen", that is Evesen. |
 | FRI-B-1839a |  | sponsor "Heinrich [Röseme]" → "Heinrich Rösener". |
