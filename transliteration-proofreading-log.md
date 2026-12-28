@@ -779,7 +779,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-D-1741b.md
 
-**The entry begins with "It." (*Item*, "likewise"), not transliterated.** "[blind] [??]
+"[blind] [??]
 [gewesen?]" may read "blind v. elend gewest" ("was blind and wretched"; v. = und), uncertain.
 **The sign after "6" is most likely the Reichsthaler sign: "jährl. 6 Rthl. genoßen"** (received
 6 thalers a year). Typo: "Behrnbusch".
