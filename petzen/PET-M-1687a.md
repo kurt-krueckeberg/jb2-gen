@@ -13,7 +13,7 @@ Petzen "Verzeichnis der Getrauten und Gestorbenen 1641-1784".
 
 ```{div}
 :class: doc-text
-Hans Weilandt von Meinsen Anna Catharina Bormans [???] den 7 Mai copuliert
+Hans Weilandt von Meinsen Anna Cathar[ina] Bormans zu Eve[r]sen den 7 Maji [copuliret]
 ```
 
 The date in this record is a Julian date, 10 days earlier than our current calendar. For when
@@ -23,7 +23,7 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
 ```{div}
 :class: doc-text
-Hans Weiland of Meinsen Anna Catharina Bormans [???], married 7 May.
+Hans Weiland of Meinsen Anna Cathar[ina] Bormans at Evesen, [married] 7 May.
 ```
 
 ## Citation

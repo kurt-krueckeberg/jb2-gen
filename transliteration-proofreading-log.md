@@ -1690,14 +1690,6 @@ quotation mark in the translation.
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
-### petzen/PET-M-1687a.md
-
-**The unread words are "zu Eversen": "Anna Catharina Bormans zu Eversen den 7 Maji
-copuliret".** So the bride was from Evesen, and Hans Weiland came from Meinsen. This agrees
-with her burial in 1712 (PET-D-1712a). Typo: "followed my".
-
-Update, 27 December: the typo "followed my" is gone.
-
 ### petzen/PET-D-1688a.md
 
 Correct; the surname is written "Weilandes". The Record section holds no text. Typo: "followed
