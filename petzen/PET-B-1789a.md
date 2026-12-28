@@ -14,7 +14,7 @@
   - Jobst Heinrich Weiland
   - day laborer in Peezen (Petzen)
   - Sophie Dorothee Möller
-  - Johann Friederich Altmeyer, steward on farm no. 2
+  - Johann Friederich Alffmeyer, steward on farm no. 2
 ```
 
 ```{list-table} Other facts
@@ -40,9 +40,9 @@ The baptism of Johann Heinrich Weiland, on 20 February 1789, is on
 :class: doc-text
 6) d. 20ten Febr. ist getauft Johann Heinrich Weiland des Jobst
 Heinrich Weilands Tagelöhners in Peezen mit seiner Ehefrau,
-so er vorhin geschwächt hatte, namens Sophien Dorotheen geb.
-Möllern, ihr gebohrner Sohn. Gevatter war Johann
-Friederich Altmeyer Hofmeister auf dem Hofe [sub?] No. 2
+so er vorhin geschwächt hatte, neml. Sophien Dorotheen geb.
+Möllern, ihm gebohrner Sohn. Gevatter war Johann
+Friederich Alffmeyer Hofmeister auf den Hofe sub No. 2
 ```
 
 **Geschwächt** ("weakened") is a euphemism: the father had had premarital sexual relations with
@@ -55,7 +55,7 @@ his wife. For more on this word, see {ref}`petzen-geschwaecht`.
 6) On 20 February, Johann Heinrich Weiland was baptized, the son born to
 Jobst Heinrich Weiland, a day laborer in Petzen, and his wife Sophie
 Dorothea, geb. Möller, whom he had previously impregnated. The godfather was
-Johann Friedrich Altmeyer, steward on farm no. 2.
+Johann Friedrich Alffmeyer, steward on farm no. 2.
 ```
 
 ## Citation

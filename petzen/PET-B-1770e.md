@@ -21,7 +21,7 @@
 * - Sponsors
 * - wife of young Röbke
 * - the wife of Ahldag, formerly Busche, of Evesen
-* - the wife of village headman Altmeier of Petzen - 
+* - the wife of village headman Alfmeier of Petzen
 ```
 
 ## Record
@@ -41,7 +41,7 @@ d 16t Decembr hat die hl[heilige]. Taufe empfangen des Christian Weilands Einlie
 in Evesen mit seiner Ehefrau Christina geb. Stedingen erzeugtes
 Töchterlein. Sie wurde genant Christina Margaretha von des
 jungen Röbken, des Ahldages ol: Buschen aus Evesen
-und des Bauermeisters Altmeiers aus Peezen
+und des Bauermeisters Alfmeiers aus Peezen
 Ehefrauen.
 ```
 
@@ -52,7 +52,7 @@ Ehefrauen.
 On 16 December, the holy baptism was administered to the little daughter
 born to Christian Weiland, a lodger in Evesen, and his wife Christina, née
 Steding. She was named Christina Margaretha by the wives of young Röbke, of
-Ahldag, formerly Busche, of Evesen, and of the village headman Altmeier of
+Ahldag, formerly Busche, of Evesen, and of the village headman Alfmeier of
 Petzen.
 ```
 

@@ -33,7 +33,7 @@ Petzen *Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785
 19) d 24ten May: ist getauft Christina Maria Weilands
     des Johann Heinrich Weiland aus Evesen No 21
     mit seiner Ehefrau Catherine Elisabeth geb.
-    Bornemans erzeugte Tochter. Gavatterin war Maria
+    Bornemans erzeugte Tochter. Gevatterin war Maria
     Elisabeth Bornemans aus Evesen No. 7
 ```
 

@@ -64,14 +64,15 @@ Sophie Wilhelmine Krückeberg is the 9th Mädchen (girl) listed on page 446.
 :class: image-override
 ```
 
-Transliteration of Entries 8, 9 and 10
+Transliteration of Entries 8 to 11
 
 ```{div}
 :class: doc-text
 
  8. Caroline Ernestine Louise Ahldags. Evesen n. 1
  9. Sophie Wilhelmine Krückebergs. Bärenbusch n. 10
-10. Caroline Christine Jägers. Nordholz n. 5
+10. Sophie Louise Schmidts. Petzen n. 13
+11. Caroline Christine Jägers. Nordholz n. 5
 ```
 
 ## Citation

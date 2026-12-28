@@ -32,7 +32,7 @@ Gestorbenen 1785-1827.
   - Namen der Mutter
   - geb:
   - get:
-  - Namen der Gavattern
+  - Namen der Gevattern
 * - 38,
   - Anne Marie Christine Wilharm
     cop. 2.10.17

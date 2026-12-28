@@ -18,7 +18,7 @@ und Konfirmierten 1641-1784".
 ```{div}
 :class: doc-text
 Das Schepers auf der Höckersau, Töchterlein, Anna
-Elisabeth, getauft den 19 Junÿ, Gevatter [Faust? B??]
+Elisabeth, getauft den 19 Junÿ, Gevatter Jaust Beckers [uncertain]
 ```
 
 ## Translation
@@ -26,7 +26,7 @@ Elisabeth, getauft den 19 Junÿ, Gevatter [Faust? B??]
 ```{div}
 :class: doc-text
 The shepherd at the Höckersau, daughter, Anna
-Elisabeth, baptized on 19 June, baptism sponsor [Faust? B??]
+Elisabeth, baptized on 19 June, baptism sponsor Jost Becker [uncertain]
 ```
 
 ## Citation

@@ -27,8 +27,8 @@ The May 11, 1684, baptism of Johan Tönnis Weiland of Petzen is on
 ```{div}
 :class: doc-text
 Wolter Weilandt zu Petzen, Söhnlein Johan Tönnis getauffet, den 11 Maÿ, Gefattern
-der [Kröger?] zu Petzen [Hegemein Hermending?],
-[Wedeking?], der Mejer zu [Schliendorff?] sind
+der Krüger zu Petzen, Hegeman [uncertain], Hermerding [uncertain],
+Wedeking, der Mejer zu Selliendorff [uncertain], sindt
 alle gefatter worden.
 ```
 
@@ -37,8 +37,8 @@ alle gefatter worden.
 ```{div}
 :class: doc-text
 Wolter Weilandt of Petzen had his little son Johan Tönnis baptized on May
-11. The sponsors were [innkeeper?] of Petzen [Hegemein Hermending?],
-[Wedeking?], and the Meier of [Schliendorff?]; all served as sponsors.
+11. The sponsors were the innkeeper of Petzen, Hegeman [uncertain], Hermerding [uncertain],
+Wedeking, and the Meier of Selliendorff [uncertain]; all served as sponsors.
 ```
 
 
@@ -47,6 +47,6 @@ Wolter Weilandt of Petzen had his little son Johan Tönnis baptized on May
 (PET-B-1684a)=
 
 "Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<<https://www.archion.de/p/d77b0d25e8/>> : 25 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
+with images, *Archion* (<https://www.archion.de/p/d77b0d25e8/> : 25 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften und Konfirmierten 1641-1784, image 67 of 322

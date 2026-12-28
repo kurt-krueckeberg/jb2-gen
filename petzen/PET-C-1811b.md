@@ -31,7 +31,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Transliterations and Translations
 
-```{list-table} 438 Verzeichnis der am Sonntage Quasimodogeniti 1811 in der Kirche zu Petzen Confirmirten aus dem [Leÿß?/Leüß?] Schaumb. Lipp. 439
+```{list-table} 438 Verzeichnis der am Sonntage Quasimodogeniti 1811 in der Kirche zu Petzen Confirmirten Kinder aus dem Fürstl. Schaumb. Lipp. 439
 
 * - **Zahl**
   - **Namen des Kindes**
@@ -54,7 +54,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - 
 ```
 
-```{list-table} 438 List of those confirmed on Sunday Quasimodogeniti 1811 in the Church at Petzen from [Leÿß?/Leüß?] Schaumburg Lippe 439
+```{list-table} 438 List of the children confirmed on Sunday Quasimodogeniti 1811 in the Church at Petzen from Princely Schaumburg Lippe 439
 
 * - **No.**
   - **Name of the Child**

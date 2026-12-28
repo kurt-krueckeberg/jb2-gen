@@ -12,14 +12,14 @@
 * - Ilse Margaretha 
   - late Henrich Vahlsing
   - Mar. 15, 1731
-  - obscured
+  - Evesen
 ```
 
 ```{list-table} Sponsors
 :header-rows: 1
 
 * - Name
-* - Wife of Wilhelm ??
+* - Wife of Wilhelm Waltemaden [uncertain]
 ```
 
 ## Record
@@ -36,8 +36,8 @@ of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 ```{div}
 :class: doc-text
 d. 15t Martÿ ist Seel. Henrich Vahlsings auß
-[uncertain: possibly Evesen, possibly Höckersau?] Töchterl: Ilse Margaretha getaufft. Get.
-Wilhelm Waltenraden Ehefrau
+[E]versen Töchterl: Ilse Margaretha getaufft. Gev.
+Wilhelm Waltemaden [uncertain] Ehefrau
 ```
 
 ## Translation
@@ -45,8 +45,8 @@ Wilhelm Waltenraden Ehefrau
 ```{div}
 :class: doc-text
 On March 15th, Ilse Margaretha, the little daughter of the late Henrich
-Vahlsing of [uncertain place-name], was baptized. The godmother was the
-wife of Wilhelm [uncertain surname].
+Vahlsing of Evesen, was baptized. The godmother was the
+wife of Wilhelm Waltemaden [uncertain].
 ```
 
 ## Citation

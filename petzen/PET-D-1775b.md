@@ -12,7 +12,7 @@ The 16 January 1775 burial of Anna Sophia Eleonore Weiland from Nordholtz is on 
 
 ```{div}
 :class: doc-text
-2) Den 16. Januar ist beerdigt Anna Sophia Philippina Eleonora Weilands, des Johann Heinrich Wilhelm Weilands aus Nordholtz eheliche Tochter. Sie ist an den Schürckgen in der 11. Woche gestorben.
+2) Den 16. Januar ist beerdigt Anna Sophia Philippina Eleonora Weilands, des Johann Heinrich Wilhelm Weilands aus Nordholtz eheleibl. Tochter. Sie ist an den Schürckgen in der 11. Woche gestorben.
 ```
 
 

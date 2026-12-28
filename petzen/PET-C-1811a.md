@@ -55,7 +55,7 @@ Transliteration of page header
 ```{div}
 :class: doc-text
 
-438   Verzeichnis der am Sonntage Quasimodogeniti 1811 in der   Kirche zu Petzen Confirmirten aus dem [Leÿß?/Leüß?] Schaumb. Lipp.   439
+438   Verzeichnis der am Sonntage Quasimodogeniti 1811 in der   Kirche zu Petzen Confirmirten Kinder aus dem Fürstl. Schaumb. Lipp.   439
 ```
 
 Translation of page header
@@ -63,7 +63,7 @@ Translation of page header
 ```{div}
 :class: doc-text
 
-438   List of those confirmed on Sunday Quasimodogeniti 1811 in the        Church at Petzen from [Leÿß?/Leüß?] Schaumburg Lippe   439
+438   List of the children confirmed on Sunday Quasimodogeniti 1811 in the        Church at Petzen from Princely Schaumburg Lippe   439
 ```
 
 ```{list-table} page 438 entries 19 and 20

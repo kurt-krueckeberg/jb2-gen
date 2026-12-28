@@ -13,8 +13,8 @@ und Konfirmierten 1641-1784".
 ## Transliteration
 
 ```{note}
-It is unclear what precisely **"no."** stands for, but it evidently names the
-apprentice as being **"Johann Georg Dahm"**.
+**no.** is short for the Latin *nomine*, "by name". It introduces the name of the
+journeyman, **Johann Georg Dahm**.
 ```
 
 ```{div}
@@ -34,7 +34,7 @@ Minden no. Johann Georg Dahm
 :class: doc-text
 On 3 December, Johann Weyland’s son in Petzen was baptized and named Johann
 Wilhelm. His godparents were Ernst Wilhelm Ahldag, Johann Dehne, Hinrich
-Bormann, and the apothecary’s journeyman from Minden, Johann Georg Dahm.
+Bormann, and the apothecary’s journeyman from Minden, by name Johann Georg Dahm.
 ```
 
 ## Citation
