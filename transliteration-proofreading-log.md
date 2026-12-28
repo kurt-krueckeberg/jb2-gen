@@ -1796,12 +1796,7 @@ Correct. The Record says image 132; the file is named image 131.
 
 ### petzen/PET-B-1714a.md
 
-**The bracketed "[Hans?]" is the verb "hatt": "den 2 Novembr hatt Johann Weÿlandt auß Nammen
-ein Sohn tauffen laßen".** The father is therefore simply Johann Weÿlandt; delete "Hans" from
-the Facts and the translation. The sponsor is written "Brandt". Typos: "tauft laßen",
-"Henirch", "Getaufen".
-
-Update, 27 December, pull request 15: no longer on the page: "Henirch".
+Typo: "Getaufen".
 
 ### petzen/PET-B-1715a.md
 

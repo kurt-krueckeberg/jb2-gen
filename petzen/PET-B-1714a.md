@@ -9,10 +9,10 @@
   - Residence
   - Son
   - Sponsor
-* - [Hans?] Johann Weÿland 
+* - Johann Weÿlandt
   - Nammen
   - Johann Henrich Weÿland 
-  - Johann Brand
+  - Johann Brandt
 ```
 
 ## Record
@@ -28,16 +28,16 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 ## Transliteration
 
 ```{record}
-27  den 2 Novembr [Hans?] Johann Weÿland aus Nammen ein Sohn
-    tauft laßen, welcher von Johann Brand aus Nammen Johann Hen:
-    rich genandt worden. 
+27  den 2 Novembr hatt Johann Weÿlandt auß Nammen ein Sohn
+    tauffen laßen, welcher von Johann Brandt auß Nammen Johann Hen-
+    rich genandt worden.
 ```
 
 ## Translation
 
 ```{record}
-27  On 2{sup}`nd` November The son of  [Hans?]Johann Weÿland from Nammen
-    was baptized, who was named by Johann Brand as Johann Henrich 
+27  On 2 November, Johann Weÿlandt of Nammen had a son baptized, who was
+    named Johann Henrich by Johann Brandt of Nammen.
 ```
 
 ## Citation
