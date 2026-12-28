@@ -1,6 +1,42 @@
 # TODO
 
-## Resuem with <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
+## Resume with <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
+
+The next Pull Request has this changes:
+
+Here are the 27 files, most important first. PET files are in `petzen/`, FRI files in `frille/`. "I read" is my reading and may be wrong, so where you see something else, yours decides.
+
+| File | What's questionable |
+|---|---|
+| PET-B-1738b | The note says no Weiland is the father. I read "Weiland von Evesen so Böd[eker] Cohmeyers tochter hat", which makes him the father. |
+| PET-D-1745a | Boy's name: page has "Henrich Wilhelm", I read "Friderich Wilhelm" (struck out, then rewritten above). |
+| PET-D-1748a | Age: page has 18, I read "10 Jahr". |
+| PET-C-1754b | Bracketed word: page has "Hofmeiers", I read "Kohmeiers". |
+| PET-M-1790d | Place: page has "Meisen", I read "Meißen". The note prefers Meinsen. |
+| PET-M-1802a | Bride's place: page has "Meinsen", I read "Evesen". The "[?]" after Petzen may be "Einlieger". |
+| PET-M-1808a | "[unclear phrases]": I read "später verehel: Wilkening No: 27 in Röcke". The house number may be 21. |
+| FRI-B-1828a | Surname: page has "Bleeke", I read "Blauke" or "Blaake" in all three places. |
+| PET-D-1678a | First name: page has "[?ert]", I read "Woltert". |
+| PET-B-1679a | Several unread words. I read the father as Culeman of Evesen, and the godparents as Tönnis Jäger, Hinrig Vogt and the miller. |
+| PET-M-1687a | Bride's place is unread. I read "zu Eversen". |
+| PET-B-1696a | Mother: page has "Elsbeÿ", I read "Ilsabeÿ". Date: page has 2 February, perhaps 24 or 27. |
+| PET-B-1714a | Father: page has "[Hans?] Johann", I read only "Johann". |
+| PET-D-1734a | Page has "H. Krückeberg". I read "It." (likewise), not "H." |
+| PET-M-1773a | Bride: page has "Ilse Anna Maria Elisabeth". "Ilse" may be "Jfr" (maiden). |
+| PET-M-1790c | Place: page has "Meissen", I read "Meinsen". |
+| PET-B-1793a | Page has "d [1?]ten geb." (first born). I read "d 15t geb." (born on the 15th). |
+| PET-D-1805a | "[geb.] Krückeberg" may be "verehl." (married name). For "Mann" I read "Maurer" (mason). |
+| FRI-B-1839a | Sponsor: page has "[Röseme]", I read "Heinrich Rösener". |
+| PET-B-1680a | Day: page has 21 December, perhaps 25. |
+| PET-B-1713a | Year: 1713 in the title, 1714 in the Record. |
+| PET-B-1765a | Year: probably 1764. PET-B-1764a seems to be the same record. |
+| PET-D-1775b | Burial year: January 1776 is more likely than January 1775. |
+| PET-B-1798a | Month: January in the text, February in the Facts. |
+| PET-D-1747c | The image is cut off before this entry, so it needs a new crop. |
+| PET-C-1768a | Title is Ilse Margaretha, but the text is about Friederich Wilhelm. No image, so check Archion. |
+| PET-C-1779a | Title has "Johann Heinrich Ludowig", text has "Heinrich Ludowig". No image, so check Archion. |
+
+As you go, just tell me the file and what you read, and I can make the changes for you. If you can't tell either, "uncertain" is a finished answer.
 
 ## See remaining-issues.md  and proofreading-issues.md
 
