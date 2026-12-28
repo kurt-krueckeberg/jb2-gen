@@ -116,7 +116,8 @@ Right page:
 
 (BUC-B-1804a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/a0fc0001cc/> : 11 August 2024), path: Nordrhein-Westfalen
-> Landeskirchliches Archiv der Evangelischen Kirche von Westfalen > Kirchenkreis Minden > Buchholz > Taufen 1760-1820, Abendmahl 1839-1878 Band 2
-> image 198 of 316
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/a0fc0001cc/> : 11 August 2024), path: Nordrhein-Westfalen >
+Landeskirchliches Archiv der Evangelischen Kirche von Westfalen > Kirchenkreis Minden >
+Buchholz > Taufen 1760-1820, Abendmahl 1839-1878 Band 2 image 198 of 316
 
