@@ -8,8 +8,6 @@ FRI files in `frille/`.
 
 **These change a person, a family, an age or a place**
 
-- PET-D-1745a: "[Henrich?] Wilhelm" → "Friderich Wilhelm", also in the title and Record. The age
-  is 2 years 16, probably weeks. The day, 28, is blotted.
 - PET-M-1790d: "Meisen" → "Meißen", near Minden. Your note there prefers Meinsen.
 - FRI-B-1828a: "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The
   sponsor's first name is abbreviated "Heinr."

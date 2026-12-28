@@ -1,8 +1,8 @@
-# 1745 Henrich Wilhelm Weiland of Behrenbusch Burial
+# 1745 Friderich Wilhelm Weiland of Behrenbusch Burial
 
 ## Record
 
-The 28 February 1745 burial of Henrich Wilhelm Weiland from Behrenbusch is on {ref}`image 163 <PET-D-1745a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 2[8?] February 1745 burial of Friderich Wilhelm Weiland from Behrenbusch is on {ref}`image 163 <PET-D-1745a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img163-weiland.png
 :class: image-override
@@ -12,8 +12,8 @@ The 28 February 1745 burial of Henrich Wilhelm Weiland from Behrenbusch is on {r
 
 ```{div}
 :class: doc-text
-d 28t Dito Jost Henrich Weiland in Behrenbusch ein Söhnlein [Henrich?] Wilhelm begraben laßen 2
-Jahr 16 [Wochen/Tage?]
+d 2[8?]t dito Jost Heinrich Weiland in Behrenbusch ein Söhnlein Friderich Wilhelm begraben laßen 2
+Jahr 16 [W?]
 ```
 
 
@@ -22,8 +22,8 @@ Jahr 16 [Wochen/Tage?]
 
 ```{div}
 :class: doc-text
-On February 28, the little son of Jost Henrich Weiland of Behrenbusch, Henrich Wilhelm, was
-buried. [age] 2 years 16 [weeks/days?]
+On the 2[8?]th of the same month, Jost Heinrich Weiland of Behrenbusch had a little son, Friderich
+Wilhelm, buried, [age] 2 years, 16 [weeks?].
 ```
 
 ## Citation

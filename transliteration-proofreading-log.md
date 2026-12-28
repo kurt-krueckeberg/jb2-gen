@@ -61,8 +61,7 @@ July. FRI-B-1830a is 9 December. PET-B-1765a is probably 1764, and PET-D-1775b p
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
-**Readings that change a family.** PET-D-1745a is Friderich
-Wilhelm, not Henrich Wilhelm. PET-M-1790d and PET-M-1802a both name brides from Meißen at
+**Readings that change a family.** PET-M-1790d and PET-M-1802a both name brides from Meißen at
 Evesen No. 21, perhaps the same woman. FRI-B-1828a looks like "Blauke" or "Blaake", not
 "Bleeke".
 
@@ -2113,15 +2112,6 @@ was the widow of Bünte of Nammen. This fits the sponsor Johan Henrich Rust in 1
 
 Update, 27 December: this page has been deleted, because PET-M-1745a has the same marriage.
 
-### petzen/PET-D-1745a.md
-
-**The boy is "Friderich Wilhelm", not "Henrich Wilhelm".** The name is struck out at the end of
-the line and written again above it. The age is "2 Jahr 16" and probably a W for Wochen, at the
-edge. The title and Record need the same change. The day is blotted, so 28 is uncertain. Typos:
-"Henirch", "Wilhem".
-
-Update, 27 December, pull request 15: no longer on the page: "Henirch", "Wilhem".
-
 ### petzen/PET-M-1746a.md
 
 No image on the page. The same marriage is on PET-M-1746b. The translation has "Sabine", the
@@ -3099,10 +3089,6 @@ between the Meinsen groom and the Evesen family.
 
 Correct as it stands: it takes the 1735 burial for Margaretha Elisabeth, which PET-B-1729a
 should follow.
-
-### petzen/weiland-family-groups/1731-jobst-henrich.md
-
-The boy buried in 1745 is "Friderich Wilhelm", not a second "Henrich Wilhelm" (PET-D-1745a).
 
 ### petzen/weiland-family-groups/1734-johann-friderich.md
 

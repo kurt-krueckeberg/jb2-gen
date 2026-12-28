@@ -27,8 +27,8 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - bap. 25 Oct 1737; bur. 10 Nov 1741, aged 4
   - [PET-B-1737a](../PET-B-1737a.md), [PET-D-1741c](../PET-D-1741c.md)
 * - Child
-  - Henrich Wilhelm
-  - bur. 28 Feb 1745, aged 2 y 16 w (b. c. Nov 1742)
+  - Friderich Wilhelm
+  - bur. 2[8?] Feb 1745, aged 2 y 16 w (b. c. Nov 1742)
   - [PET-D-1745a](../PET-D-1745a.md)
 * - Child
   - Hans Henrich *(possible)*
@@ -40,7 +40,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 
 - Rudolphina's 1732 sponsorship as 'wife of Jobst Henrich Weÿlandt from Berenbusch' confirms the couple in Berenbusch.
 - The 1737 baptism and 1741 burial say only 'Weiland in Berenbusch'. Jobst Henrich is the only married Weiland known in Berenbusch then; his brother Wilhelm (b. 1715) was unmarried as far as the folder shows. The godfather was 'his brother'.
-- The second Henrich Wilhelm (bur. 1745) is named as Jost Henrich's son; his baptism (c. Nov 1742) is not in the folder.
+- Friderich Wilhelm (bur. 1745) is named as Jost Heinrich's son; his baptism (c. Nov 1742) is not in the folder.
 - The 1745 confirmation (an unnamed male of Behrenbusch) fits Jobst Heinrich Jr. at age 13. The 1748 confirmation of Hans Henrich of Berenbusch implies a son born c. 1734–35 whose baptism is missing.
 
 [All prospective Weiland families](index.md)
