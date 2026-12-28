@@ -1,104 +1,67 @@
 # Remaining issues
 
-28 December 2026, after pull requests 18, 19 and 20. Everything here depends on your reading of the handwriting, or on a check in Archion. What was clear in the images (wrong dates, text of another record, single names, villages and house numbers) has been corrected and is no longer listed.
+28 December 2026. "Now" is what the page has; the arrow leads to Claude's reading, which may be
+wrong. Your reading decides, and "[uncertain]" is a finished answer. PET files are in `petzen/`,
+FRI files in `frille/`.
 
-Part 1 explains 11 pages. Part 2 lists shorter points on other pages.
+## 1. Suggested readings to review
 
-The readings are Claude's and may be wrong. Where the handwriting is unclear, your own reading decides, and "[uncertain]" is a finished answer. "Image has X" means that X is what is written in the record. **Bold** marks the main problem on the page.
+**These change a person, a family, an age or a place**
 
-# Part 1: the 11 pages
+- PET-D-1748a: age "18 Jahr" → "10 Jahr". This fits the baptism of 1738 (PET-B-1738b).
+- PET-C-1754b: "(Hofmeiers)", son of the estate steward → "Kohmeiers", the farm or the mother's
+  family. Probably a son of the couple in PET-M-1734a.
+- PET-D-1745a: "[Henrich?] Wilhelm" → "Friderich Wilhelm", also in the title and Record. The age
+  is 2 years 16, probably weeks. The day, 28, is blotted.
+- PET-M-1790d: "Meisen" → "Meißen", near Minden. Your note there prefers Meinsen.
+- FRI-B-1828a: "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The
+  sponsor's first name is abbreviated "Heinr."
+- PET-M-1790c: "Meissen[faded, ambiguous]" → "Meinsen", as in your Facts table.
+- PET-B-1793a: "d [1?]ten geb.", first-born daughter → "d 15t geb.", born on the 15th.
+- PET-D-1734a: "H. Krückeberg" → "Krückeberg". The sign before the name is "It.", likewise.
+- PET-B-1714a: "[Hans?] Johann Weÿlandt" → "Johann Weÿlandt". The first word is "hatt", had.
+- PET-D-1678a: "[?ert] Weilandt" → "Woltert Weilandt".
+- PET-B-1679a: "Cuhman [?????]" → "Culeman zu Evessen"; the last sponsor is the miller at Nammen.
+- PET-M-1687a: "[???]" after the bride's name → "zu Eversen", that is Evesen.
+- FRI-B-1839a: sponsor "Heinrich [Röseme]" → "Heinrich Rösener".
+- PET-B-1696a: mother "Anna [Elsbeÿ]" → "Ilsabeÿ".
+- PET-M-1811a: the bride "might have been pregnant" → the entry says only "geschwächt", that they
+  had had relations before.
 
-## Badly cropped image
+**Claude is unsure of these**
 
-### petzen/PET-D-1747c.md
+- PET-M-1773a: "Ilse Anna Maria Elisabeth" → "Jfr (maiden) Anna Maria Elisabeth"?
+- PET-D-1805a: "[geb.] Krückeberg" → "verehl.", her married name? Also "[Mann]" → "Maurer", mason.
+- PET-B-1696a: 2 February → 24 or 27 February?
+- PET-B-1680a: 21 December → 25 December?
 
-**The image ends before this entry, so the transliteration could not be checked.** It is the same crop as in PET-D-1747b; it needs to extend further down.
+**Small additions**
 
-## Text from another record
+- PET-M-1808a: add a link to PET-B-1784a, an earlier child of the couple. Add a note that the
+  clerk first wrote another bride's details (Anna Marie Bahe) and struck them out.
 
-### petzen/PET-C-1768a.md
+## 2. To check in Archion
 
-No image on the page. **The title and Record are about Ilse Margaretha Weilands, but the transliteration and translation read "Friederich Wilhelm Weiland aus Berenbusch", apparently copied from another page.** The access date lacks its year.
+- PET-D-1747c: the image ends before this entry. A longer cutting is needed.
+- PET-C-1768a: the title names Ilse Margaretha, the text Friederich Wilhelm. There is no image, and
+  the access date has no year.
+- PET-C-1779a: the title has Johann Heinrich Ludowig, the text Heinrich Ludowig. There is no image.
+- PET-B-1765a: 1765, or rather 1764? PET-B-1764a has the same record under 1764, so one of the two
+  pages can go.
+- PET-D-1775b: January 1775, or rather January 1776? The parents married in April 1774. The entry
+  also abbreviates more than the text shows.
+- PET-B-1798a: January in the text, February in the Facts. See page 135.
+- PET-B-1713a: 1713 in the title, 1714 in the Record.
+- Image number, text or file name: PET-D-1712a (132 or 131), PET-D-1764a (188 or 189), PET-D-1767a
+  (192 or 194), PET-C-1755a (313 or 310).
 
-## Dates and names still to check
+## 3. Open questions
 
-### petzen/PET-B-1765a.md
+- PET-M-1802a: is the bride the widow of Johann Heinrich Weiland of Evesen No. 21 (PET-M-1790d)?
+  Both brides are an Anna Margaretha from Meißen, but one is born Vogt, the other is called Harren.
+- PET-M-1808a: is Wilkening's house in Röcke No. 27 or No. 21? It is clearly 21 in PET-M-1812c.
 
-**The year is probably 1764, not 1765.** The entry is on image 208, the same image as the baptism of 22 January 1764 (PET-B-1764b), while February 1765 is on image 210 (PET-B-1765b). PET-B-1764a has the same record under 1764, so only one of the two pages is needed. Please check the year at the top of the page.
+## 4. Missing files
 
-### petzen/PET-D-1775b.md
-
-**The burial year needs checking: the parents married on 24 April 1774 and the entry is on image 216, after the burial of February 1775 on image 214, so January 1776 is more likely than January 1775.** The page abbreviates more than your text shows ("Soph. Phil: Eleon:", "Wilh:", "11t W.").
-
-## Readings that affect a family
-
-### petzen/PET-D-1748a.md
-
-**The age is 10 years, not 18: "10 Jahr".** This fits the baptism of Sophia Margareta Weiland on 27 May 1738 (PET-B-1738b) and confirms that Johann Friederich Weiland was that child's father.
-
-### petzen/PET-C-1754b.md
-
-**The word in brackets is "Kohmeiers", not "Hofmeiers".** It is the name of the farm or of the mother's family (Cohmeyer), so "son of the estate steward" is wrong. He is probably a son of Johann Friderich Weiland and Anna Maria Elisabeth Cohmeiers (PET-M-1734a).
-
-### petzen/PET-D-1745a.md
-
-**The boy is "Friderich Wilhelm", not "Henrich Wilhelm".** The name is struck out at the end of the line and written again above it. The age is "2 Jahr 16" and probably a W for Wochen, at the edge. The title and Record need the same change. The day is blotted, so 28 is uncertain.
-
-### petzen/PET-M-1808a.md
-
-**Philippine's later house number in Röcke looks like 27 here, but it is clearly 21 in her own marriage (PET-M-1812c). The page now has "27 [uncertain, possibly 21]".** The clerk first wrote another bride's details (Anna Marie Bahe, 29 years old, daughter of Carl Wilhelm Bahe) by mistake, struck them out and wrote the right ones above; the page does not say so. A first illegitimate child of the same couple is on PET-B-1784a.
-
-### petzen/PET-M-1790d.md
-
-**The place is written "Meißen" with a clear ß, not "Meisen". That speaks for Meißen near Minden: in PET-B-1785a the same clerk writes "Meinsen" with an n.** The note that calls Meinsen "more likely" should be reconsidered.
-
-### petzen/PET-M-1802a.md
-
-**Is the bride the widow of Johann Heinrich Weiland of Evesen No. 21?** His bride in 1790 (PET-M-1790d) was also an Anna Margaretha from Meißen, there called Harren; here the widow Weyland of Evesen No. 21 is born Vogt, from Meißen. That she is the same woman is a guess.
-
-### frille/FRI-B-1828a.md
-
-**The surname looks like "Blauke" or "Blaake" in all three places (child, father, sponsor), not "Bleeke".** Compare the 1826 and 1830 entries, where "Bleeke" is clear. Suggest transliterating as written and adding a note. Sponsor's name is abbreviated "Heinr."
-
-# Part 2: shorter points on other pages
-
-A question mark in the last column means that Claude is unsure.
-
-### A family or a person changes
-
-| Page | Now on the page | Suggested |
-|---|---|---|
-| PET-M-1790c | Meissen[faded, ambiguous] | Meinsen (the Facts table already has it) |
-| PET-B-1793a | "d [1?]ten geb.", translated "[1?]st born daughter" | "d 15t geb.", born on the 15th |
-| PET-D-1734a | H. Krückeberg | Krückeberg only ("It." = likewise) |
-| PET-B-1714a | [Hans?] Johann Weÿlandt | Johann Weÿlandt ("hatt" = had) |
-| PET-D-1678a | [?ert] Weilandt | Woltert Weilandt |
-| PET-B-1679a | several unread words | father Culeman of Evesen; godparents Tönnis Jäger, Hinrig Vogt and the miller, all as read in the log |
-| PET-M-1687a | place of the bride unread | "zu Eversen" (Evesen) |
-| PET-M-1773a | Ilse Anna Maria Elisabeth | Jfr (maiden) Anna Maria Elisabeth ? |
-| PET-D-1805a | [geb.] Krückeberg; "Mann" | "verehl." (married name) ?; "Maurer" (mason) |
-| FRI-B-1839a | sponsor [Röseme] | Heinrich Rösener |
-| PET-B-1696a | mother Elsbeÿ Notmeÿer | Ilsabeÿ |
-
-### The title and the text do not name the same person
-
-| Page | Now on the page | Suggested |
-|---|---|---|
-| PET-C-1779a | title Johann Heinrich Ludowig, text Heinrich Ludowig; no image | check in Archion |
-
-### A date changes
-
-| Page | Now on the page | Suggested |
-|---|---|---|
-| PET-B-1798a | January in the text, February in the Facts | check the month on page 135 |
-| PET-B-1713a | 1713 in the title, 1714 in the Record | check the year on the page |
-| PET-B-1696a | 2 February | 24 or 27 February ? |
-| PET-B-1680a | 21 December | 25 December ? |
-
-### Small points
-
-PET-M-1811a says that the bride "might have been pregnant". The entry says only "geschwächt" (they had had relations before).
-
-The image number in the text and in the file name differ on PET-D-1712a (132 and 131), PET-D-1764a (188 and 189), PET-D-1767a (192 and 194) and PET-C-1755a (313 and 310). Look at Archion to see which is right.
-
-Two files that pages point to are not in the repository: the image vol2-page17.jpg (german-evangelical-lutheran-and-reformed-church/index.md) and the pedigree PDF (petzen/prospective-pedigree.md).
+- `vol2-page17.jpg`, for german-evangelical-lutheran-and-reformed-church/index.md
+- The pedigree PDF, for petzen/prospective-pedigree.md
