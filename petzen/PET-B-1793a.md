@@ -66,7 +66,7 @@ geb. Krömern erzeugten und d [1?]ten geb. Tochter.
 
 [the record continues at the top of page 114]
 
-getauft. Gevattern sind [gemeinsam?]
+getauft. Gevattern sind gewesen 
 1) Christina Margaretha Krückebergs aus Ber:
 2) Sophie Margaretha Nergen aus Meinsen
 3) Catharina Margaretha Rinne aus Evesen
@@ -84,7 +84,7 @@ geb. Krömer and the [1?]st born daughter.
 
 [entry continues at the top of page 114]
 
-Female sponsors are [together?]
+Female sponsors were
 1) Christina Margaretha Krückeberg from Ber[enbusch]:
 2) Sophie Margaretha Nerge from Meinsen
 3) Catharina Margaretha Rinne aus Evesen
