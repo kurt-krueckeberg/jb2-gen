@@ -1,11 +1,5 @@
 # 1738 Sophia Margareta Weiland of Evesen? Baptized
 
-```{important}
-This does not appear to be a child fathered by a Weiland, rather a Weiland
-daughter living in a Weiland household, who had a daughter whose father is
-not given.
-```
-
 ## Family Relationship and Other Facts
 
 ```{list-table} 
@@ -39,18 +33,18 @@ infant name immediately follows *tauffen laßen*.
 
 ```{div}
 :class: doc-text
-d 27t Maÿ Weiland von Evesen [???] [Cohmeÿers] Tochter hat tauffen laßen ein
-Töchter[lein] Sophia Margareta Gevatter [Streckmensch] aus Evesen v. Ahldag
-Fr. von [N.H] Amtsdieners Fr.
+d 27t Maÿ Weiland von Evesen [so?] [one or two words illegible] Cohmeÿers Tochter hat tauffen
+laßen ein Töchter[lein] Sophia Margareta Gevatter Struckmansche aus [Evesen?] v. Ahldagsche von
+[N.H.?] Amtsdieners Fr.
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-May 27 — Weiland of Evesen [???] [[Cohmeÿers] daughter [has?]
-had [a daughter?] baptized, Sophia Margareta. Sponsor(s): [Streckmensche] of
-Evesen, Mrs. Ahldag of [N.H (Nordholtz)], administrative officer's wife.
+May 27: Weiland of Evesen, [who?] has [one or two words illegible] Cohmeÿer's daughter [as his
+wife], had a little daughter baptized, Sophia Margareta. Sponsors: Mrs. Struckman of [Evesen?]
+and Mrs. Ahldag of [Nordholz?], the bailiff's wife.
 ```
 
 ## Citation
