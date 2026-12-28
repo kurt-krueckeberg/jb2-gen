@@ -4,13 +4,13 @@
 
 **These change a person, a family, an age or a place**
 
-| Record | Approved Y/N | Correction |
+| Record | Correction |
 |---|---|---|
-| FRI-B-1839a |  | sponsor "Heinrich [Röseme]" → "Heinrich Rösener". |
-| PET-B-1696a |  | mother "Anna [Elsbeÿ]" → "Ilsabeÿ". |
-| PET-M-1811a |  | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
-| PET-M-1784a |  | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
-| PET-M-1763a |  | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
+| FRI-B-1839a | sponsor "Heinrich [Röseme]" → "Heinrich Rösener". |
+| PET-B-1696a | mother "Anna [Elsbeÿ]" → "Ilsabeÿ". |
+| PET-M-1811a | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
+| PET-M-1784a | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
+| PET-M-1763a | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
 
 **Claude is unsure of these**
 
