@@ -1,6 +1,6 @@
 # TODO
 
-## Resume with <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
+## Resuming with Review of <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
 
 The next Pull Request has this changes:
 
