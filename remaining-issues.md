@@ -8,19 +8,21 @@ FRI files in `frille/`.
 
 **These change a person, a family, an age or a place**
 
-- FRI-B-1828a: "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The
-  sponsor's first name is abbreviated "Heinr."
-- PET-M-1790c: "Meissen[faded, ambiguous]" → "Meinsen", as in your Facts table.
-- PET-B-1793a: "d [1?]ten geb.", first-born daughter → "d 15t geb.", born on the 15th.
-- PET-D-1734a: "H. Krückeberg" → "Krückeberg". The sign before the name is "It.", likewise.
-- PET-B-1714a: "[Hans?] Johann Weÿlandt" → "Johann Weÿlandt". The first word is "hatt", had.
-- PET-D-1678a: "[?ert] Weilandt" → "Woltert Weilandt".
-- PET-B-1679a: "Cuhman [?????]" → "Culeman zu Evessen"; the last sponsor is the miller at Nammen.
-- PET-M-1687a: "[???]" after the bride's name → "zu Eversen", that is Evesen.
-- FRI-B-1839a: sponsor "Heinrich [Röseme]" → "Heinrich Rösener".
-- PET-B-1696a: mother "Anna [Elsbeÿ]" → "Ilsabeÿ".
-- PET-M-1811a: the bride "might have been pregnant" → the entry says only "geschwächt", that they
-  had had relations before.
+| Record | Approved Y/N | Correction |
+|---|---|---|
+| FRI-B-1828a |  | "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The sponsor's first name is abbreviated "Heinr." |
+| PET-M-1790c |  | "Meissen[faded, ambiguous]" → "Meinsen", as in your Facts table. |
+| PET-B-1793a |  | "d [1?]ten geb.", first-born daughter → "d 15t geb.", born on the 15th. |
+| PET-D-1734a |  | "H. Krückeberg" → "Krückeberg". The sign before the name is "It.", likewise. |
+| PET-B-1714a |  | "[Hans?] Johann Weÿlandt" → "Johann Weÿlandt". The first word is "hatt", had. |
+| PET-D-1678a |  | "[?ert] Weilandt" → "Woltert Weilandt". |
+| PET-B-1679a |  | "Cuhman [?????]" → "Culeman zu Evessen"; the last sponsor is the miller at Nammen. |
+| PET-M-1687a |  | "[???]" after the bride's name → "zu Eversen", that is Evesen. |
+| FRI-B-1839a |  | sponsor "Heinrich [Röseme]" → "Heinrich Rösener". |
+| PET-B-1696a |  | mother "Anna [Elsbeÿ]" → "Ilsabeÿ". |
+| PET-M-1811a |  | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
+| PET-M-1784a |  | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
+| PET-M-1763a |  | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
 
 **Claude is unsure of these**
 
