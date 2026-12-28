@@ -31,8 +31,8 @@ the *Verzeichnis der Getrauten und Gestorbenen, 1641-1784*.
 
 ```{div}
 :class: doc-text
-d 7t Junii Jobst Henrich Weiland aus Berenbusch mit Anna Ilse Margarethe
-Mönchhofs von Jägerstatte zu Evesen copuliert
+d 7t Junii Jobst Henrich Weiland aus Bernbusch mit Anna Ilsa Margaretha
+Mönchhofs von Jägers Stette zu Evesen copulirt
 ```
 
 ## Translation

@@ -105,6 +105,4 @@ PET-M-1811a says that the bride "might have been pregnant". The entry says only 
 
 The image number in the text and in the file name differ on PET-D-1712a (132 and 131), PET-D-1764a (188 and 189), PET-D-1767a (192 and 194) and PET-C-1755a (313 and 310). Look at Archion to see which is right.
 
-The same record stands on two pages. Suggested: keep PET-M-1753b (delete 1753c), PET-D-1761a (delete 1761c) and PET-B-1730a (delete 1730b). PET-D-1814a and PET-D-1814a-link are the same page shown in two menus, Werkmeister and Möller, so both can stay.
-
 Two files that pages point to are not in the repository: the image vol2-page17.jpg (german-evangelical-lutheran-and-reformed-church/index.md) and the pedigree PDF (petzen/prospective-pedigree.md).

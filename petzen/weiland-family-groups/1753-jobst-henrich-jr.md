@@ -17,7 +17,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Mother
   - Anna Ilse Margaretha Mönchhof of Jäger's place, Evesen
   - m. 7 Jun 1753
-  - [PET-M-1753b](../PET-M-1753b.md), [PET-M-1753c](../PET-M-1753c.md)
+  - [PET-M-1753b](../PET-M-1753b.md)
 * - Child
   - Anna Ilse Margaret
   - bap. 10 Nov 1754; conf. 1768

@@ -13,7 +13,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Father
   - Jobst Henrich Weiland of Berenbusch
   - bap. 27 Oct 1702; conf. 1716; bur. 14 Oct 1761, aged 59
-  - [PET-B-1702a](../PET-B-1702a.md), [PET-C-1716b](../PET-C-1716b.md), [PET-D-1761a](../PET-D-1761a.md), [PET-D-1761c](../PET-D-1761c.md)
+  - [PET-B-1702a](../PET-B-1702a.md), [PET-C-1716b](../PET-C-1716b.md), [PET-D-1761a](../PET-D-1761a.md)
 * - Mother
   - Rudolphina Mönckhof of Evesen
   - m. 13 Sep 1731
@@ -21,7 +21,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Child
   - Jobst Heinrich → [1753 family](1753-jobst-henrich-jr.md)
   - bap. 7 May 1732; conf. 1745?; m. 7 Jun 1753
-  - [PET-B-1732b](../PET-B-1732b.md), [PET-C-1745a](../PET-C-1745a.md), [PET-M-1753b](../PET-M-1753b.md), [PET-M-1753c](../PET-M-1753c.md)
+  - [PET-B-1732b](../PET-B-1732b.md), [PET-C-1745a](../PET-C-1745a.md), [PET-M-1753b](../PET-M-1753b.md)
 * - Child
   - Henrich Wilhelm
   - bap. 25 Oct 1737; bur. 10 Nov 1741, aged 4
