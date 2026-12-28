@@ -10,7 +10,6 @@ FRI files in `frille/`.
 
 | Record | Approved Y/N | Correction |
 |---|---|---|
-| PET-D-1734a |  | "H. Krückeberg" → "Krückeberg". The sign before the name is "It.", likewise. |
 | PET-B-1714a |  | "[Hans?] Johann Weÿlandt" → "Johann Weÿlandt". The first word is "hatt", had. |
 | PET-D-1678a |  | "[?ert] Weilandt" → "Woltert Weilandt". |
 | PET-B-1679a |  | "Cuhman [?????]" → "Culeman zu Evessen"; the last sponsor is the miller at Nammen. |

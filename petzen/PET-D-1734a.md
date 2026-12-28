@@ -2,14 +2,14 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Burial of Unnamed Daughter of H. Krückeberg
+```{list-table} Burial of Unnamed Daughter of Krückeberg
 :header-rows: 1
 
 * - Burial Date
   - Father
   - Residence
 * - 14 Feb. 1734
-  - H. Krückeberg
+  - Krückeberg
   - Behrenbusch
 ```
 
@@ -43,8 +43,8 @@ for an unnamed Krückeberg.
 :class: doc-text
 d 14t: Wilhelm Rödemeister ein Töchterlein
 von Rocke begrab[en] laß\
-[H?] Krückeberg von Behrenbusch ein Töchterlein begrab laß\
-[H?] Sieckmanns von Namen Töchterlein
+It. Krückeberg von Behrenbusch ein Töchterlein begrab laß\
+It. Sieckmanns von Namen Töchterlein
 ```
 
 ## Translation
@@ -54,9 +54,9 @@ von Rocke begrab[en] laß\
 On the 14th:
 Wilhelm Rödemeister from Rocke had a little daughter buried.
 
-[Same day]: H. Krückeberg from Berenbusch had a little daughter buried.
+Likewise: Krückeberg from Berenbusch had a little daughter buried.
 
-[Same day]: H. Sickmann from Nammen had a little daughter buried.
+Likewise: Sickmann from Nammen had a little daughter buried.
 ```
 
 ## Citation

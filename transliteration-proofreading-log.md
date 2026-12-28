@@ -750,13 +750,7 @@ Berenbusch".
 
 ### petzen/PET-D-1734a.md
 
-**"[H?]" before Krückeberg and before Sieckmanns is most likely "It." (*Item*, "likewise"), not
-an initial H.** So the father is only "Krückeberg", and the table, title text and translation
-should drop "H.". The sign differs from the capital H and looks like the "It" sign in the 1741
-burial entries. "begrab laß" reads "begrab[en] laß[en]". Typos: "Unamed", "Konfimierten",
-"Ruldolphine".
-
-Update, 27 December, pull request 15: no longer on the page: "Unamed", "Ruldolphine".
+"begrab laß" reads "begrab[en] laß[en]". Typo: "Konfimierten".
 
 ### petzen/PET-B-1736a.md
 
