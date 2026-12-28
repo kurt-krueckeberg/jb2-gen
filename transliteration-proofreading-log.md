@@ -1,5 +1,8 @@
 # Transliteration proofreading log
 
+**Background detail only. You do not need to work through this file: everything still to be done
+is in remaining-issues.md.**
+
 25 December 2026. No Markdown file was changed at that time. Updated 27 December 2026: a line
 that begins "Update, 27 December" under a page says what has been fixed there since. Updated 28
 December 2026: the points settled in pull requests 18, 19 and 20 have been taken out.
