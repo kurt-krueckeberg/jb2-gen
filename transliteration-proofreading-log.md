@@ -750,13 +750,7 @@ Berenbusch".
 
 ### petzen/PET-D-1734a.md
 
-**"[H?]" before Krückeberg and before Sieckmanns is most likely "It." (*Item*, "likewise"), not
-an initial H.** So the father is only "Krückeberg", and the table, title text and translation
-should drop "H.". The sign differs from the capital H and looks like the "It" sign in the 1741
-burial entries. "begrab laß" reads "begrab[en] laß[en]". Typos: "Unamed", "Konfimierten",
-"Ruldolphine".
-
-Update, 27 December, pull request 15: no longer on the page: "Unamed", "Ruldolphine".
+"begrab laß" reads "begrab[en] laß[en]". Typo: "Konfimierten".
 
 ### petzen/PET-B-1736a.md
 
@@ -785,7 +779,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-D-1741b.md
 
-**The entry begins with "It." (*Item*, "likewise"), not transliterated.** "[blind] [??]
+"[blind] [??]
 [gewesen?]" may read "blind v. elend gewest" ("was blind and wretched"; v. = und), uncertain.
 **The sign after "6" is most likely the Reichsthaler sign: "jährl. 6 Rthl. genoßen"** (received
 6 thalers a year). Typo: "Behrnbusch".
@@ -1802,12 +1796,7 @@ Correct. The Record says image 132; the file is named image 131.
 
 ### petzen/PET-B-1714a.md
 
-**The bracketed "[Hans?]" is the verb "hatt": "den 2 Novembr hatt Johann Weÿlandt auß Nammen
-ein Sohn tauffen laßen".** The father is therefore simply Johann Weÿlandt; delete "Hans" from
-the Facts and the translation. The sponsor is written "Brandt". Typos: "tauft laßen",
-"Henirch", "Getaufen".
-
-Update, 27 December, pull request 15: no longer on the page: "Henirch".
+Typo: "Getaufen".
 
 ### petzen/PET-B-1715a.md
 
