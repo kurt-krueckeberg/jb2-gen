@@ -27,18 +27,17 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 
 ## Transliteration
 
-```{div}
-:class: doc-text
-27 den 2 Novembr [Hans?] Johann Weÿland aus Nammen ein Sohn tauft laßen,
-welcher von Johann Brand aus Nammen Johann Henrich genandt worden. 
+```{record}
+27  den 2 Novembr [Hans?] Johann Weÿland aus Nammen ein Sohn
+    tauft laßen, welcher von Johann Brand aus Nammen Johann Hen:
+    rich genandt worden. 
 ```
 
 ## Translation
 
-```{div}
-:class: doc-text
-27 On 2{sup}`nd` November The son of  [Hans?]Johann Weÿland from Nammen
-was baptized, who was named by Johann Brand as Johann Henrich 
+```{record}
+27  On 2{sup}`nd` November The son of  [Hans?]Johann Weÿland from Nammen
+    was baptized, who was named by Johann Brand as Johann Henrich 
 ```
 
 ## Citation
