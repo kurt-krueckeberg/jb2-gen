@@ -122,14 +122,6 @@ relations before marriage.
 The whole phrase therefore means "a young unmarried man with a woman pregnant before marriage".
 The groom was very probably the father, though the record does not say so.
 
-### TODO: Add links to the section above to these files
-
-The explanation above should have link to this page/section in these files:
-
-- fri-b-1760a
-- fri-b-1794a
-- fri-b-1797a
-
 ## Abbreviations Found in the Text of the Records
 
 (abbreviations-in-birth-records)=
