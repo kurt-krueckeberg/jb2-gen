@@ -21,7 +21,8 @@
   - Householder
   - Third legitimate son
   - Johann Heinrich Ludwig Weiland
-  - Deceased; lodger
+  - Deceased;\
+    Einlieger (lodger)
   - Evesen, No. 21
 ```
 
