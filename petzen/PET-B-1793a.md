@@ -108,4 +108,4 @@ Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
-1785-1827 > Image 59 of 357
+1785-1827 > Image 60 of 357
