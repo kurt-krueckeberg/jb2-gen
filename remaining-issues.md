@@ -1,12 +1,12 @@
 # Remaining issues
 
-27 December 2026, late evening, after the pull request "Repair links, spelling and sponsors". Everything here depends on your reading of the handwriting, or on a check in Archion. What was clear in the images (wrong dates, text of another record, single names, villages and house numbers) has been corrected and is no longer listed.
+28 December 2026, after pull requests 18, 19 and 20. Everything here depends on your reading of the handwriting, or on a check in Archion. What was clear in the images (wrong dates, text of another record, single names, villages and house numbers) has been corrected and is no longer listed.
 
-Part 1 explains 12 pages. Part 2 lists shorter points on other pages.
+Part 1 explains 11 pages. Part 2 lists shorter points on other pages.
 
 The readings are Claude's and may be wrong. Where the handwriting is unclear, your own reading decides, and "[uncertain]" is a finished answer. "Image has X" means that X is what is written in the record. **Bold** marks the main problem on the page.
 
-# Part 1: the 12 pages
+# Part 1: the 11 pages
 
 ## Badly cropped image
 
@@ -31,10 +31,6 @@ No image on the page. **The title and Record are about Ilse Margaretha Weilands,
 **The burial year needs checking: the parents married on 24 April 1774 and the entry is on image 216, after the burial of February 1775 on image 214, so January 1776 is more likely than January 1775.** The page abbreviates more than your text shows ("Soph. Phil: Eleon:", "Wilh:", "11t W.").
 
 ## Readings that affect a family
-
-### petzen/PET-B-1738b.md
-
-**The note that no Weiland is the father should be withdrawn. The entry reads: "d 27t Maÿ Weiland von Evesen so Böd[eker] Cohmeyers tochter hat tauffen laßen ein Töchter[lein]".** "So Cohmeyers tochter hat" means "who has Cohmeyer's daughter (as wife)". This matches the marriage of Johann Friderich Weiland and Anna Maria Elisabeth Cohmeiers of Evesen on 7 October 1734 (PET-M-1734a). The blotted word before Cohmeyers is probably "Bödeckers" (cooper), which would also explain the "Bodeckers daselbst Schwiegersohn" of 1741 (PET-B-1741b). The first sponsor is "Struckmansche" (Mrs. Struckmann), not "[Streckmensch]". "Ahldag Fr." is "Ahldagsche von N.H. Amtsdieners Fr.". The Facts table is empty.
 
 ### petzen/PET-D-1748a.md
 
