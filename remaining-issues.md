@@ -6,7 +6,6 @@
 
 | Record | Approved Y/N | Correction |
 |---|---|---|
-| PET-M-1687a |  | "[???]" after the bride's name → "zu Eversen", that is Evesen. |
 | FRI-B-1839a |  | sponsor "Heinrich [Röseme]" → "Heinrich Rösener". |
 | PET-B-1696a |  | mother "Anna [Elsbeÿ]" → "Ilsabeÿ". |
 | PET-M-1811a |  | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
