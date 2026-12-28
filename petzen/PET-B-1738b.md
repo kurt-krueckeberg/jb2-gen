@@ -39,7 +39,7 @@ infant name immediately follows *tauffen laßen*.
 
 ```{div}
 :class: doc-text
-d 27t Maÿ Weiland [von Evesen?] [???] [???] Tochter hat tauffen laßen ein
+d 27t Maÿ Weiland von Evesen [???] [Cohmeÿers] Tochter hat tauffen laßen ein
 Töchter[lein] Sophia Margareta Gevatter [Streckmensch] aus Evesen v. Ahldag
 Fr. von [N.H] Amtsdieners Fr.
 ```
@@ -48,7 +48,7 @@ Fr. von [N.H] Amtsdieners Fr.
 
 ```{div}
 :class: doc-text
-May 27 — Weiland [of Evesen?] [several words illegible] [daughter?] [has?]
+May 27 — Weiland of Evesen [???] [[Cohmeÿers] daughter [has?]
 had [a daughter?] baptized, Sophia Margareta. Sponsor(s): [Streckmensche] of
 Evesen, Mrs. Ahldag of [N.H (Nordholtz)], administrative officer's wife.
 ```
