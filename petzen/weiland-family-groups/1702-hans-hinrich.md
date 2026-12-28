@@ -21,7 +21,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Child
   - Jobst Henrich ('[Just?] Hinrich') → [1731 family](1731-jobst-henrich.md)
   - bap. 27 Oct 1702; conf. 1716; m. 13 Sep 1731; bur. 14 Oct 1761, aged 59
-  - [PET-B-1702a](../PET-B-1702a.md), [PET-C-1716b](../PET-C-1716b.md), [PET-M-1731a](../PET-M-1731a.md), [PET-D-1761a](../PET-D-1761a.md), [PET-D-1761c](../PET-D-1761c.md)
+  - [PET-B-1702a](../PET-B-1702a.md), [PET-C-1716b](../PET-C-1716b.md), [PET-M-1731a](../PET-M-1731a.md), [PET-D-1761a](../PET-D-1761a.md)
 * - Child
   - Hans Hermann → [1730 family](1730-hans-hermann.md)
   - bap. 24 May 1705; m. 17 Sep 1730

@@ -15,7 +15,7 @@
 
 ## Record
 
-The 14 October 1761 death of Jobst Heinrich Weiland is found on
+The 14 October 1761 burial of Jobst Heinrich Weiland is found on
 {ref}`image 186 <PET-D-1761a>` of the Petzen Kirchenbuch "Verzeichnis der
 Getrauten und Gestorbenen 1641-1784".
 
@@ -34,7 +34,7 @@ d 14t Octobr Jobst Heinrich Weiland aus Berenbusch alt 59 Jahr
 
 ```{div}
 :class: doc-text
-On October 14{sup}`th` Jobst Heinrich Weiland of Berenbusch [died] 59 years of age.
+On October 14{sup}`th` Jobst Heinrich Weiland of Berenbusch [was buried], 59 years of age.
 ```
 
 ## Citation

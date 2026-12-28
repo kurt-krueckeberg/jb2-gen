@@ -102,7 +102,6 @@ project:
             - file: petzen/PET-B-1723a.md
             - file: petzen/PET-B-1726a.md
             - file: petzen/PET-B-1730a.md
-            - file: petzen/PET-B-1730b.md
             - file: petzen/PET-B-1746a.md
             - file: petzen/PET-B-1755a.md
             - file: petzen/PET-C-1760a.md
@@ -388,7 +387,6 @@ project:
             - file: petzen/PET-B-1753a.md
             - file: petzen/PET-M-1753b.md
             - file: petzen/PET-B-1753b.md
-            - file: petzen/PET-M-1753c.md
             - file: petzen/PET-C-1753a.md
             - file: petzen/PET-C-1753b.md
             - file: petzen/PET-B-1754a.md
@@ -409,7 +407,6 @@ project:
             - file: petzen/PET-D-1761a.md
             - file: petzen/PET-M-1761b.md
             - file: petzen/PET-D-1761b.md
-            - file: petzen/PET-D-1761c.md
             - file: petzen/PET-D-1761d.md
             - file: petzen/PET-B-1762a.md
             - file: petzen/PET-M-1763a.md
