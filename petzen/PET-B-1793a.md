@@ -9,14 +9,14 @@
   - Father
   - Mother
   - Baptism Date
-  - Sex Birth Order
+  - Sex and Birth Day
   - Residence
 * - Philippina Eleonora Krückeberg
   - Johann Heinrich Krückeberg
   - Christina Sophia née Krömer
   - 21 April 1793
-  - 1st
-    daughter
+  - daughter, born
+    on the 15th
   - #19 Evesen
 ```
 
@@ -61,7 +61,7 @@ Page 114 top, continuation of entry 16
 16)  d 21 April: ist Philippina Eleonora Kruckenbergen
      des Johann Heinrich Krückeberg aus Evesen
      No 19 mit seiner Ehefrau Christina Sophia
-     geb. Krömern erzeugten und d 1ten geb. Tochter.
+     geb. Krömern erzeugten und d 15t geb. Tochter.
      getauft. Gevattern sind gewesen 
      1. Christina Margaretha Krückebergs aus Ber:
      2. Sophie Margaretha Nergen aus Meinsen
@@ -78,7 +78,7 @@ at the top of page 114.
 ```{record}
 16)  21 April: Philippina Eleonora Kruckenbergen was baptized
      the begotten daughter of Johann Heinrich Krückeberg from Evesen
-     No 19, by his wife Christina Sophia nee Krömer and the 1st born daughter.
+     No 19, by his wife Christina Sophia nee Krömer, born on the 15th.
      Female sponsors were:
      1. Christina Margaretha Krückeberg from Ber[enbusch]:
      2. Sophie Margaretha Nerge from Meinsen

@@ -62,8 +62,7 @@ The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in 
 a baptism in 1779, not a death in 1879.
 
 **Readings that change a family.** PET-M-1790d and PET-M-1802a both name brides from Meißen at
-Evesen No. 21, perhaps the same woman. FRI-B-1828a looks like "Blauke" or "Blaake", not
-"Bleeke".
+Evesen No. 21, perhaps the same woman.
 
 ## Points that come back on many pages
 
@@ -291,14 +290,6 @@ Update, 27 December, pull request 15: no longer on the page: "twelfeth", "legiti
 ### frille/FRI-B-1826a.md
 
 "zwanzigten" should be "zwanzigsten". No other differences.
-
-Update, 27 December, pull request 15: small corrections made on this page.
-
-### frille/FRI-B-1828a.md
-
-**The surname looks like "Blauke" or "Blaake" in all three places (child, father, sponsor), not
-"Bleeke".** Compare the 1826 and 1830 entries, where "Bleeke" is clear. Suggest transliterating
-as written and adding a note. Sponsor's name is abbreviated "Heinr."
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
@@ -1002,8 +993,7 @@ Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-M-1790c.md
 
-**The place reads "Meinsen", as in your table; "Meissen[faded, ambiguous]" and the Record
-section ("Meissen No 41") should follow it.** The death year of the groom is written "22" with
+The death year of the groom is written "22" with
 a correction below. "aus Berenbusch" reads "von Berenbusch"; date "12ten Octobr".
 
 ### petzen/PET-B-1791a.md
@@ -1039,17 +1029,7 @@ Update, 27 December, pull request 15: no longer on the page: "Evensen", "Kruück
 
 ### petzen/PET-B-1793a.md
 
-**"d [1?]ten geb. Tochter" is a birth date: "erzeugte und d 15ten geb. Tochter"** ("born on the
-15th", probably of April), not "1st born daughter". The table row "1st daughter" should go.
-**The mother's first name reads "Christina Sophia", not "Katherina Sophie".** (Elsewhere she is
-Anna Catharina Sophia, so worth a note.) **"[gemeinsam?]" reads "gewesen"**: "Gevattern sind
-gewesen". Third sponsor "Rinnen", listed twice in the transliteration. Typos: "Eloenora",
-"Gevatttern", "Kruckenbergen", "Sophienée"; two lines left as "aus".
-
-Update, 27 December, pull request 15: no longer on the page: "Eloenora", "Gevatttern",
-"Sophienée".
-
-Update, 27 December, pull request 16: no longer on the page: "Katherina Sophie".
+Third sponsor "Rinnen". "aus" is left in the translation of her line.
 
 ### petzen/PET-D-1794a.md
 
