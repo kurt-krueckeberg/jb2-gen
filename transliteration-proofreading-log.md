@@ -3084,6 +3084,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 Update, 27 December, late evening: spelling, sponsors, places or links corrected on this page.
 
+Update, 28 December: the sponsor is now "Al[l?]fmeyer" in the transliteration and "Alfmeyer" elsewhere, which replaces the reading "Alffmeyer" above.
+
 ### petzen/PET-B-1789b.md
 
 **The last words are "zu früh", not "zu fünf"; the translation "in a household of five [or: at
