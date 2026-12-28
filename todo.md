@@ -2,8 +2,6 @@
 
 ## Resuming with Review of <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
 
-The next Pull Request has this changes:
-
 Here are the 27 files, most important first. PET files are in `petzen/`, FRI files in `frille/`. "I read" is my reading and may be wrong, so where you see something else, yours decides.
 
 | File | What's questionable |
