@@ -2891,12 +2891,6 @@ Update, 27 December: the note about "+1849" and Tegtmeyern is removed.
 
 Update, 27 December, pull request 15: no longer on the page: "Berenbush".
 
-### petzen/PET-M-1790d.md
-
-**The place is written "Meißen" with a clear ß, not "Meisen". That speaks for Meißen near
-Minden: in PET-B-1785a the same clerk writes "Meinsen" with an n.** The note that calls Meinsen
-"more likely" should be reconsidered.
-
 ### petzen/PET-B-1790a.md
 
 Correct; "Sophie Maria" is "Sophia Maria" and "Mönchhoffs" looks like "Monckhoffs". "al." is a
@@ -3117,7 +3111,7 @@ Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/weiland-family-groups/1776-johann-heinrich-no21.md and 1802-albrecht.md
 
-**The 1790 bride is from "Meißen", not Meinsen, and the 1802 widow, née Vogt, is "aus Meißen"
+**The 1790 bride is from "Meißen", and the 1802 widow, née Vogt, is also "aus Meißen"
 and lived at Evesen No. 21. The place and the house now agree, which strengthens your idea that
 they are one woman.** Both surnames, Harren and Vogt, are clear in the images, so neither is a
 misreading; one may be a farm name (a guess). The note that the 1790 Facts give No. 24 is out

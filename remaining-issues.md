@@ -8,7 +8,6 @@ FRI files in `frille/`.
 
 **These change a person, a family, an age or a place**
 
-- PET-M-1790d: "Meisen" → "Meißen", near Minden. Your note there prefers Meinsen.
 - FRI-B-1828a: "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The
   sponsor's first name is abbreviated "Heinr."
 - PET-M-1790c: "Meissen[faded, ambiguous]" → "Meinsen", as in your Facts table.

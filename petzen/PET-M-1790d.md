@@ -12,7 +12,7 @@
 * - Johann Heinrich Weiland
   - Evesen no. 21
   - Anna Margaretha Harren 
-  - Meisen [likely Meinsen] No 1
+  - Meißen No. 1
 ```
 
 ## Record
@@ -30,18 +30,13 @@ The marriage of Johann Heinrich Weiland shown occurred on 17 October 1790:
 
 ```{div}
 :class: doc-text
-14) d[en] 17ten October ist copulirt Johann Heinrich Weiland aus Evesen
-    No. 21 mit Jfr Anna Margaretha Harren aus Meisen No 1
+14) d[en] 17ten October ist copulirt Johann Heinrich Weilandt aus Evesen
+    No. 21 mit Jfr Anna Margaretha Harren aus Meißen No 1
 ```
 
 ```{note}
-There was a village called Meißen near Minden. The record spells the place Meisen. It remains uncertain
-whether that spelling refers to Meißen or to Meinsen.
-
-Nevertheless, Meinsen remains the more likely identification because:
-
-- Meinsen was within the immediate Petzen–Bückeburg area.
-- The entry gives No. 1, which is consistent with Schaumburg-Lippe’s numbered rural holdings.
+The record clearly has "Meißen", with ß. This is most likely the village of Meißen near Minden,
+not Meinsen near Bückeburg.
 ```
 
 ## Translation
@@ -49,7 +44,7 @@ Nevertheless, Meinsen remains the more likely identification because:
 ```{div}
 :class: doc-text
 14) the 17th October Johann Heinrich Weiland from Evesen
-     No. 21 was married to maiden Anna Margaretha Harren aus Meissen No. 1
+     No. 21 was married to maiden Anna Margaretha Harren from Meißen No. 1
 ```
 
 ## Citation
