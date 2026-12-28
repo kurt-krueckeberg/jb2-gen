@@ -121,7 +121,7 @@ The transliteration of old German script into contemporary latin-based German is
 (image156)=
 
 "Archion Protestant Kirchenbücher Portal", database with
-images, *Archion* ([https:.md](https://www.archion.de/p/724fe7aa8f/) : 12 October
+images, *Archion* (<https://www.archion.de/p/724fe7aa8f/> : 12 October
 2024), path: Nordrhein-Westfalen > Landeskirchliches Archiv der
 Evangelischen Kirche von Westfalen > Kirchenkreis Minden > Windheim >
 Taufen 1816-1836, Beerdigungen 1816-1827, Beerdigungen 1827-1838, Trauungen
