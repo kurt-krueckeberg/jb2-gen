@@ -8,8 +8,6 @@ FRI files in `frille/`.
 
 **These change a person, a family, an age or a place**
 
-- PET-C-1754b: "(Hofmeiers)", son of the estate steward → "Kohmeiers", the farm or the mother's
-  family. Probably a son of the couple in PET-M-1734a.
 - PET-D-1745a: "[Henrich?] Wilhelm" → "Friderich Wilhelm", also in the title and Record. The age
   is 2 years 16, probably weeks. The day, 28, is blotted.
 - PET-M-1790d: "Meisen" → "Meißen", near Minden. Your note there prefers Meinsen.

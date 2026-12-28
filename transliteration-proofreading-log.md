@@ -61,7 +61,7 @@ July. FRI-B-1830a is 9 December. PET-B-1765a is probably 1764, and PET-D-1775b p
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
-**Readings that change a family.** PET-C-1754b has "Kohmeiers", not "Hofmeiers". PET-D-1745a is Friderich
+**Readings that change a family.** PET-D-1745a is Friderich
 Wilhelm, not Henrich Wilhelm. PET-M-1790d and PET-M-1802a both name brides from Meißen at
 Evesen No. 21, perhaps the same woman. FRI-B-1828a looks like "Blauke" or "Blaake", not
 "Bleeke".
@@ -133,7 +133,7 @@ Update, 27 December, pull request 15: no longer on the page: "Söst".
 ### logs/petzen-kirchenbuecher-log.md and next-todo/jfweiland-married-1769-questions.md
 
 Typos: "Log of Reviewed of", "Henirch"; "Bor nad" in the title. The question in the second file
-can now be answered in part: PET-C-1754b, read as "Kohmeiers", is probably the confirmation of
+can now be answered in part: PET-C-1754b, read as "[C?]ohmeiers", is probably the confirmation of
 the son of Johann Friderich Weiland of Evesen No. 20.
 
 ### root/nachträge.md and root/significance-of-nachträge.md
@@ -2275,14 +2275,6 @@ the place "Bernbusch".
 Update, 27 December, pull request 15: no longer on the page: "1758 Baptism of Jobst Heinrich
 Weiland".
 
-### petzen/PET-C-1754b.md
-
-**The word in brackets is "Kohmeiers", not "Hofmeiers".** It is the name of the farm or of the
-mother's family (Cohmeyer), so "son of the estate steward" is wrong. He is probably a son of
-Johann Friderich Weiland and Anna Maria Elisabeth Cohmeiers (PET-M-1734a).
-
-Update, 27 December, pull request 15: small corrections made on this page.
-
 ### petzen/PET-B-1755c.md
 
 "Northoltz" is "Nordholtz". Typo: "Spetember".
@@ -3116,7 +3108,6 @@ The boy buried in 1745 is "Friderich Wilhelm", not a second "Henrich Wilhelm" (P
 
 **The images settle two of the open points. The 1748 burial gives the age as 10, not 18, which
 fits the 1738 baptism. The 1738 entry says that Weiland had Cohmeyer's daughter as his wife.**
-The 1754 confirmation reads "Kohmeiers", not "Hofmeier's", so Friederich Wilhelm fits here too.
 "Bodecker" in 1741 may be the trade of cooper. The mother is "Cohmeiers", not "Cohmiers".
 
 ### petzen/weiland-family-groups/1745-henrich.md

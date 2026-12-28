@@ -24,7 +24,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-B-1738b](../PET-B-1738b.md), [PET-D-1748a](../PET-D-1748a.md)
 * - Child
   - Friederich Wilhelm → [1761 family](1761-friedrich-wilhelm-no20.md) *(possible)*
-  - conf. 1754 'Hofmeier's, Evesen'
+  - conf. 1754 '([C?]ohmeiers) Evesen'
   - [PET-C-1754b](../PET-C-1754b.md)
 * - Child
   - Diterich Wilhelm *(possible)*
