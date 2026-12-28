@@ -46,21 +46,26 @@ Translation of page header: **Births and Baptism in 1828**.
   - Name der Taufzeugen
 * - 9
   - Christian Friederich
-    Bleeke
+    Blauke
   - Acht und zwanzigsten
     (28t) Februar Abds
     Zehn (10) Uhr zu Leeteln
   - Ehelich
   - Carl Friederich
-    Bleeke Col No. 13
+    Blauke Col No. 13
   - Marie Luise geb.
     Niemann
   - Leeteln
   - Zweiten (2t)
     März
   - Schütz
-  - Johann Heinrich Blee-
+  - Johann Heinr. Blau-
     ke
+```
+
+```{note}
+The clerk wrote the surname as "Blauke" in this entry. The correct surname is Bleeke, as in the other
+records of Carl Friederich Bleeke and his brothers, for example [his son's 1830 birth](FRI-B-1830a.md).
 ```
 
 ```{list-table} Translation of Christian Friederich Bleeke 1828 Birth

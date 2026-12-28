@@ -10,7 +10,6 @@ FRI files in `frille/`.
 
 | Record | Approved Y/N | Correction |
 |---|---|---|
-| FRI-B-1828a |  | "Bleeke" → "Blauke" or "Blaake" for child, father and sponsor, with a note. The sponsor's first name is abbreviated "Heinr." |
 | PET-M-1790c |  | "Meissen[faded, ambiguous]" → "Meinsen", as in your Facts table. |
 | PET-B-1793a |  | "d [1?]ten geb.", first-born daughter → "d 15t geb.", born on the 15th. |
 | PET-D-1734a |  | "H. Krückeberg" → "Krückeberg". The sign before the name is "It.", likewise. |
