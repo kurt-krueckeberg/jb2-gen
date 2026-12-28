@@ -993,8 +993,7 @@ Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/PET-M-1790c.md
 
-**The place reads "Meinsen", as in your table; "Meissen[faded, ambiguous]" and the Record
-section ("Meissen No 41") should follow it.** The death year of the groom is written "22" with
+The death year of the groom is written "22" with
 a correction below. "aus Berenbusch" reads "von Berenbusch"; date "12ten Octobr".
 
 ### petzen/PET-B-1791a.md
