@@ -7,7 +7,7 @@
 
 * - Father
   - Age of Daughter
-* - [?ert] Weilandt
+* - […]ert Weilandt
   - 6 weeks
 ```
 
@@ -23,14 +23,20 @@ The 24 February 1678 burial of a small Weiland daughter is on {ref}`image 98 <PE
 
 ```{div}
 :class: doc-text
-[?ert] Weilandt [ein kleines?] Mätigen [alt?] 6 Woche den 24 Feb begraben
+[…]ert Weilandt ein kleines Mätigen von 6 Wochen den 24 Feb begraben
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-[?ert] Weilandt a small daughter [age?] 6 weeks. 24 February buried
+[…]ert Weilandt, a small daughter of 6 weeks, buried 24 February.
+```
+
+```{note}
+The start of the father's first name is lost because the page is damaged. He is possibly Wolter
+Weilandt of Petzen, whose daughter Anna Margaretha was [baptized on 20 January 1678](PET-B-1678a.md),
+five weeks earlier.
 ```
 
 ## Citation

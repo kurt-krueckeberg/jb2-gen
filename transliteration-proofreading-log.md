@@ -1658,15 +1658,6 @@ out "Eleonora". Typo: "of holding" (or holding).
 
 Update, 27 December, pull request 15: no longer on the page: "of holding".
 
-### petzen/PET-D-1678a.md
-
-**The brackets can be resolved: "[Wolt]ert Weilandt ein kleines Mätigen von 6 Wochen den 24 Feb
-begraben".** "[alt?]" is "von". It is very likely the Anna Margaretha baptized on 20 January
-1678 (PET-B-1678a), five weeks earlier. The surname form "Woltert" matches PET-B-1676a. Title:
-"of not specified".
-
-Update, 27 December, pull request 15: no longer on the page: "of not specified".
-
 ### petzen/PET-B-1678a.md
 
 The bracketed name is uncertain: it begins with "R" and ends in "-meisters", but seems too
