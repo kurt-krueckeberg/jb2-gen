@@ -61,7 +61,7 @@ Page 114 top, continuation of entry 16
 16)  d 21 April: ist Philippina Eleonora Kruckenbergen
      des Johann Heinrich Krückeberg aus Evesen
      No 19 mit seiner Ehefrau Christina Sophia
-     geb. Krömern erzeugten und d [1?]ten geb. Tochter.
+     geb. Krömern erzeugten und d 1ten geb. Tochter.
      getauft. Gevattern sind gewesen 
      1. Christina Margaretha Krückebergs aus Ber:
      2. Sophie Margaretha Nergen aus Meinsen
