@@ -49,3 +49,9 @@
 
 - `vol2-page17.jpg`, for german-evangelical-lutheran-and-reformed-church/index.md
 - The pedigree PDF, for petzen/prospective-pedigree.md
+
+
+## 5. Ask Calude to od These Things
+
+- Scan other folders than just frille and petzen that hasve church records and proofread them,
+  too., checking grammar, properly formatting, and correctness.
