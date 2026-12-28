@@ -1,11 +1,6 @@
 # TODO
 
-
-## Have the files in ~/gen/code/results.yml be includedd in myst.yml
-
-I believe the results of re-reviewing the petzen files resulte in creating a YAML file
-results.yml that include all the information need to automatatically create the markdown files.
-HAve these been created?
+## Resuem with <https://claude.ai/code/project/chan_01TAxMPCGjNKr1bs7kuWUCJq>
 
 ## See remaining-issues.md  and proofreading-issues.md
 
