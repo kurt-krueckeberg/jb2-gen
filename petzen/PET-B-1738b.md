@@ -1,4 +1,4 @@
-# 1738 Sophia Margareta Weiland of Evesen? Baptized
+# 1738 Sophia Margareta Weiland of Evesen Baptized
 
 ## Family Relationship and Other Facts
 
@@ -7,10 +7,10 @@
 
 * - Baptism Date
   - Residence/Locality
-  - Godfathers
-* - 
-  - 
-  - 
+  - Godmothers
+* - 27 May 1738
+  - Evesen
+  - Mrs. Struckman and Mrs. Ahldag
 ```
 
 ## Baptism Record
@@ -23,10 +23,8 @@ The baptism of Sophia Margareta Weiland of Evesen occurred 27 May, 1738, and is 
 ```
 
 ```{important}
-This record is so badly smudged that despite its "improved" appearance
-done using an image editor, its syntax is uncertain. The name of the infant
-has been inferred by comparing baptism records that precede it, where the
-infant name immediately follows *tauffen laßen*.
+This record is so badly smudged that some words cannot be read, even in the
+improved image.
 ```
 
 ## Transliteration
