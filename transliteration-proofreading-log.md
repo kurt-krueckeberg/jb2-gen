@@ -677,17 +677,6 @@ empty.
 could also be "W." (*Witwe*); compare other M and W on the full page. The date "15. t. 8br" is
 October.
 
-### petzen/PET-B-1679a.md
-
-**The unread words can be filled: "Culeman zu Evessen, Sohn, Johan Tönnis, getaufft, den 30
-Aprilis, gefattern, Tönnis Jäger, Hinrig Vogt zu Nammen, u: der Müller zu Nammen"** ("Culeman
-at Evesen, son Johan Tönnis ... and the miller at Nammen"). The transliteration stands under a
-heading "Translation". Typos: "The baptism of is", "Namnen", "followed my".
-
-Update, 27 December: the typo "followed my" is gone.
-
-Update, 27 December, pull request 15: no longer on the page: "The baptism of is", "Namnen".
-
 ### buchholz/BUC-B-1804a.md
 
 **"[Alt] 25" reads "al. Arens" (*alias* Arens): father "Johann Dietr Kleinschmidt al. Arens,
@@ -1658,14 +1647,6 @@ out "Eleonora". Typo: "of holding" (or holding).
 
 Update, 27 December, pull request 15: no longer on the page: "of holding".
 
-### petzen/PET-B-1678a.md
-
-The bracketed name is uncertain: it begins with "R" and ends in "-meisters", but seems too
-short for "Rödemeisters"; an occupation or another name is possible. "Miersche" seems to have
-more letters, perhaps "Meiersche" (the Meier's wife). The place is written "Nordtholtze".
-
-Update, 27 December, pull request 15: small corrections made on this page.
-
 ### petzen/PET-D-1679a.md
 
 Correct. "Peeten" is "Peetzen"; the letter is a tz (also in the title and Record). Typos:
@@ -1700,14 +1681,6 @@ Update, 27 December: the typos "Thee dates" and "followed my" are gone.
 quotation mark in the translation.
 
 Update, 27 December, pull request 15: small corrections made on this page.
-
-### petzen/PET-M-1687a.md
-
-**The unread words are "zu Eversen": "Anna Catharina Bormans zu Eversen den 7 Maji
-copuliret".** So the bride was from Evesen, and Hans Weiland came from Meinsen. This agrees
-with her burial in 1712 (PET-D-1712a). Typo: "followed my".
-
-Update, 27 December: the typo "followed my" is gone.
 
 ### petzen/PET-D-1688a.md
 

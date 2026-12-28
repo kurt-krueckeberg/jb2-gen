@@ -17,9 +17,9 @@
 :header-rows: 1
 
 * - Name 
-* - Mrs. Mier of Röcke
+* - Mrs. Mei[er] of Röcke
 * - Daniel Vogt’s wife
-* - the wife of Rödemeister in Nordholtz.
+* - the wife of the [R…]meister in Nordholtz.
 ```
 
 ## Record
@@ -35,8 +35,8 @@ Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{div}
 :class: doc-text
-Wolter Weilandt zu Petzen, Tochter, Anna Margaretha, getaufft den 20 Januarij gefattere die Miersche zu Röcke,
-Daniel Vogts Frau, u[nd]: des [Rödemeisters?] Frau in Nordholtz
+Wolter Weilandt zu Petzen, Tochter, Anna Margaretha, getaufft den 20 Januarij gefattern die Mei[er]sche zu Röcke,
+Daniel Vogts Frau, u[nd]: des [R…]meisters Frau in Nordtholtze
 ```
 
 ## Translation
@@ -44,7 +44,7 @@ Daniel Vogts Frau, u[nd]: des [Rödemeisters?] Frau in Nordholtz
 ```{div}
 :class: doc-text
 Wolter Weilandt of Petzen’s daughter, Anna Margaretha, was baptized on 20 January. The godmothers were:
-Mrs. Mier of Röcke, Daniel Vogt’s wife, and the wife of Rödemeister in Nordholtz.
+Mrs. Mei[er] of Röcke, Daniel Vogt’s wife, and the wife of the [R…]meister in Nordholtz.
 ```
 
 ## Citation

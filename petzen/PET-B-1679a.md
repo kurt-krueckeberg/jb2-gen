@@ -15,21 +15,19 @@ Petzen Parish, 1641-1784".
 The date in this record is a Julian date, 10 days earlier than our current calendar. For when
 Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
+```{div}
+:class: doc-text
+Culeman zu Eve[ss]en, Sohn, Johan Tönnis, getaufft, den 30 Aprilis
+gefattern, Tönnis Jäger, Hinrig Vogt zu Nammen, [u:] der Mülle[r]
+zu Nammen
+```
+
 ## Translation
 
 ```{div}
 :class: doc-text
-Cuhman [?????], Sohn, Johann Tonnis, getauft, den 30 April
-Gefattern, Tonnis Jäger, Hi[nrig] Vogt zu Nammen, [?] der [Müller]
-zu Nammen
-```
-
-Translation
-
-```{div}
-:class: doc-text
-Cuhman [?????], son, Johann Tonnis, baptized, on the 30 April
-Baptism Sponsors, Tonnis Jäger, Hi[nrig] Vogt at Nammen, [?] the miller
+Culeman at Eve[s]en, son, Johan Tönnis, baptized, on the 30 April
+Baptism Sponsors, Tönnis Jäger, Hinrig Vogt at Nammen, [and] the miller
 at Nammen.
 ```
 
