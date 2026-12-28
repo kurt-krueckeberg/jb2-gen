@@ -41,14 +41,6 @@ The marriage is recorded on the [5 image, page 5, entry 13](PET-M-1790c.md)
 of the Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".
 
-The header spans pages 4 and 5:
-
-```{figure} images/petzen-band2-img5-header.jpg
-:class: image-override
-```
-
-Page 5:
-
 ```{figure} images/petzen-band2-img5-2.jpg
 :class: image-override
 ```
