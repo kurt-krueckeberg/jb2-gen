@@ -61,8 +61,7 @@ July. FRI-B-1830a is 9 December. PET-B-1765a is probably 1764, and PET-D-1775b p
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
-**Readings that change a family.** In PET-D-1748a the girl was 10 years old, not 18, which fits
-the 1738 baptism. PET-C-1754b has "Kohmeiers", not "Hofmeiers". PET-D-1745a is Friderich
+**Readings that change a family.** PET-C-1754b has "Kohmeiers", not "Hofmeiers". PET-D-1745a is Friderich
 Wilhelm, not Henrich Wilhelm. PET-M-1790d and PET-M-1802a both name brides from Meißen at
 Evesen No. 21, perhaps the same woman. FRI-B-1828a looks like "Blauke" or "Blaake", not
 "Bleeke".
@@ -2171,14 +2170,6 @@ Update, 27 December, pull request 15: no longer on the page: "beedigen".
 
 "Weiland" is "Weilands", "Evesen" is "Eversen", "Monats" is "Monath". The stated age, 5 months
 2 weeks, does not fit the baptism on 5 April 1747 (7 months); worth a note.
-
-### petzen/PET-D-1748a.md
-
-**The age is 10 years, not 18: "10 Jahr".** This fits the baptism of Sophia Margareta Weiland
-on 27 May 1738 (PET-B-1738b) and confirms that Johann Friederich Weiland was that child's
-father. Typos: "daugher", "Joahnn", "Joh,".
-
-Update, 27 December, pull request 15: no longer on the page: "daugher", "Joahnn".
 
 ### petzen/PET-M-1749a.md
 
