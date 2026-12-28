@@ -24,44 +24,16 @@ Anna Catharine Sophia Krömer from Evesen No 19. The marriage is entry 8 on
 "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 1785-1827".
 
-## Images of Marriage Record
-
-Header:
-
-```{figure} images/petzen-band2-img5-header.jpg
-:class: image-override
-```
-
 The marriage of Johann Heinrich Kruckeberg is recorded on page 5, entry 8:
 
 ```{figure} images/petzen-band2-img5-1.jpg
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
-Transliteration of Page Header
-
-```{div}
-:class: doc-text
-
-                        Getraute       1790                                5
-```
-
-Translation of Page Header
-
-```{div}
-:class: doc-text
-
-                       Married Couples 1790                                5
-```
-
-Transliteration
-
-```{div}
-:class: doc-text
-
-8) d 8t Aug ist copuliert Johann Heinrich Kruckeberg
+```{record}
+8)  d 8t Aug ist copuliert Johann Heinrich Kruckeberg
     aus Berenbusch No 10 mit Jfr[Jungfrau] Anna Catharine Sophia
     Krömern aus Evesen No 19.
 ```
@@ -70,10 +42,8 @@ Transliteration
 
 Translation
 
-```{div}
-:class: doc-text
-
-8) date 8 Aug Johann Heinrich Kruckeberg
+```{record}
+8)  date 8 Aug Johann Heinrich Kruckeberg
     from Berenbusch No 10 was married to maiden Anna Catharine Sophia
     Krömer from Evesen No 19.
 ```
@@ -82,5 +52,8 @@ Translation
 
 (PET-M-1790a)=
 
-"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<http://www.archion.de/p/68ee336254/> : 22 September 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 5 of 357
-
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<http://www.archion.de/p/68ee336254/> : 22 September 2023), path: Niedersachsen >
+Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche
+Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
+1785-1827 > Image 5 of 357

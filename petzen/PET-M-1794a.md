@@ -23,16 +23,18 @@
 ```
 
 ```{important}
-There is no birth record for Marie Philippine Krückeberg. Her birth is mentioned in
-the Nachtrag (addenda) that accompanies her 1812 marriage record, which states she was born in
-Steinbergen, although a search of the 1796 Steinbergen parish register did not list her 1794 birth.
+There is no birth record for Marie Philippine Krückeberg. Her birth is mentioned in the
+Nachtrag (addenda) that accompanies her 1812 marriage record, which states she was born in
+Steinbergen, although a search of the 1796 Steinbergen parish register did not list her 1794
+birth.
 ```
 
 ## Record
 
-There is no separate birth record for the birth of Marie Philippine Krückeberg, rather her birth is mentioned in the Nachtrag (addenda) that
-accompanies her marriage record, which is on {ref}`image 27, on pages 48 and 49 <PET-B-1794a>` of the Petzen "Verzeichnis der Getauften, Konfirmierten,
-Getrauten und Gestorbenen 1785-1827".
+There is no separate birth record for the birth of Marie Philippine Krückeberg, rather her
+birth is mentioned in the Nachtrag (addenda) that accompanies her marriage record, which is on
+{ref}`image 27, on pages 48 and 49 <PET-B-1794a>` of the Petzen "Verzeichnis der Getauften,
+Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ```{figure} images/petzen-band2-img27-left-2.jpg
 :class: image-override
