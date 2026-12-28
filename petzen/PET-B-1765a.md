@@ -35,8 +35,8 @@ The February 26, 1765, baptism of Anna Philippina Sophia Weiland is on
 ```{div}
 :class: doc-text
 d 26t Febr Anna Philippina Sophia Weilands des Schneiders Ludwig Weilands
-Einliegers in Bärenbusch eheliche Tochter. Gavattern waren Stedings aus
-Evesen, Wobking aus Röcke, und Mönckhoffs ol: Pichtsmeiser aus Evesen
+Einliegers in Bärenbusch eheleibl. Tochter. Gevattern waren Stedings aus
+Evesen, Wobkings aus Röcke, und Mönckhoffs ol: Pichtsmeier aus Evesen
 Ehefrauen.
 ```
 
@@ -47,7 +47,7 @@ Ehefrauen.
 On 26 February [1765], Anna Philippina Sophia Weiland, the legitimate daughter
 of Ludwig Weiland, a tailor and lodger in Bärenbusch, [was baptized]. The
 baptismal sponsors were the wives of Steding of Evesen, Wobking of Röcke,
-and Mönckhoff, formerly Pichtsmeiser, of Evesen.
+and Mönckhoff, formerly Pichtsmeier, of Evesen.
 ```
 
 ## Citation

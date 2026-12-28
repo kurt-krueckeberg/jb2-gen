@@ -20,7 +20,7 @@ of February 19 through February 28.
 ```{div}
 :class: doc-text
 Johan Vahlsing den 6 Februar, ein Kind getauft so Heinrich Arends genant
-dieser Gefatter ist gewesen Heinrich [Pa.?] Harm ⟨terminal flourish⟩
+dessen Gefatter ist gewesen Hinrich Van Haren ⟨terminal flourish⟩
 ```
 
 ```{note}
@@ -33,7 +33,7 @@ In **„ein Kind getauft“** → **“baptized a child”**, the pastor is impl
 :class: doc-text
 
 Johann Vahlsing, on the 6th of February, baptized a child, named Heinrich Arend; the godfather was
-Heinrich P[a.?] Harm.
+Hinrich Van Haren.
 ```
 
 ## Citation

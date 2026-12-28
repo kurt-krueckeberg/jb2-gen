@@ -15,7 +15,7 @@
 :header-rows: 1
 
 * - Name
-* - [Frerking/Frerkung?]
+* - Freerking
 * - Ahldags
 * - Weiland in Behrenbusch
 * - Watermann’s son
@@ -53,8 +53,8 @@ Anno 1744
 [First three entries from 1744 omitted...]
 
 d. 19 dito Krückeberg ein Söhnlein taufen laßen
-benamset Johann Henrich. Gevatter sind G[eorg]
-Frerkings Ahldags. Weiland in Behrenbusch. Watermanns
+benamset Johann Henrich. Gevattern sind gewes[en]
+Freerkings Ahldags. Weiland in Behrenbusch. Watermanns
 Sohn von Nordholtz.
 ```
 
@@ -74,8 +74,8 @@ In the year 1744
 [First three entries from 1744 omitted...]
 
 On the 19th of the same month [January], Krückeberg had a little son baptized,
-named Johann Henrich. The sponsors were Georg
-Frerking. Ahldag. Weiland in Berenbusch. Watermann’s
+named Johann Henrich. The sponsors were
+Freerking. Ahldag. Weiland in Berenbusch. Watermann’s
 son from Nordholz
 ```
 

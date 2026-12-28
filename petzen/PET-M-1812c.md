@@ -2,7 +2,8 @@
 
 ## Citation
 
-In 1812 Philippine Louise Weiland, illegitimate daughter of Jobst Heinrich Weiland, married Friedrich Wilkening.
+In 1812 Philippine Louise Weiland, illegitimate daughter of Jobst Heinrich Weiland, married Friedrich Wilkening. Her
+parents' marriage in 1808, which mentions her, is on [this page](PET-M-1808a.md).
 
 This is found on {ref}`image 28 <PET-M-1812c>` of the Petzen "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 

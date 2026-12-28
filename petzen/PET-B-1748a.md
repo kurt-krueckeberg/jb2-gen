@@ -10,7 +10,7 @@
 * - Wilhelm Weÿland 
   - Nordholtz
   - Anna Maria Weiland 
-  - wives of Brüggeman of Nordholtz, Nergen of P[?]etzen and Borman of Berenbusch
+  - wives of Brüggeman of Nordholtz, Nergen of Peetzen and Borman of Berenbusch
 ```
 
 ## Record
@@ -40,8 +40,8 @@ would be women.
 ```{div}
 :class: doc-text
 d 18ten Febr: Anna Maria Weilands getauft
-Pat. Wilhelm Weÿland zu Nordholtz, Gavattern
-Brüggemans Fr zu Nordholtz, Nergen Fr zu P[?]etzen
+Pat. Wilhelm Weÿland zu Nordholtz, Gevattern
+Brüggemans Fr zu Nordholtz, Nergen Fr zu Peetzen
 und Bormans Frau aus Berenbusch
 ```
 
@@ -49,7 +49,7 @@ und Bormans Frau aus Berenbusch
 :class: doc-text
 On 18th Feb. Anna Maria Weilands was baptized
 Father Wilhelm Weÿland at Nordholtz, Sponsors[godmothers]
-Brüggeman Mrs at Nordholtz, Nergen Mrs at P[?]etzen
+Brüggeman Mrs at Nordholtz, Nergen Mrs at Peetzen
 and Bormans Mrs from Berenbusch
 ```
 

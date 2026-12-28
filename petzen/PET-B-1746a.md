@@ -16,7 +16,7 @@ on [Archion.de](https://archion.de).
 ```{div}
 :class: doc-text
 d 17t Julii Heinrich Bleken in Evesen Sohn getauft namens Johann Heinrich.
-Gavatter Hans Heinrich [Meyer] aus Nordholz, Johan Friedrich Hartman aus
+Gevatter Hans Heinrich [Meyer] aus Nordholz, Johan Friedrich Hartman aus
 Evesen und Jobst Heinrich Fahlsing aus Evesen.
 ```
 

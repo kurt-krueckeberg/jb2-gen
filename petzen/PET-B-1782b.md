@@ -39,7 +39,7 @@ The March 24, 1782, baptism of Friderich Wilhelm Weiland is on {ref}`image 280 <
 :class: doc-text
 17) d 24t Mart ist Friderich Wilhelm Weilandt des Heinrich Ludowig Weilands
 Einliegers in Peezen mit seiner Ehefrau Dorothea Elisabeth geb. Stedingen
-erzeugter Sohn getaufft. Der Gavatter war Friederich Weiland Knecht in
+erzeugter Sohn getaufft. Der Gevatter war Friederich Weiland Knecht in
 Evesen. 
 
 **Marginal addendum:**\

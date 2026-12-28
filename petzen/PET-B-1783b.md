@@ -21,7 +21,7 @@
 * - Name
   - Locality
 * - Johann Heinrich Schultze, formerly Edlern
-  - Peezen
+  - Neesen
 ```
 
 ## Record
@@ -40,8 +40,8 @@ The March 23 1783, baptism record for Hans Heinrich Weiland of Evesen No.
 ```{div}
 :class: doc-text
 6) d 23t Mart: ist Hans Heinrich Weilandt des Johann Heinrich Weilandts aus Evesen No. 21 mit
-seiner Ehefrau Catharina Elisabeth geb. Bornemanns erzeugter Sohn getauft. Der Gevattern waren 
-Carl Anton Bornemann aus Peezen No. 5 und Johan Heinrich Schultze ol: Edlern aus [?]eesen
+seiner Ehefrau Catharina Elisabeth geb. Bornemanns erzeugter Sohn getauft. Die Gevattern waren 
+Carl Anton Bornemann aus Peezen No. 5 und Johan Heinrich Schultze ol: Edlern aus Neesen
 ```
 
 ## Translation
@@ -51,7 +51,7 @@ Carl Anton Bornemann aus Peezen No. 5 und Johan Heinrich Schultze ol: Edlern aus
 6) On March 23, Hans Heinrich Weiland was baptized, the begotten son of Johann Heinrich
 Weiland of Evesen No. 21 and his wife Catharina Elisabeth née Bornemanns.
 The sponsors were Carl Anton Bornemann of Peezen No. 5, and Johan Heinrich Schultze formerly Edlern
-of [?]eesen
+of Neesen
 ```
 
 ## Citation
