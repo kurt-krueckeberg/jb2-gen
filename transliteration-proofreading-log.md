@@ -133,7 +133,7 @@ Update, 27 December, pull request 15: no longer on the page: "Söst".
 ### logs/petzen-kirchenbuecher-log.md and next-todo/jfweiland-married-1769-questions.md
 
 Typos: "Log of Reviewed of", "Henirch"; "Bor nad" in the title. The question in the second file
-can now be answered in part: PET-C-1754b, read as "[C?]ohmeiers", is probably the confirmation of
+can now be answered in part: PET-C-1754b, read as "[L?]ohmeiers", is possibly the confirmation of
 the son of Johann Friderich Weiland of Evesen No. 20.
 
 ### root/nachträge.md and root/significance-of-nachträge.md
@@ -891,7 +891,7 @@ Update, 27 December, pull request 15: no longer on the page: "Henirch".
 
 ### petzen/PET-C-1764a.md
 
-**Entry 4 reads "Lohmeier", not "Hofmeier"; the word above it reads "Scheife[r]".** **Entry 5
+In entry 4 the word above the name reads "Scheife[r]". **Entry 5
 is "Cord Pape", not "Carl Pape"** (compare the C-a-r-l of entries 3 and 6). "Petzen" is written
 "Pezen" both times. In the translation Klodthacke is listed twice, once still in German, and
 the caption is repeated.

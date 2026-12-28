@@ -12,18 +12,18 @@ The 1754 confirmation of Friederich Wilhelm Weiland from Evesen is on {ref}`imag
 
 ```{div}
 :class: doc-text
-Friederich Wilhelm Weiland ([C?]ohmeiers) Evesen
+Friederich Wilhelm Weiland ([L?]ohmeiers) Evesen
 ```
 
 ```{note}
-The first letter is uncertain and could also be an "L". "Cohmeiers" is suggested by the [1734 marriage](PET-M-1734a.md) of Johann Friderich Weiland and Anna Maria Elisabeth Cohmiers of Evesen.
+The first letter is uncertain. The name could also be "Cohmeiers", as in the [1734 marriage](PET-M-1734a.md) of Johann Friderich Weiland and Anna Maria Elisabeth Cohmiers of Evesen.
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-Friedrich Wilhelm Weiland ([C?]ohmeiers), Evesen.
+Friedrich Wilhelm Weiland ([L?]ohmeiers), Evesen.
 ```
 
 ## Citation

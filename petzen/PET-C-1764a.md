@@ -37,7 +37,7 @@ Confirmati 1764
 Ernst Wilhelm Hartmann aus Röcke\
 Ernst Pape aus Petzen\
 Carl Klodthacke aus Pezen\
-Jobst Heinrich <ruby>Hofmeier<rt style="font-size: 1em;">Scheifer</rt></ruby> aus Evesen\
+Jobst Heinrich <ruby>Lohmeier<rt style="font-size: 1em;">Scheifer</rt></ruby> aus Evesen\
 Carl Pape aus Röcke\
 Carl Krückeberg aus Berenbusch
 ```
@@ -51,7 +51,7 @@ Confirmed 1764
 Ernst Wilhelm Hartmann from Röcke\
 Ernst Pape from Petzen\
 Carl Klodthacke from Petzen\
-Jobst Heinrich <ruby>Hofmeier<rt style="font-size: 1em;">Scheifer</rt></ruby> from Evesen\
+Jobst Heinrich <ruby>Lohmeier<rt style="font-size: 1em;">Scheifer</rt></ruby> from Evesen\
 Carl Pape from Röcke\
 Carl Krückeberg from Berenbusch
 ```
