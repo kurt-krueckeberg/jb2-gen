@@ -42,7 +42,7 @@
   - 45
   - Not stated
   - Not explicitly stated
-  - Legitimate daughter
+  - Third legitimate daughter
   - Albrecht Heinrich Raulfing
   - Lodger
   - Petzen
@@ -54,7 +54,7 @@
 :header-rows: 1
 
 * - Facts
-* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive and might be living at no. 27 Röcke. The handwriting just before "no. 27 Röcke" is unintelligible.
+* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 27 [uncertain, possibly 21] in Röcke: see [their 1812 marriage](PET-M-1812c.md).
 
 ```
 
@@ -93,14 +93,14 @@ The continuation of marriage entry onto page 29:
     Zeugen
   - Bemerkungen
 * - 3.
-  - Jobst Heinrich Weiland, Luth Conf, ein Witwe, und Hausherr aus No. 28 in Röcke und dritter ehelicher Sohn des verstorbenen Johann Heinrich Ludwig Weiland Einlieger aus Nr. 21. in Evesen, jetzt 48 Jahr alt.
-  - Marie Elisabeth Raulfing des Albrecht Heinrich Raulfing, Einlieger in Petzen und der Charlotte Meiers aus Schein eheliche Tochter jetzt 45 Jahr alt
+  - Jobst Heinrich Weiland, Luth Conf, ein Witwer, und Hausherr auf No. 28 in Röcke und dritter ehelicher Sohn des verstorbenen Johann Heinrich Ludwig Weiland Einlieger auf Nr. 21. in Evesen, jetzt 48 Jahr alt.
+  - Marie Elisabeth Raulfing des Albrecht Heinrich Raulfing, Einlieger in Petzen und der Charlotte gebornen Meiers aus Schein dritte eheliche Tochter jetzt 45 Jahr alt
   - Sind in der Kirche zu Petzen proclamiert d.6ten 7ten 8ten p Trinit[atis].
   - u. Kopulirt d. 21ten Septbr in der Kirche zu Petzen
   - von dem zeitigen Prediger
-  - In Gegenwart der Beichenden u. des Küsters Crömer
+  - In Gegenwart der Beichtenden u. des Küsters Crömer
   - der Bräutigam hat vor 19 Jahren mit der Braut eine uneheliche Tochter gezeugt, Namens Philippine, die
-    noch jetzt am Leben ist. [unclear phrases] Wilkening [??] 27 in Röcke
+    noch jetzt am Leben ist. später verehel: Wilkening Nr: 27 [uncertain, possibly 21] in Röcke
 ```
 
 ```{list-table} column headers and marriage entry No. 3
@@ -116,12 +116,12 @@ The continuation of marriage entry onto page 29:
   - Remarks
 * - 3.
   - Jobst Heinrich Weiland, of the Lutheran confession, a widower and householder of No. 28 in Röcke, and the third legitimate son of the late Johann Heinrich Ludwig Weiland, a lodger at No. 21 in Evesen, now 48 years old. 
-  - Marie Elisabeth Raulfing, the legitimate daughter of Albrecht Heinrich Raulfing, a lodger in Petzen, and Charlotte Meier from Schein, now 45 years old.
+  - Marie Elisabeth Raulfing, the third legitimate daughter of Albrecht Heinrich Raulfing, a lodger in Petzen, and Charlotte née Meier from Schein, now 45 years old.
   - Were proclaimed in the church at Petzen on the 6th, 7th, and 8th Sundays after Trinity.
   - and married the 21{sup}`th` Sept. in the church at Petzen
   - by the current pastor
   - in the presence of the communicants and the parish clerk Crömer
-  - The groom fathered an illegitimate daughter with the bride 19 years ago, named Philippine, who is still living. [Unclear phrase] Wilkening, No. 27 in Röcke. 
+  - The groom fathered an illegitimate daughter with the bride 19 years ago, named Philippine, who is still living. Later married Wilkening, No. 27 [uncertain, possibly 21] in Röcke. 
 ```
 
 ## Citation
