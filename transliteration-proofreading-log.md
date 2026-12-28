@@ -677,17 +677,6 @@ empty.
 could also be "W." (*Witwe*); compare other M and W on the full page. The date "15. t. 8br" is
 October.
 
-### petzen/PET-B-1679a.md
-
-**The unread words can be filled: "Culeman zu Evessen, Sohn, Johan Tönnis, getaufft, den 30
-Aprilis, gefattern, Tönnis Jäger, Hinrig Vogt zu Nammen, u: der Müller zu Nammen"** ("Culeman
-at Evesen, son Johan Tönnis ... and the miller at Nammen"). The transliteration stands under a
-heading "Translation". Typos: "The baptism of is", "Namnen", "followed my".
-
-Update, 27 December: the typo "followed my" is gone.
-
-Update, 27 December, pull request 15: no longer on the page: "The baptism of is", "Namnen".
-
 ### buchholz/BUC-B-1804a.md
 
 **"[Alt] 25" reads "al. Arens" (*alias* Arens): father "Johann Dietr Kleinschmidt al. Arens,
