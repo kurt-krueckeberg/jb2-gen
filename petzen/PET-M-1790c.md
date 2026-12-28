@@ -41,32 +41,19 @@ The marriage is recorded on the [5 image, page 5, entry 13](PET-M-1790c.md)
 of the Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten,
 Getrauten und Gestorbenen 1785-1827".
 
-## Images of Marriage Record
-
-The header spans pages 4 and 5:
-
-```{figure} images/petzen-band2-img5-header.jpg
-:class: image-override
-```
-
-Page 5:
-
 ```{figure} images/petzen-band2-img5-2.jpg
 :class: image-override
 ```
 
-The transliteration of the header for page 5 and marriage entries 8, 10 and 13 are below:
-
 ## Transliteration
 
-```{div}
-:class: doc-text
+```{record}
 
-13) d 12th October ist copulirt Jobst Heinrich Kruckeberg aus Berenbusch\
+13)  d 12th October ist copulirt Jobst Heinrich Kruckeberg aus Berenbusch\
                                    gest. 21.10.22\
-    No 10 ein Schuster mit Jfr Philippine Christine Eleonore\
-        †1849\
-    Tegtmeyern aus [Meinsen?] N:41
+     No 10 ein Schuster mit Jfr Philippine Christine Eleonore\
+         †1849\
+     Tegtmeyern aus [Meinsen?] N:41
 ```
 
 **Jfr** stands for Jungfrau (maiden), and **†** marks a death date: **†1849** above the name of
@@ -74,8 +61,8 @@ The transliteration of the header for page 5 and marriage entries 8, 10 and 13 a
 {ref}`petzen-jfr-dagger`.
 
 ```{note}
-The apparent death date of Jobst Heinrich
-is denoted with the preceding gest., meaning **gestorben** (died).
+The apparent death date of Jobst Heinrich is denoted with the preceding gest., meaning
+**gestorben** (died).
 ```
 
 ## Translation
@@ -87,7 +74,7 @@ is denoted with the preceding gest., meaning **gestorben** (died).
                                    died 21.10.22\
     No 10, a shoemaker, was married to maiden Philippine Christine Eleonore\
        †1849\
-    Tegtmeyern from [Meinsen?] N:41
+    Tegtmeyern aus [Meinsen?] N:41
 ```
 
 ## Citation

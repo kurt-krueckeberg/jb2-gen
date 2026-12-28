@@ -57,37 +57,32 @@ Page 114 top, continuation of entry 16
 
 ## Transliteration
 
-```{div}
-:class: doc-text
-16) d 21 April: ist Philippina Eleonora Kruckenbergen
-des Johann Heinrich Krückeberg aus Evesen
-No 19 mit seiner Ehefrau Christina Sophia
-geb. Krömern erzeugten und d [1?]ten geb. Tochter.
-
-[the record continues at the top of page 114]
-
-getauft. Gevattern sind [gemeinsam?]
-1) Christina Margaretha Krückebergs aus Ber:
-2) Sophie Margaretha Nergen aus Meinsen
-3) Catharina Margaretha Rinne aus Evesen
-3) Catharina Margaretha Rinne aus Evesen
+```{record}
+16)  d 21 April: ist Philippina Eleonora Kruckenbergen
+     des Johann Heinrich Krückeberg aus Evesen
+     No 19 mit seiner Ehefrau Christina Sophia
+     geb. Krömern erzeugten und d 1ten geb. Tochter.
+     getauft. Gevattern sind gewesen 
+     1. Christina Margaretha Krückebergs aus Ber:
+     2. Sophie Margaretha Nergen aus Meinsen
+     3. Catharina Margaretha Rinne aus Evesen
 ```
 
 ## Translation
 
-```{div}
-:class: doc-text
-16) 21 April: Philippina Eleonora Kruckenbergen was baptized
-the begotten daughter of Johann Heinrich Krückeberg from Evesen
-No 19, by his wife Christina Sophia
-geb. Krömer and the [1?]st born daughter.
+```{note}
+The baptism record begins at the bottom of page 113 and continues
+at the top of page 114.
+```
 
-[entry continues at the top of page 114]
-
-Female sponsors are [together?]
-1) Christina Margaretha Krückeberg from Ber[enbusch]:
-2) Sophie Margaretha Nerge from Meinsen
-3) Catharina Margaretha Rinne aus Evesen
+```{record}
+16)  21 April: Philippina Eleonora Kruckenbergen was baptized
+     the begotten daughter of Johann Heinrich Krückeberg from Evesen
+     No 19, by his wife Christina Sophia nee Krömer and the 1st born daughter.
+     Female sponsors were:
+     1. Christina Margaretha Krückeberg from Ber[enbusch]:
+     2. Sophie Margaretha Nerge from Meinsen
+     3. Catharina Margaretha Rinne aus Evesen
 ```
 
 ## Citation
@@ -108,4 +103,4 @@ Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
 Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
-1785-1827 > Image 59 of 357
+1785-1827 > Image 60 of 357
