@@ -1029,17 +1029,7 @@ Update, 27 December, pull request 15: no longer on the page: "Evensen", "Kruück
 
 ### petzen/PET-B-1793a.md
 
-**"d [1?]ten geb. Tochter" is a birth date: "erzeugte und d 15ten geb. Tochter"** ("born on the
-15th", probably of April), not "1st born daughter". The table row "1st daughter" should go.
-**The mother's first name reads "Christina Sophia", not "Katherina Sophie".** (Elsewhere she is
-Anna Catharina Sophia, so worth a note.) **"[gemeinsam?]" reads "gewesen"**: "Gevattern sind
-gewesen". Third sponsor "Rinnen", listed twice in the transliteration. Typos: "Eloenora",
-"Gevatttern", "Kruckenbergen", "Sophienée"; two lines left as "aus".
-
-Update, 27 December, pull request 15: no longer on the page: "Eloenora", "Gevatttern",
-"Sophienée".
-
-Update, 27 December, pull request 16: no longer on the page: "Katherina Sophie".
+Third sponsor "Rinnen". "aus" is left in the translation of her line.
 
 ### petzen/PET-D-1794a.md
 
