@@ -1,9 +1,5 @@
 # Remaining issues
 
-28 December 2026. "Now" is what the page has; the arrow leads to Claude's reading, which may be
-wrong. Your reading decides, and "[uncertain]" is a finished answer. PET files are in `petzen/`,
-FRI files in `frille/`.
-
 ## 1. Suggested readings to review
 
 **These change a person, a family, an age or a place**
