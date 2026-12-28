@@ -1647,14 +1647,6 @@ out "Eleonora". Typo: "of holding" (or holding).
 
 Update, 27 December, pull request 15: no longer on the page: "of holding".
 
-### petzen/PET-B-1678a.md
-
-The bracketed name is uncertain: it begins with "R" and ends in "-meisters", but seems too
-short for "Rödemeisters"; an occupation or another name is possible. "Miersche" seems to have
-more letters, perhaps "Meiersche" (the Meier's wife). The place is written "Nordtholtze".
-
-Update, 27 December, pull request 15: small corrections made on this page.
-
 ### petzen/PET-D-1679a.md
 
 Correct. "Peeten" is "Peetzen"; the letter is a tz (also in the title and Record). Typos:
