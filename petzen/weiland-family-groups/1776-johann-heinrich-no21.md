@@ -23,7 +23,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - m. 28 Nov 1779
   - [PET-M-1779a](../PET-M-1779a.md)
 * - Mother (3rd)
-  - Anna Margaretha Harren of Meinsen No. 1
+  - Anna Margaretha Harren of Meißen No. 1
   - m. 17 Oct 1790
   - [PET-M-1790d](../PET-M-1790d.md)
 * - Child (before 2nd m.)

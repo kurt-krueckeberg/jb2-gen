@@ -61,9 +61,7 @@ July. FRI-B-1830a is 9 December. PET-B-1765a is probably 1764, and PET-D-1775b p
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
-**Readings that change a family.** In PET-D-1748a the girl was 10 years old, not 18, which fits
-the 1738 baptism. PET-C-1754b has "Kohmeiers", not "Hofmeiers". PET-D-1745a is Friderich
-Wilhelm, not Henrich Wilhelm. PET-M-1790d and PET-M-1802a both name brides from Meißen at
+**Readings that change a family.** PET-M-1790d and PET-M-1802a both name brides from Meißen at
 Evesen No. 21, perhaps the same woman. FRI-B-1828a looks like "Blauke" or "Blaake", not
 "Bleeke".
 
@@ -134,7 +132,7 @@ Update, 27 December, pull request 15: no longer on the page: "Söst".
 ### logs/petzen-kirchenbuecher-log.md and next-todo/jfweiland-married-1769-questions.md
 
 Typos: "Log of Reviewed of", "Henirch"; "Bor nad" in the title. The question in the second file
-can now be answered in part: PET-C-1754b, read as "Kohmeiers", is probably the confirmation of
+can now be answered in part: PET-C-1754b, read as "[L?]ohmeiers", is possibly the confirmation of
 the son of Johann Friderich Weiland of Evesen No. 20.
 
 ### root/nachträge.md and root/significance-of-nachträge.md
@@ -892,7 +890,7 @@ Update, 27 December, pull request 15: no longer on the page: "Henirch".
 
 ### petzen/PET-C-1764a.md
 
-**Entry 4 reads "Lohmeier", not "Hofmeier"; the word above it reads "Scheife[r]".** **Entry 5
+In entry 4 the word above the name reads "Scheife[r]". **Entry 5
 is "Cord Pape", not "Carl Pape"** (compare the C-a-r-l of entries 3 and 6). "Petzen" is written
 "Pezen" both times. In the translation Klodthacke is listed twice, once still in German, and
 the caption is repeated.
@@ -2114,15 +2112,6 @@ was the widow of Bünte of Nammen. This fits the sponsor Johan Henrich Rust in 1
 
 Update, 27 December: this page has been deleted, because PET-M-1745a has the same marriage.
 
-### petzen/PET-D-1745a.md
-
-**The boy is "Friderich Wilhelm", not "Henrich Wilhelm".** The name is struck out at the end of
-the line and written again above it. The age is "2 Jahr 16" and probably a W for Wochen, at the
-edge. The title and Record need the same change. The day is blotted, so 28 is uncertain. Typos:
-"Henirch", "Wilhem".
-
-Update, 27 December, pull request 15: no longer on the page: "Henirch", "Wilhem".
-
 ### petzen/PET-M-1746a.md
 
 No image on the page. The same marriage is on PET-M-1746b. The translation has "Sabine", the
@@ -2171,14 +2160,6 @@ Update, 27 December, pull request 15: no longer on the page: "beedigen".
 
 "Weiland" is "Weilands", "Evesen" is "Eversen", "Monats" is "Monath". The stated age, 5 months
 2 weeks, does not fit the baptism on 5 April 1747 (7 months); worth a note.
-
-### petzen/PET-D-1748a.md
-
-**The age is 10 years, not 18: "10 Jahr".** This fits the baptism of Sophia Margareta Weiland
-on 27 May 1738 (PET-B-1738b) and confirms that Johann Friederich Weiland was that child's
-father. Typos: "daugher", "Joahnn", "Joh,".
-
-Update, 27 December, pull request 15: no longer on the page: "daugher", "Joahnn".
 
 ### petzen/PET-M-1749a.md
 
@@ -2283,14 +2264,6 @@ the place "Bernbusch".
 
 Update, 27 December, pull request 15: no longer on the page: "1758 Baptism of Jobst Heinrich
 Weiland".
-
-### petzen/PET-C-1754b.md
-
-**The word in brackets is "Kohmeiers", not "Hofmeiers".** It is the name of the farm or of the
-mother's family (Cohmeyer), so "son of the estate steward" is wrong. He is probably a son of
-Johann Friderich Weiland and Anna Maria Elisabeth Cohmeiers (PET-M-1734a).
-
-Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-B-1755c.md
 
@@ -2918,12 +2891,6 @@ Update, 27 December: the note about "+1849" and Tegtmeyern is removed.
 
 Update, 27 December, pull request 15: no longer on the page: "Berenbush".
 
-### petzen/PET-M-1790d.md
-
-**The place is written "Meißen" with a clear ß, not "Meisen". That speaks for Meißen near
-Minden: in PET-B-1785a the same clerk writes "Meinsen" with an n.** The note that calls Meinsen
-"more likely" should be reconsidered.
-
 ### petzen/PET-B-1790a.md
 
 Correct; "Sophie Maria" is "Sophia Maria" and "Mönchhoffs" looks like "Monckhoffs". "al." is a
@@ -3117,15 +3084,10 @@ between the Meinsen groom and the Evesen family.
 Correct as it stands: it takes the 1735 burial for Margaretha Elisabeth, which PET-B-1729a
 should follow.
 
-### petzen/weiland-family-groups/1731-jobst-henrich.md
-
-The boy buried in 1745 is "Friderich Wilhelm", not a second "Henrich Wilhelm" (PET-D-1745a).
-
 ### petzen/weiland-family-groups/1734-johann-friderich.md
 
 **The images settle two of the open points. The 1748 burial gives the age as 10, not 18, which
 fits the 1738 baptism. The 1738 entry says that Weiland had Cohmeyer's daughter as his wife.**
-The 1754 confirmation reads "Kohmeiers", not "Hofmeier's", so Friederich Wilhelm fits here too.
 "Bodecker" in 1741 may be the trade of cooper. The mother is "Cohmeiers", not "Cohmiers".
 
 ### petzen/weiland-family-groups/1745-henrich.md
@@ -3149,7 +3111,7 @@ Update, 27 December, pull request 16: corrected from the image.
 
 ### petzen/weiland-family-groups/1776-johann-heinrich-no21.md and 1802-albrecht.md
 
-**The 1790 bride is from "Meißen", not Meinsen, and the 1802 widow, née Vogt, is "aus Meißen"
+**The 1790 bride is from "Meißen", and the 1802 widow, née Vogt, is also "aus Meißen"
 and lived at Evesen No. 21. The place and the house now agree, which strengthens your idea that
 they are one woman.** Both surnames, Harren and Vogt, are clear in the images, so neither is a
 misreading; one may be a farm name (a guess). The note that the 1790 Facts give No. 24 is out
