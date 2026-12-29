@@ -453,17 +453,6 @@ the image shows 8.
 
 Update, 27 December, pull request 15: small corrections made on this page.
 
-### frille/FRI-B-1839a.md
-
-**First sponsor reads "Heinrich Rösener"** (last letter abbreviated), not "[Röseme]". **Mother
-is "Christine Luise", not "Christian Luise"**; image probably "von Beerenbusch". Father:
-"Einl." for *Einlieger*. Image has "Abds", not "Abends". "zwanzigten" should be "zwanzigsten".
-Typo: "fromu".
-
-Update, 27 December, pull request 15: no longer on the page: "fromu".
-
-Update, 27 December, pull request 16: no longer on the page: "Christian Luise".
-
 ### frille/FRI-B-1841a.md
 
 Second sponsor probably reads "Christine Sophie **Kemenah**" (uncertain; the first letter could
