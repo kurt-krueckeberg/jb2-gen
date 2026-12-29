@@ -2,7 +2,6 @@
 
 ## 2. To check in Archion
 
-- PET-B-1798a: January in the text, February in the Facts. See page 135.
 - PET-B-1713a: 1713 in the title, 1714 in the Record.
 - Image number, text or file name: PET-D-1712a (132 or 131), PET-D-1764a (188 or 189), PET-D-1767a
   (192 or 194), PET-C-1755a (313 or 310).
