@@ -20,8 +20,9 @@ The baptism of Catherina Margarethe Bleeck  is found on image
 ## Translation
 
 ```{div}
-
-
+On 21 January, Henrich Bleeck of Evesen had a daughter baptized, who was named Catharina
+Margaretha. The godmothers were the father's sister from Meissen and the mother's sister from
+Evesen.
 ```
 
 ## Citation
