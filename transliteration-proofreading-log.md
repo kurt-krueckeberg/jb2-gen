@@ -57,7 +57,7 @@ and the margin of PET-B-1782b has the same date (1804, not 1807). PET-M-1758a an
 have a wrong date in the Facts table.
 
 **Other wrong dates.** PET-B-1729a is 8 May. PET-D-1764c is 11 November. PET-D-1778a is 27
-July. FRI-B-1830a is 9 December. PET-B-1765a is probably 1764, and PET-D-1775b probably 1776.
+July. FRI-B-1830a is 9 December. PET-D-1775b is probably 1776.
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
@@ -109,8 +109,6 @@ corrected in pull request 15.)
 "from is", "of not specified" or "The ???? baptism of": PET-B-1648a, 1651a, 1710b, 1747c,
 1770a, 1784a, PET-C-1707a, 1749a and PET-D-1650a, 1678a, 1693a, 1761d, 1773e, 1784b. (Update,
 27 December: filled in with pull request 15.)
-
-**The same record on two pages.** PET-B-1764a and 1765a.
 
 ## Findings page by page
 
@@ -2256,15 +2254,6 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 The Record section holds no text.
 
-### petzen/PET-B-1764a.md
-
-No image on the page. **The same baptism, from the same image 208, is on PET-B-1765a; 1764 is
-the likelier year. The Record says 2 February; the entry has 26 February.** The note breaks off
-after "his family live". The label is "PET-M-1764a" and the citation gives two sets of years
-("1641-1784 1785-1827").
-
-Update, 27 December, pull request 15: no longer on the page: "1641-1784 1785-1827".
-
 ### petzen/PET-B-1764b.md
 
 **The transliteration has "wurde der Mutters Bruder Mönckhoff oder Jägers"; the entry has "war
@@ -2292,13 +2281,6 @@ probably the Anna Maria baptized on 1 September 1754 (PET-B-1754a), who would ha
 translation need the same change.
 
 Update, 27 December, pull request 16: corrected from the image.
-
-### petzen/PET-B-1765a.md
-
-**The year is probably 1764, not 1765.** The entry is on image 208, the same image as the
-baptism of 22 January 1764 (PET-B-1764b), while February 1765 is on image 210 (PET-B-1765b).
-The father's marriage and her age at burial in August 1767 also fit 1764 better. Please check
-the year at the top of the page.
 
 ### petzen/PET-B-1765b.md
 

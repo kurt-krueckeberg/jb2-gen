@@ -16,7 +16,7 @@
   - Berenbusch
   - - Frau Steding of Evesen
     - Frau Wobking of Röcke
-    - Mönckhoff of Evesen
+    - Frau Mönckhoff, formerly Pichtsmeier, of Evesen
 ```
 
 ```{important}
@@ -29,7 +29,7 @@ and his family live.
 ## Record
 
 The 26 February, 1764, baptism record for Anna Philippine Sophia Weiland is on
-{ref}`image 208 <PET-M-1764a>` of the Petzen *Verzeichnis
+{ref}`image 208 <PET-B-1764a>` of the Petzen *Verzeichnis
 der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img208-weiland2.jpg
@@ -41,7 +41,7 @@ der Getauften und Konfirmierten 1641-1784*.
 ```{div}
 :class: doc-text
 d 26t Febr Anna Philippina Sophia Weilands des Schneiders Ludwig
-Weilands Einliegers in Bärenbusch eheliche Tochter. Gevattern waren Stedings
+Weilands Einliegers in Bärenbusch eheleibl. Tochter. Gevattern waren Stedings
 aus Evesen, Wobkings aus Röcke, und Mönckhoffs ol: Pichtsmeier aus Evesen
 Ehefrauen.
 ```
@@ -51,14 +51,14 @@ Ehefrauen.
 ```{div}
 :class: doc-text
 On February 26, Anna Philippina Sophia Weiland, the legitimate daughter of
-Ludwig Weiland, a tailor and lodger in Bärenbusch, was baptized. The
+Ludwig Weiland, a tailor and lodger in Bärenbusch, [was baptized]. The
 sponsors were the wives of Steding of Evesen, Wobking of Röcke, and
 Mönckhoff, formerly Pichtsmeier, of Evesen.
 ```
 
 ## Citation
 
-(PET-M-1764a)=
+(PET-B-1764a)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/cc0c20fac1/> : 18 Aug. 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
