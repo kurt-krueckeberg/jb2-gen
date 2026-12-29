@@ -13,16 +13,17 @@ The baptism of Catherina Margarethe Bleeck  is found on image
 ## Transliteration
 
 ```{record}
-3  den 21. January hatt Henrich Bleeck auß Eversen eine Tochter tauffen lassen
-   so Catharina Margaretha genandt und sind die Gevatterinnen gewesen der
-   Vaters Schwester auß Meißen und der Mutters Schwester aus Evesen
+3  den 21 Januarÿ hatt Henrich Bleeck auß Eversen eine Tochter tauffen laßen
+   so Catharina Margaretha genandt und sind die Gevatterinnen gewesen de[ß]
+   Vaters Schwester auß Meißen und der Mutter Schwester auß Eve[r]s[en]
 ```
+
 ## Translation
 
-```{div}
-On 21 January, Henrich Bleeck of Evesen had a daughter baptized, who was named Catharina
-Margaretha. The godmothers were the father's sister from Meissen and the mother's sister from
-Evesen.
+```{record}
+3  On 21 January, Henrich Bleeck of Evesen had a daughter baptized, who was
+   named Catharina Margaretha. The godmothers were the father's sister from
+   Meissen and the mother's sister from Evesen.
 ```
 
 ## Citation
