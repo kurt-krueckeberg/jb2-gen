@@ -2,8 +2,8 @@
 
 ## Record
 
-The 1768 confirmation of Ilse Margaretha Weilands from Berenbusch is on {ref}`image 315
-<PET-C-1768a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1768 confirmation of Ilse Margaretha Weilands from Berenbusch is on {ref}`image 315 <PET-C-1768a>`
+of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
 ```{figure} images/petzen-band1a-img315-weiland2.png
 :class: image-override
