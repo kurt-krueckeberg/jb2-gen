@@ -2,9 +2,14 @@
 
 ## Record
 
-The 1768 confirmation of Ilse Margaretha Weilands from Berenbusch is on {ref}`image 315 <PET-C-1768a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1768 confirmation of Ilse Margaretha Weilands from Berenbusch is on {ref}`image 315
+<PET-C-1768a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
+```{figure} images/petzen-band1a-img315-weiland2.png
+:class: image-override
 
+Confirmation of Ilse Margaretha Weilands of Berenbusch 
+```
 
 ## Transliteration
 
@@ -12,8 +17,6 @@ The 1768 confirmation of Ilse Margaretha Weilands from Berenbusch is on {ref}`im
 :class: doc-text
 Friederich Wilhelm Weiland aus Berenbusch
 ```
-
-
 
 ## Translation
 
@@ -26,6 +29,7 @@ Friederich Wilhelm Weiland of Berenbusch
 
 (PET-C-1768a)=
 
-"Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<https://www.archion.de/p/88fcbde3e9/> : 26 August), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784, image 315 of 322
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion*
+(<https://www.archion.de/p/88fcbde3e9/> : 26 August), path: Niedersachsen > Niedersächsisches
+Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe >
+Petzen > Verzeichnis der Getauften und Konfirmierten 1641-1784, image 315 of 322
