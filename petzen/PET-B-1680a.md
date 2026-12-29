@@ -31,7 +31,7 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 ```{div}
 :class: doc-text
 Wolter Weilandt zu Petzen, Söhnlein, Hans Hinrig getauft
-den 21 Decemb:, gefattern, Hans [Bradschader?], der Krüs:er, und Johann Däher zu Petzen
+den 2[5?] Decemb:, gefattern, Hans [Bradschader?], der Krüs:er, und Johann Däher zu Petzen
 ```
 
 The date in this record is a Julian date, 10 days earlier than our current calendar.
@@ -42,7 +42,7 @@ Holy Roman Empire. For the details, see {ref}`petzen-julian-dates`.
 
 ```{div}
 :class: doc-text
-Wolter Weilandt of Petzen, [his] little son Hans Hinrig, was baptized on 21
+Wolter Weilandt of Petzen, [his] little son Hans Hinrig, was baptized on 2[5?]
 December. Sponsors: Hans [Bradschäder?], the furrier, and Johann Däher of
 Petzen.
 ```

@@ -32,7 +32,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-B-1679b](../PET-B-1679b.md), [PET-D-1679a](../PET-D-1679a.md)
 * - Child
   - Hans Hinrig → [1702 family](1702-hans-hinrich.md)
-  - bap. 21 Dec 1680; bur. 13 Feb 1718, aged 37 y 6 w
+  - bap. 2[5?] Dec 1680; bur. 13 Feb 1718, aged 37 y 6 w
   - [PET-B-1680a](../PET-B-1680a.md), [PET-D-1718a](../PET-D-1718a.md)
 * - Child
   - Johan Tönnis → [1708 family](1708-johan-toennis.md)

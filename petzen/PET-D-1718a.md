@@ -33,7 +33,7 @@ Julian.**
 So the calculated birth date is **22 December 1680 (Julian)**.
 
 In fact, a **Hans Henrig Weiland** was born in December of 1680. The
-precise day cannot be deciphered. See Hans Henrig Weiland's [1680 baptism record](PET-B-1680a.md).
+day of his baptism is hard to read, but is probably the 25th. See Hans Henrig Weiland's [1680 baptism record](PET-B-1680a.md).
 ```
 
 ## Translation

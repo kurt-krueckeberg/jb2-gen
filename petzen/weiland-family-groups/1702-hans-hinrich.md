@@ -12,7 +12,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - Sources
 * - Father
   - Hans Hinrich (Hans Henrich) Weiland of Petzen, later Berenbusch
-  - bap. 21 Dec 1680; bur. 13 Feb 1718, aged 37 y 6 w
+  - bap. 2[5?] Dec 1680; bur. 13 Feb 1718, aged 37 y 6 w
   - [PET-B-1680a](../PET-B-1680a.md), [PET-D-1718a](../PET-D-1718a.md)
 * - Mother
   - Anna Margaretha Sander of Berenbusch
