@@ -2,7 +2,6 @@
 
 ## 2. To check in Archion
 
-- PET-C-1779a: the title has Johann Heinrich Ludowig, the text Heinrich Ludowig. There is no image.
 - PET-B-1765a: 1765, or rather 1764? PET-B-1764a has the same record under 1764, so one of the two
   pages can go.
 - PET-D-1775b: January 1775, or rather January 1776? The parents married in April 1774. The entry

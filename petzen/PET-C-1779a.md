@@ -2,24 +2,27 @@
 
 ## Record
 
-The 1779 confirmation of Johann Heinrich Ludowig Weiland from Peezen is on {ref}`image 319 <PET-C-1779a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
+The 1779 confirmation of Johann Heinrich Ludowig Weiland from Peezen is on
+{ref}`image 319 <PET-C-1779a>` of the Petzen *Verzeichnis der Getauften und Konfirmierten 1641-1784*.
 
+```{figure} images/petzen-band1a-img319-weiland.png
+:class: image-override
 
+Confirmation of Johann Heinrich Ludowig Weiland
+```
 
 ## Transliteration
 
 ```{div}
 :class: doc-text
-Heinrich Ludowig Weiland Peezen
+Johann Heinrich Ludowig Weiland Peezen
 ```
-
-
 
 ## Translation
 
 ```{div}
 :class: doc-text
-Heinrich Ludowig Weiland, Peezen
+Johann Heinrich Ludowig Weiland, Peezen
 ```
 
 ## Citation
