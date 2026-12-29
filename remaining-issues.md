@@ -37,7 +37,11 @@
 
 Kurt should review logs/petzen-kirchenbuecher-log.md, for the things it says to do.
 
-## 7. Decide about myst.yml Issues
+## 7. Create "Family Relationships and Other Facts"?
+
+For those transliteration/translation markdown pages that currently don't have them.
+
+## 8. Decide about myst.yml Issues
 
 This section of myst.yml does not concern church records. It should likely go in another
 JB2 project, maybe in jb2-ancestry.
