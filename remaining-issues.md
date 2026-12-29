@@ -2,8 +2,6 @@
 
 ## 2. To check in Archion
 
-- PET-D-1775b: January 1775, or rather January 1776? The parents married in April 1774. The entry
-  also abbreviates more than the text shows.
 - PET-B-1798a: January in the text, February in the Facts. See page 135.
 - PET-B-1713a: 1713 in the title, 1714 in the Record.
 - Image number, text or file name: PET-D-1712a (132 or 131), PET-D-1764a (188 or 189), PET-D-1767a

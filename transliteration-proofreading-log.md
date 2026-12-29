@@ -57,7 +57,7 @@ and the margin of PET-B-1782b has the same date (1804, not 1807). PET-M-1758a an
 have a wrong date in the Facts table.
 
 **Other wrong dates.** PET-B-1729a is 8 May. PET-D-1764c is 11 November. PET-D-1778a is 27
-July. FRI-B-1830a is 9 December. PET-D-1775b is probably 1776.
+July. FRI-B-1830a is 9 December.
 The dates of confirmation need correcting in PET-C-1817b and 1820a. The note in PET-B-1812b is
 a baptism in 1779, not a death in 1879.
 
@@ -2506,13 +2506,6 @@ Correct in content; "Unzuchte" is "Unzucht", "Ilse" is "Ilsa".
 
 "Weilandts" is "Weilandt". "Engbrüstigkeit" is shortness of breath or asthma (you have
 "shortness of breath" in PET-D-1814a); "emphysema" is too specific.
-
-### petzen/PET-D-1775b.md
-
-**The burial year needs checking: the parents married on 24 April 1774 and the entry is on
-image 216, after the burial of February 1775 on image 214, so January 1776 is more likely than
-January 1775.** The page abbreviates more than your text shows ("Soph. Phil: Eleon:", "Wilh:",
-"11t W.").
 
 ### petzen/PET-M-1776a.md
 
