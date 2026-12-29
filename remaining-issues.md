@@ -4,7 +4,7 @@
 
 **Claude is unsure of these**
 
-- PET-D-1805a: "[geb.] Krückeberg" → "verehl.", her married name? Also "[Mann]" → "Maurer", mason.
+- PET-D-1805a: "[Mann]" → "Maurer", mason.
 - PET-B-1680a: 21 December → 25 December?
 
 **Small additions**
