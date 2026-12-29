@@ -94,7 +94,7 @@ project:
             - file: petzen/explanatory-notes.md
             - file: petzen/PET-B-1710a.md
             - file: petzen/PET-B-1712a.md
-            - file: petzen/PET-B-1713a.md
+            - file: petzen/PET-B-1714a.md
             - file: petzen/PET-B-1716a.md
             - file: petzen/PET-B-1718a.md
             - file: petzen/PET-B-1721a.md
@@ -316,7 +316,7 @@ project:
             - file: petzen/PET-C-1711b.md
             - file: petzen/PET-M-1712a.md
             - file: petzen/PET-D-1712a.md
-            - file: petzen/PET-B-1714a.md
+            - file: petzen/PET-B-1714b.md
             - file: petzen/PET-B-1715a.md
             - file: petzen/PET-C-1716b.md
             - file: petzen/PET-D-1717a.md

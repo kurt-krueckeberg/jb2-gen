@@ -1,51 +1,37 @@
-# 1714 Johann Henrich Weÿland of Nammen Baptized
-
-## Family and Other Facts
-
-```{list-table}
-:header-rows: 1
-
-* - Father
-  - Residence
-  - Son
-  - Sponsor
-* - Johann Weÿlandt
-  - Nammen
-  - Johann Henrich Weÿland 
-  - Johann Brandt
-```
+# 1714 Catherina Margarethe Bleeck Baptism
 
 ## Record
 
-The baptism of Johann Henrich Weiland from Nammen is on {ref}`image 122 <PET-B-1714a>`
-of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
-1641-1784*.
+The baptism of Catherina Margarethe Bleeck  is found on image
+{ref}`121 <PET-B-1713a>`, right side of the page, entry #3 for 1714:
 
-```{figure} images/petzen-band1a-img122.jpg
+## Baptism Image
+```{figure} images/petzen-band1a-img121.jpg
 :class: image-override
 ```
 
 ## Transliteration
 
 ```{record}
-27  den 2 Novembr hatt Johann Weÿlandt auß Nammen ein Sohn
-    tauffen laßen, welcher von Johann Brandt auß Nammen Johann Hen-
-    rich genandt worden.
+3  den 21. January hatt Henrich Bleeck auß Eversen eine Tochter tauffen lassen
+   so Catharina Margaretha genandt und sind die Gevatterinnen gewesen der
+   Vaters Schwester auß Meißen und der Mutters Schwester aus Evesen
 ```
-
 ## Translation
 
-```{record}
-27  On 2 November, Johann Weÿlandt of Nammen had a son baptized, who was
-    named Johann Henrich by Johann Brandt of Nammen.
+```{div}
+
+
 ```
 
 ## Citation
 
-(PET-B-1714a)=
+(PET-B-1713a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, *Archion* (<https://www.archion.de/p/399781b182/> : 7 July
-2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
+with images, *Archion* (<https://www.archion.de/p/9aeae5801b> : 4 May
+2025), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784, image 122 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 121 of 322,
+left hand page, 3rd entry.
+
