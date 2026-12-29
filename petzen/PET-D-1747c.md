@@ -2,7 +2,8 @@
 
 ## Record
 
-The 7 April 1747 burial of Unnamed Stillborn Weiland daughter from Evesen is on {ref}`image 167 <PET-D-1747c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 7 April 1747 burial of Unnamed stillborn Weiland daughter from Evesen is on {ref}`image 167
+<PET-D-1747c>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img167-weiland2.png
 :class: image-override
@@ -12,7 +13,7 @@ The 7 April 1747 burial of Unnamed Stillborn Weiland daughter from Evesen is on 
 
 ```{div}
 :class: doc-text
-Eodem dessen Sohn Harm Henrich Weiland ein todtgeborene Töchterlein beerdigen lassen.
+Eodem dessen Sohn Harm Henrich Weiland ein todtge-geborn[e?] [sic, for todtgeborne] Töchterlein beerdigen lassen.
 ```
 
 ## Translation
