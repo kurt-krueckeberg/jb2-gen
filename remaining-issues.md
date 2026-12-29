@@ -2,7 +2,6 @@
 
 ## 2. To check in Archion
 
-- PET-D-1747c: the image ends before this entry. A longer cutting is needed.
 - PET-C-1768a: the title names Ilse Margaretha, the text Friederich Wilhelm. There is no image, and
   the access date has no year.
 - PET-C-1779a: the title has Johann Heinrich Ludowig, the text Heinrich Ludowig. There is no image.
