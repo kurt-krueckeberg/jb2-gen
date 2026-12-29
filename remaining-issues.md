@@ -2,8 +2,6 @@
 
 ## 2. To check in Archion
 
-- PET-C-1768a: the title names Ilse Margaretha, the text Friederich Wilhelm. There is no image, and
-  the access date has no year.
 - PET-C-1779a: the title has Johann Heinrich Ludowig, the text Heinrich Ludowig. There is no image.
 - PET-B-1765a: 1765, or rather 1764? PET-B-1764a has the same record under 1764, so one of the two
   pages can go.
