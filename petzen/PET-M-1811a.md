@@ -21,8 +21,7 @@
 * - Fact
 * - Bride is the daughter of the late Friedrich Weiland, a lodger in
     Bärenbusch
-* - The bride and groom were not virgins, and the bride might have been
-    pregnant.
+* - The bride had previously had relations with the bridegroom.
 ```
 
 ## Record 
@@ -65,7 +64,7 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
      Bärenbusch. Luth. Conf.
      u. jetzt 25 Jahr alt
   - sind in der Kirche zu
-      Petzen u. zu Bückeburg proclamiert
+      Petzen u. zu Bückeburg proclamirt
       d. 17. u. 24
       Febr. u. d. 3 März
   - u. kopulirt d. 17t März

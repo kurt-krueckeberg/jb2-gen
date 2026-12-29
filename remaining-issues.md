@@ -6,7 +6,6 @@
 
 | Record | Correction |
 |---|---|
-| PET-M-1811a | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
 | PET-M-1784a | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
 | PET-M-1763a | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
 
