@@ -27,7 +27,9 @@
 - The pedigree PDF, for petzen/prospective-pedigree.md
 
 
-## 5. Ask Calude to od These Things
+## 5. Ask Calude to do These Things, Too.
 
-- Scan other folders than just frille and petzen that hasve church records and proofread them,
-  too., checking grammar, properly formatting, and correctness.
+- Scan other folders than just frille and petzen that have church records and proofread them,
+  too, in like manner, checking grammar, properly formatting, and correctness.
+- Scan all folders to ensure there are no TODO remaining in the markdown files that are
+  included in myst.yml.
