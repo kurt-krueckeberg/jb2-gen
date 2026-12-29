@@ -62,7 +62,7 @@
 ```{note}
 A Maria Elisabeth Raulfing also had a daughter, Philippine Eleonore, [baptized on April 12, 1784](PET-B-1784a.md).
 That record calls the father only "Heinrich Weiland", a farm servant in Peezen. He is probably this groom, but the
-record does not prove it.
+record does not prove it unequivocally.
 ```
 
 ## Record
