@@ -63,7 +63,7 @@ Page 513 entry 8
   - Hinterbliebene
   - [untitled]
 * - 8
-  - Joh: Hen: Krickeberg colon: n 19 in Evesen, Sohn des Joh Hen Kruckeberg in Berenb: n 10 u. der Christine Rösener aus Evesen [verh?] Kruckeb[erg]
+  - Joh: Hen: Krickeberg colon: n 19 in Evesen, Sohn des Joh Hen Kruckeberg in Berenb: n 10 u. der Christine Rösener aus Evesen ver[e]h Kruckeb[erg]
   - d 18ten März gestorb[en], begrab[en]: d 21ten
   - blutsturz
   - 38 Jahre
@@ -91,7 +91,7 @@ What was the father’s occupation? The remarks — if the transliteration i
   - Survivors
   - [untitled]
 * - 8
-  - Joh[ann] Hen[rich] Krickeberg hereditary tenant farmer: n 19 in Evesen, son of Joh[ann] Hen[rich] Kruckeberg in Berenb[usch] n 10 and Christine Rösener from Evesen [geb.] Kruckeb[erg]
+  - Joh[ann] Hen[rich] Krickeberg hereditary tenant farmer: n 19 in Evesen, son of Joh[ann] Hen[rich] Kruckeberg in Berenb[usch] n 10 and Christine Rösener from Evesen, married name Kruckeb[erg]
   - Died on March 18th, buried: on 21st
   - hemorrhage
   - 38 years old

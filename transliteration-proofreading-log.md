@@ -1099,11 +1099,8 @@ Update, 27 December, pull request 15: small corrections made on this page.
 **The bracketed word in the remarks is "Maurer" (mason), not "Mann":** "Er war ein stiller
 treuer fleißiger Maurer ein recht nützliches Mitglied der Gemeine." The translation should read
 "a quiet, loyal, hard-working mason", and the note's question about the occupation is then
-answered. **The word before the last "Kruckeb:" is probably "verehl." (verehelichte, married
-name)**, so the mother is Christine Rösener from Evesen, married name Krückeberg; the
-translation now has "[geb.]", which is the opposite. The surname in the entry is written
-"Krückeberg", not "Krickeberg" (title, Facts and transliteration). "Gemeinde" is written
-"Gemeine". Typos: "Jarhe", "Totes" for "Todes", "Hinterbliebende" for "Hinterbliebene".
+answered. The clerk wrote "Krickeberg" for the deceased; the title and Facts could have
+"Krückeberg". "Gemeinde" is written "Gemeine". Typos: "Jarhe", "Totes" for "Todes", "Hinterbliebende" for "Hinterbliebene".
 
 Update, 27 December, pull request 15: no longer on the page: "Jarhe", "Hinterbliebende".
 
