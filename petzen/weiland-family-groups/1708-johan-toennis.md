@@ -29,7 +29,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Child
   - Johann Henrich → [1748 family](1748-johann-henrich-nammen.md)
   - bap. 2 Nov 1714; m. 17 Oct 1748; bur. 17 Apr 1759, aged 44½
-  - [PET-B-1714a](../PET-B-1714a.md), [PET-M-1748a](../PET-M-1748a.md), [PET-D-1759b](../PET-D-1759b.md)
+  - [PET-B-1714b](../PET-B-1714b.md), [PET-M-1748a](../PET-M-1748a.md), [PET-D-1759b](../PET-D-1759b.md)
 * - Child
   - Catharina Maria
   - bap. 30 Jan 1718

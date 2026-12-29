@@ -3,7 +3,7 @@
 ## Record
 
 The baptism of Catherina Margarethe Bleeck  is found on image
-{ref}`121 <PET-B-1713a>`, right side of the page, entry #3 for 1714:
+{ref}`121 <PET-B-1714a>`, right side of the page, entry #3 for 1714:
 
 ## Baptism Image
 ```{figure} images/petzen-band1a-img121.jpg
@@ -26,7 +26,7 @@ The baptism of Catherina Margarethe Bleeck  is found on image
 
 ## Citation
 
-(PET-B-1713a)=
+(PET-B-1714a)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/9aeae5801b> : 4 May

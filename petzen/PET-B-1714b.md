@@ -17,7 +17,7 @@
 
 ## Record
 
-The baptism of Johann Henrich Weiland from Nammen is on {ref}`image 122 <PET-B-1714a>`
+The baptism of Johann Henrich Weiland from Nammen is on {ref}`image 122 <PET-B-1714b>`
 of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 1641-1784*.
 
@@ -42,7 +42,7 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 
 ## Citation
 
-(PET-B-1714a)=
+(PET-B-1714b)=
 
 "Archion Protestant Kirchenbücher Portal", database
 with images, *Archion* (<https://www.archion.de/p/399781b182/> : 7 July
