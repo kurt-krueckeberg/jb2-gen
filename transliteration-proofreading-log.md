@@ -679,17 +679,6 @@ Der Großvater". Place reads "Großen Heerse". Entry number 9 stands above the p
 Update, 27 December, pull request 15: no longer on the page: "illegitmate", "Trabe",
 "reisidence".
 
-### petzen/PET-B-1696a.md
-
-**The mother's second name reads "Ilsabeÿ", not "Elsbeÿ"**; the same form is clear in the first
-entry of the page (Catharina Ilsabeÿ), so the note needs changing. Surname "Notmeÿers", father
-"Kruckeberg". "unehelich gezeugtes". Image has "getauffdet" for "getauft" and "gefatter". **The
-date may not be 2 February.** The image has "2" and a second character, possibly 24 or 27, and
-the entries before and after are dated 24 February and 8 March. Worth checking on the full-size
-page.
-
-Update, 27 December, pull request 15: small corrections made on this page.
-
 ### petzen/PET-M-1727a.md
 
 Year: the title and table say 1727, the Record section says 28 September 1728; one is wrong.

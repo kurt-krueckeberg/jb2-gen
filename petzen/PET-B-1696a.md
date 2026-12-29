@@ -1,4 +1,4 @@
-# 1696 Hans Otto Kuckeberg/Krickeberg/Kruckeberg Baptism
+# 1696 Hans Otto Krückeberg Baptism
 
 ## Record
 
@@ -14,17 +14,17 @@ Parish, 1641-1784".
 
 ```{div}
 :class: doc-text
-Anna [Elsbeÿ] Notmaÿer, mit [Kuckeberg/Kruckeberg] aus dem Bückeburg,
-unehelichs gezeugtes Söhnlein Hans Otto, getauft
-den 2ten Februar.
-Gevatter: Notmaÿer in Berenbusch.
+Anna Ilsabeÿ Notmeÿers, mit Kruckeberg aus dem Bückeburg,
+unehelichs gezeugtes Söhnlein Hans Otto, getauffdet
+den 2[7?] Feb
+gefattern, Notmeÿer in Berenbusche.
 ```
 
 The date in this record is a Julian date, 10 days earlier than our current calendar. For when
 Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 
 ```{note}
-**Elsbeÿ** may be an form of Elsbeth or Elisabeth.
+**Ilsabeÿ** is a form of Elisabeth.
 ```
 
 ## Translation
@@ -32,10 +32,10 @@ Schaumburg-Lippe changed calendars, see {ref}`petzen-julian-dates`.
 ```{div}
 :class: doc-text
 
-Anna Elisabeth Notmaier, with Kückeberg from Bückeburg,
+Anna Ilsabeÿ Notmeier, with Krückeberg from Bückeburg,
 an illegitimately begotten little son named Hans Otto,
-baptized on February 2nd.
-Godparent: Notmaÿer in Berenbusch.
+baptized on February 2[7?].
+Godparent: Notmeier in Berenbusch.
 ```
 
 ## Citation

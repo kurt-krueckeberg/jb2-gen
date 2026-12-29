@@ -6,7 +6,6 @@
 
 | Record | Correction |
 |---|---|
-| PET-B-1696a | mother "Anna [Elsbeÿ]" → "Ilsabeÿ". |
 | PET-M-1811a | the bride "might have been pregnant" → the entry says only "geschwächt", that they had had relations before. |
 | PET-M-1784a | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
 | PET-M-1763a | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
@@ -15,7 +14,6 @@
 
 - PET-M-1773a: "Ilse Anna Maria Elisabeth" → "Jfr (maiden) Anna Maria Elisabeth"?
 - PET-D-1805a: "[geb.] Krückeberg" → "verehl.", her married name? Also "[Mann]" → "Maurer", mason.
-- PET-B-1696a: 2 February → 24 or 27 February?
 - PET-B-1680a: 21 December → 25 December?
 
 **Small additions**
