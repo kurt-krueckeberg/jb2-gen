@@ -2916,21 +2916,6 @@ Wobkings n. 2, are struck out; the page does not mention them. On the right-hand
 wrote the parents in the heading row by mistake and struck them out, so the headings for
 father, mother and residence are your additions.
 
-### petzen/PET-M-1811a.md
-
-**The marriage was on 17 March 1811, not 10 March: "u. kopulirt d. 17t März in der Kirche zu
-Petzen" (17 March 1811 was a Sunday, two weeks after the last banns).** Correct this in the
-Facts, Record, both tables. The words "in der Kirche zu Petzen" are missing. "Konfitenten" is
-"Confitenten", people who had come to confession. The bride may be the child baptized on 10
-July 1785 (PET-B-1785a): name and age fit. "The bride might have been pregnant": "geschwächt"
-says only that they had had relations; the note of the entry is not about a pregnancy. Typos:
-"procalmiert", "Bräütigams", "Phillipine", "commuincants", "son the late".
-
-Update, 27 December, pull request 15: no longer on the page: "procalmiert", "Bräütigams",
-"Phillipine", "commuincants", "son the late".
-
-Update, 27 December, pull request 16: no longer on the page: "Konfitenten".
-
 ### petzen/PET-B-1812b.md
 
 **The small note by Carl Friedrich Gottlieb Krückeberg reads "get. 18.4.79", baptized 18 April
