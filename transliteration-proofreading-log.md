@@ -1096,13 +1096,9 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-D-1805a.md
 
-**The bracketed word in the remarks is "Maurer" (mason), not "Mann":** "Er war ein stiller
-treuer fleißiger Maurer ein recht nützliches Mitglied der Gemeine." The translation should read
-"a quiet, loyal, hard-working mason", and the note's question about the occupation is then
-answered. The clerk wrote "Krickeberg" for the deceased; the title and Facts could have
-"Krückeberg". "Gemeinde" is written "Gemeine". Typos: "Jarhe", "Totes" for "Todes", "Hinterbliebende" for "Hinterbliebene".
-
-Update, 27 December, pull request 15: no longer on the page: "Jarhe", "Hinterbliebende".
+The clerk wrote "Krickeberg" for the deceased; the title and Facts could have
+"Krückeberg". "Gemeinde" is written "Gemeine". Typo: "Totes" for
+"Todes".
 
 ### petzen/PET-C-1806a.md
 

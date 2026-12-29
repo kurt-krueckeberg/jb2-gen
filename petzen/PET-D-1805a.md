@@ -10,7 +10,7 @@
 * - **Decedent’s Name**
   - Johann Henrich Krickberg
 * - **Occupation**
-  - Colon
+  - Colon, mason
 * - **Residence**
   - no. 19 Evesen
 * - **Marital Status**
@@ -24,7 +24,7 @@
 * - **Cause of Death**
   - hemorrhage
 * - **Remarks**
-  - He was a quiet true diligent [man] a very useful member of the parish
+  - He was a quiet true diligent mason a very useful member of the parish
 * - **Survivors**
   - wife and 3 children
 ```
@@ -69,12 +69,7 @@ Page 513 entry 8
   - 38 Jahre
   - verheÿrathet
   - Eine Wittwe u. 3 Kinder
-  - Er war ein stiller treuer fleißiger [Mann] ein recht nützliches Mitglied der Gemeinde
-```
-
-```{note}
-What was the father’s occupation? The remarks — if the transliteration is accurate — say he was a
-**Maurer**, a mason.
+  - Er war ein stiller treuer fleißiger Maurer ein recht nützliches Mitglied der Gemeinde
 ```
 
 ## Translation of Pages 512 and 513
@@ -97,7 +92,7 @@ What was the father’s occupation? The remarks — if the transliteration i
   - 38 years old
   - married
   - A widow and 3 children
-  - He was a quiet true diligent [man] a very useful member of the parish
+  - He was a quiet true diligent mason a very useful member of the parish
 ```
 
 ## Citation
