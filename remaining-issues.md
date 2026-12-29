@@ -37,3 +37,16 @@
 ## 6. For Kurt to do.
 
 Kurt should review logs/petzen-kirchenbuecher-log.md, for the things it says to do.
+
+## 7. Decide about myst.yml Issues
+
+This section of myst.yml does not concern church records. It should likely go in another
+JB2 project, maybe in jb2-ancestry.
+
+```yaml
+    - file: records/index.md
+      title: Civil, Land, Tax, and Emigration Records
+      children:
+        - file: records/emigration/jhk-aug-25-1849-emigration-notice.md
+        - file: records/emigration/wilhelm-weiland-aug-25-1849-emigration-notice.md
+```
