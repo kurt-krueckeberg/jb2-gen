@@ -33,3 +33,7 @@
   too, in like manner, checking grammar, properly formatting, and correctness.
 - Scan all folders to ensure there are no TODO remaining in the markdown files that are
   included in myst.yml.
+
+## 6. For Kurt to do.
+
+Kurt should review logs/petzen-kirchenbuecher-log.md, for the things it says to do.

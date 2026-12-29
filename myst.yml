@@ -28,7 +28,6 @@ project:
     - file: church-records/index.md
       title: Original Church Records
       children:
-        - file: logs/petzen-kirchenbuecher-log.md
         - file: root/nachträge.md
           children:
             - file: root/significance-of-nachträge.md
