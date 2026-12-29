@@ -13,7 +13,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 * - Father
   - Johann Henrich Weiland, innkeeper at Nammen
   - bap. 2 Nov 1714; bur. 17 Apr 1759, aged 44½
-  - [PET-B-1714a](../PET-B-1714a.md), [PET-D-1759b](../PET-D-1759b.md)
+  - [PET-B-1714b](../PET-B-1714b.md), [PET-D-1759b](../PET-D-1759b.md)
 * - Mother
   - Catharina Mysing, widow of Johann Bünte
   - m. 17 Oct 1748; possibly bur. 1 Feb 1761 as 'Anna Catharine Weilands of Bünte's place', aged 59
