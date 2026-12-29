@@ -27,8 +27,8 @@ In 1718: **13 February Gregorian = 2 February Julian.**
 
 **2 February 1718 − 37 years − 6 weeks (42 days) = 22 December 1680 Julian.**
 
-We know also that a Hanß Henrig Weiland was [baptized](PET-B-1680a.md) on December 21, 1680, the son of
-Wolter Weilandt of Peezen (Petzen). Thus the Hanß Henrig Weiland who was baptized on December 22, 1680, is
+We know also that a Hanß Henrig Weiland was [baptized](PET-B-1680a.md) on December 2[5?], 1680, the son of
+Wolter Weilandt of Peezen (Petzen). Thus the Hanß Henrig Weiland who was baptized on December 2[5?], 1680, is
 almost certainly the Hanß Henrich who was buried February 2, 1718.
 
 ## Record

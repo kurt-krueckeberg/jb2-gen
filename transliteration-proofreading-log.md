@@ -1096,13 +1096,9 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-D-1805a.md
 
-**The bracketed word in the remarks is "Maurer" (mason), not "Mann":** "Er war ein stiller
-treuer fleißiger Maurer ein recht nützliches Mitglied der Gemeine." The translation should read
-"a quiet, loyal, hard-working mason", and the note's question about the occupation is then
-answered. The clerk wrote "Krickeberg" for the deceased; the title and Facts could have
-"Krückeberg". "Gemeinde" is written "Gemeine". Typos: "Jarhe", "Totes" for "Todes", "Hinterbliebende" for "Hinterbliebene".
-
-Update, 27 December, pull request 15: no longer on the page: "Jarhe", "Hinterbliebende".
+The clerk wrote "Krickeberg" for the deceased; the title and Facts could have
+"Krückeberg". "Gemeinde" is written "Gemeine". Typo: "Totes" for
+"Todes".
 
 ### petzen/PET-C-1806a.md
 
@@ -1639,13 +1635,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-B-1680a.md
 
-**"Krüs:er" is "Krüger" (innkeeper), not furrier; the same innkeeper is a sponsor in 1679 and
-1684.** **The day may be 25, not 21:** the last digit has the raised flag this clerk writes on
-a 5 (compare "25 Martij" in PET-D-1683a); it is overwritten, so uncertain. "[Bradschader?]"
-remains uncertain. The last sponsor looks like "Dähne" rather than "Däher" (uncertain). Typos:
-"Thee dates", "followed my", "Getaufen".
-
-Update, 27 December: the typos "Thee dates" and "followed my" are gone.
+"[Bradschader?]" remains uncertain, perhaps "[Brandschader?]". Typo: "Getaufen".
 
 ### petzen/PET-D-1683a.md
 
@@ -1761,8 +1751,7 @@ PET-B-1789a.
 ### petzen/PET-D-1718a.md
 
 **The image number is given as 1367; it should be 136.** The place is "Berenbusch", not
-"Bernebusch". The note says the day of the 1680 baptism cannot be deciphered, while PET-B-1680a
-gives 21 December (I read perhaps 25; see there). Either way it agrees with the age at death.
+"Bernebusch".
 Typo: "Berenbsuch" (title).
 
 Update, 27 December, pull request 15: no longer on the page: "Bernebusch", "Berenbsuch".
@@ -1772,7 +1761,7 @@ Update, 27 December, pull request 15: no longer on the page: "Bernebusch", "Bere
 **"Seel." (the late) is written above the line and is missing: "den 1t Maÿ ist Seel. Hanß
 Henrich Weÿlandts auß Berenbusch filig posthumus getaufft".** "wurde" at the end is "worden".
 The child is named only "Henrich", so the title and Facts should not call him "Hanß Henrich".
-The baptism of the father is given once as 21 and once as 22 December 1680, and his burial as 2
+The burial of the father is given as 2
 February 1718 without "Julian". Typos: "Determing", "Henirch", "Bernebusch".
 
 Update, 27 December, pull request 15: no longer on the page: "Determing", "Henirch",

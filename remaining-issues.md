@@ -2,11 +2,6 @@
 
 ## 1. Suggested readings to review
 
-**Claude is unsure of these**
-
-- PET-D-1805a: "[Mann]" → "Maurer", mason.
-- PET-B-1680a: 21 December → 25 December?
-
 **Small additions**
 
 - PET-M-1808a: add a link to PET-B-1784a, an earlier child of the couple. Add a note that the
