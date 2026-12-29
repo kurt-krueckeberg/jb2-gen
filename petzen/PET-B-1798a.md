@@ -15,8 +15,8 @@
   - Jobst Heinrich Krückeberg
   - Anne Christine Philippine Eleonore Tegtmeÿer
   - No. 10 Bärenbusch
-  - 14 Feb. 1798
-  - 18 Feb. 1798
+  - 14 Jan. 1798
+  - 18 Jan. 1798
 ```
 
 ```{list-table} Baptism Sponsors
