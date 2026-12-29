@@ -12,7 +12,7 @@
 * - Johann Heinrich Weiland
   - Evesen no. 21
   - Anna Margaretha Harren 
-  - Meißen No. 1
+  - Meissen No. 1
 ```
 
 ## Record
@@ -35,8 +35,8 @@ The marriage of Johann Heinrich Weiland shown occurred on 17 October 1790:
 ```
 
 ```{note}
-The record clearly has "Meißen", with ß. This is most likely the village of Meißen near Minden,
-not Meinsen near Bückeburg.
+The record clearly has "Meißen", with ß. This is the village of Meissen near Minden, not
+Meinsen near Bückeburg.
 ```
 
 ## Translation
@@ -44,7 +44,7 @@ not Meinsen near Bückeburg.
 ```{div}
 :class: doc-text
 14) the 17th October Johann Heinrich Weiland from Evesen
-     No. 21 was married to maiden Anna Margaretha Harren from Meißen No. 1
+     No. 21 was married to maiden Anna Margaretha Harren from Meissen No. 1
 ```
 
 ## Citation

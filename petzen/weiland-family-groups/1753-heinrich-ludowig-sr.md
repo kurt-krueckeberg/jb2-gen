@@ -19,7 +19,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - m. 29 Apr 1753; bur. 25 Oct 1761, aged 31½
   - [PET-M-1753a](../PET-M-1753a.md), [PET-D-1761d](../PET-D-1761d.md)
 * - Mother (2nd)
-  - Anna Maria Rösener of Meinsen
+  - Anna Maria Rösener of Meissen
   - m. 26 Apr 1763; bur. 11 Nov 1764, aged 35½
   - [PET-M-1763a](../PET-M-1763a.md), [PET-D-1764c](../PET-D-1764c.md)
 * - Mother (3rd)
