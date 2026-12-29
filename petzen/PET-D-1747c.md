@@ -13,7 +13,8 @@ of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{div}
 :class: doc-text
-Eodem dessen Sohn Harm Henrich Weiland ein todtge-geborn[e?] [sic, for todtgeborne] Töchterlein beerdigen lassen.
+Eodem dessen Sohn Harm Henrich Weiland ein todtge-geborn[e?] [sic, for todtgeborne] Töchterlein
+beerdigen lassen.
 ```
 
 ## Translation
