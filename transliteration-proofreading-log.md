@@ -2863,10 +2863,7 @@ Update, 27 December, pull request 15: no longer on the page: "Philipiine".
 
 ### petzen/PET-M-1808a.md
 
-The house number in Röcke looks like 27 here, but it is clearly 21 in PET-M-1812c. The clerk
-first wrote another bride's details (Anna Marie Bahe, 29 years old, daughter of Carl Wilhelm
-Bahe) by mistake, struck them out and wrote the right ones above; the page does not say so. A
-first illegitimate child of the same couple is on PET-B-1784a.
+The house number in Röcke looks like 27 here, but it is clearly 21 in PET-M-1812c.
 
 ### petzen/PET-B-1808a.md
 
