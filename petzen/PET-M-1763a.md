@@ -14,7 +14,7 @@
   - Heinrich Ludewig Weiland
   - lodger in Berenbusch
   - Anna Maria Rösener
-  - Meisen 
+  - Meissen
 ```
 
 ## Record
@@ -28,7 +28,7 @@
 ```{div}
 :class: doc-text
 d 26t April Heinrich Ludewig Weiland Einliegers in Berenbusch mit Anna
-Maria Röseners aus Meisen.
+Maria Röseners aus Meißen.
 ```
 
 ## Translation
@@ -36,7 +36,7 @@ Maria Röseners aus Meisen.
 ```{div}
 :class: doc-text
 On April 26{sup}`th` Heinrich Ludewig Weiland Einlieger (lodger) in Berenbusch married Anna
-Maria Rösener from Meisen.
+Maria Rösener from Meissen.
 ```
 
 ## Citation

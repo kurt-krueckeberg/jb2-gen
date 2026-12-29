@@ -2,13 +2,6 @@
 
 ## 1. Suggested readings to review
 
-**These change a person, a family, an age or a place**
-
-| Record | Correction |
-|---|---|
-| PET-M-1784a | "Meisen" → "Meißen", as in PET-M-1790d. The image has an ß. |
-| PET-M-1763a | "Meisen" → "Meißen", also for Anna Maria Rösener on the family page 1753-heinrich-ludowig-sr.md. The image has an ß. |
-
 **Claude is unsure of these**
 
 - PET-M-1773a: "Ilse Anna Maria Elisabeth" → "Jfr (maiden) Anna Maria Elisabeth"?
@@ -38,7 +31,7 @@
 ## 3. Open questions
 
 - PET-M-1802a: is the bride the widow of Johann Heinrich Weiland of Evesen No. 21 (PET-M-1790d)?
-  Both brides are an Anna Margaretha from Meißen, but one is born Vogt, the other is called Harren.
+  Both brides are an Anna Margaretha from Meissen, but one is born Vogt, the other is called Harren.
 - PET-M-1808a: is Wilkening's house in Röcke No. 27 or No. 21? It is clearly 21 in PET-M-1812c.
 
 ## 4. Missing files

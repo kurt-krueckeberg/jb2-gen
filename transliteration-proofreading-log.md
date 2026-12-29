@@ -2271,8 +2271,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-M-1763a.md
 
-**The bride's place is "Meißen" (written with ß), not "Meisen".** The Record section holds no
-text.
+The Record section holds no text.
 
 ### petzen/PET-B-1764a.md
 
@@ -2706,8 +2705,8 @@ Update, 27 December, pull request 15: no longer on the page: "apprenctice".
 
 ### petzen/PET-M-1784a.md
 
-The bride is "Ilsabe" (or "Ilsabei") in the entry but "Else" in the Facts. "Meisen" is
-"Meißen". The entry number at the margin may be 7 rather than 2 (uncertain). The house number
+The bride is "Ilsabe" (or "Ilsabei") in the entry but "Else" in the Facts. The
+entry number at the margin may be 7 rather than 2 (uncertain). The house number
 at the edge may be 38 rather than 30 (uncertain). **The link "1745 marriage" goes to
 PET-B-1783a, a baptism; it should go to a 1745 marriage page (PET-M-1745a?).** Translation:
 "Weiland Bünte" for the father should show that Weiland is struck out. Typo: "Wilhelmn". The

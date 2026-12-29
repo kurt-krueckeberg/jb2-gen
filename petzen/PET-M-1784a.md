@@ -12,7 +12,7 @@
 * - Johann Friderich Wilhelm Bünte-Weiland 
   - Nammen 
   - Anna Catharine Else Prange 
-  - Meisen No. 3
+  - Meissen No. 3
 ```
 
 ## Record
@@ -47,7 +47,7 @@ in this 1784 record was their son.
 des Johan Heinrich {del}`Weilands` Büntens aus Nammen No 30
 ehel. Sohn mit Jfr Anna Catharine Ilsabe
 Prangen des Anton Friederich Prangen
-aus Meisen No 3 ehel Tochter copuliret
+aus Meißen No 3 ehel Tochter copuliret
 ```
 
 ## Translation
@@ -57,7 +57,7 @@ aus Meisen No 3 ehel Tochter copuliret
 2. On July 25, Johann Friderich Wilhelm Weiland [Bünte written above],
 legitimate son of Johan Heinrich Weiland Bünte of Nammen, No. 30, was
 married to the maiden Anna Catharine Ilsabe Prangen, legitimate daughter of
-Anton Friederich Prangen of Meisen, No. 3.
+Anton Friederich Prangen of Meissen, No. 3.
 ```
 
 ## Citation

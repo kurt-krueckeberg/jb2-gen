@@ -28,7 +28,7 @@ Translation
 :class: doc-text
 23 On the same day [9th October] was Henrich Bleeck[e]'s daughter from Evesen Anna Ilhabe getauft
 Godmothers. wives of Daniel Bruns, [uncertain] Hartmans aus Evesen, [uncertain]
-Bleeck from Meißen.
+Bleeck from Meissen.
 ```
 
 ## Citation

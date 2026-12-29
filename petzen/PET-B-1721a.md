@@ -26,7 +26,7 @@ Translation
 ```{div}
 :class: doc-text
 13 On April 20th the daughter of Henrich Bleeck from Ev[esen], Catharine Elisabeth,\
-   was baptized. Godmother wife of Bleeck from Meißen.
+   was baptized. Godmother wife of Bleeck from Meissen.
 ```
 
 ## Citation
