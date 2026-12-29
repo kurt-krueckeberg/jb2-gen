@@ -1,9 +1,5 @@
 # Remaining issues
 
-## 1. Suggested readings to review
-
-None left.
-
 ## 2. To check in Archion
 
 - PET-D-1747c: the image ends before this entry. A longer cutting is needed.
