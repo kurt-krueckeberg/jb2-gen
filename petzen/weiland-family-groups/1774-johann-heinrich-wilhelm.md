@@ -20,8 +20,8 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - [PET-M-1774a](../PET-M-1774a.md)
 * - Child
   - Anna Sophia Philippina Eleonora
-  - bur. 16 Jan 1775, in her 11th week
-  - [PET-D-1775b](../PET-D-1775b.md)
+  - bur. 16 Jan 1776, in her 11th week
+  - [PET-D-1776a](../PET-D-1776a.md)
 * - Child
   - Johann Heinrich Wilhelm
   - bap. 26 Oct 1777
@@ -32,6 +32,6 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 
 - The father's burial carries the marginal note 'baptized 7 Sep 1755, married 24 Apr 1774'.
 - The 1777 sponsor Otto Rust of Petzen No. 6 is the bride's father.
-- Anna Sophia Philippina Eleonora's baptism (c. late Oct 1774) is not in the folder.
+- Anna Sophia Philippina Eleonora's baptism (c. late Oct 1775) is not in the folder.
 
 [All prospective Weiland families](index.md)
