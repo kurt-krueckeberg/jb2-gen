@@ -16,7 +16,8 @@
   - Berenbusch
   - - Frau Steding of Evesen
     - Frau Wobking of Röcke
-    - Frau Mönckhoff, formerly Pichtsmeier, of Evesen
+    - Mönckhoff, formerly Pichtsmeier\
+      of Evesen  
 ```
 
 ```{important}
