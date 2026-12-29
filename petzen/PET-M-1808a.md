@@ -59,6 +59,12 @@
 
 ```
 
+```{note}
+A Maria Elisabeth Raulfing also had a daughter, Philippine Eleonore, [baptized on April 12, 1784](PET-B-1784a.md).
+That record calls the father only "Heinrich Weiland", a farm servant in Peezen. He is probably this groom, but the
+record does not prove it unequivocally.
+```
+
 ## Record
 
 The September 21, 1808, marriage of Jobst Heinrich Weiland is on {ref}`image 17 <PET-M-1808a>` of the Petzen
@@ -102,6 +108,11 @@ The continuation of marriage entry onto page 29:
   - In Gegenwart der Beichtenden u. des Küsters Crömer
   - der Bräutigam hat vor 19 Jahren mit der Braut eine uneheliche Tochter gezeugt, Namens Philippine, die
     noch jetzt am Leben ist. später verehel: Wilkening Nr: 27 [uncertain, possibly 21] in Röcke
+```
+
+```{note}
+The clerk first entered another bride: Anna Marie Bahe, aged 29, first legitimate daughter of Carl Wilhelm Bahe of
+Röcke. He struck out her details and wrote those of Marie Elisabeth Raulfing above them.
 ```
 
 ```{list-table} column headers and marriage entry No. 3

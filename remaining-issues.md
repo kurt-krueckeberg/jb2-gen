@@ -2,10 +2,7 @@
 
 ## 1. Suggested readings to review
 
-**Small additions**
-
-- PET-M-1808a: add a link to PET-B-1784a, an earlier child of the couple. Add a note that the
-  clerk first wrote another bride's details (Anna Marie Bahe) and struck them out.
+None left.
 
 ## 2. To check in Archion
 
