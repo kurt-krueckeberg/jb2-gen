@@ -50,7 +50,7 @@ The baptism of Philippine Caroline Christine Kruckebergen 1792, page 105.
 
 ```{note}
 In the baptism record the **“die alte Krückebergen als Großmutter (the old
-Krückeberg, as grandmother)”** most plausibly refers to **Ilse Anna Maria
+Krückeberg, as grandmother)”** most plausibly refers to **Anna Maria
 Elisabeth geb. Schakeln**, the second wife of Johann Heinrich Krückeberg,
 Jobst Heinrich Krückeberg’s father. She was the stepmother of Jobst
 Heinrich Krückeberg (whose mother, Anna Christine Elisabeth Seeger,

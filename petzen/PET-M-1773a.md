@@ -16,7 +16,7 @@
   - Nov. 7 1773
   - Berenbusch
 * - **Bride**
-  - Ilse Anna Marie Elisabeth geb. Schakel
+  - Anna Marie Elisabeth geb. Schakel
   - Nov. 7 1773
   - Päpinghausen
 ```
@@ -32,7 +32,7 @@
 
 ## Record
 
-The November 7, 1773, marriage of Johann Heinrich Krükkeberg from Bernbusch to Ilse Anna Maria Elisabeth
+The November 7, 1773, marriage of Johann Heinrich Krükkeberg from Bernbusch to Anna Maria Elisabeth
 geb. Schakel from Päpinghausen is on [image 61](PET-M-1773a.md), the last entry on the left-hand page (the pages
 are unnumbered), of the Petzen "Verzeichnis der Getrauten und Gestorbenen, 1641-1784".
 
@@ -51,7 +51,7 @@ ANNO 1773
 1) [omitted]
 
 2) d 7ten Novbr ist copuliert Johann Heinrich Kruckeberg
-          ein Wittwer aus Berenbusch mit Ilse Anna Maria
+          ein Wittwer aus Berenbusch mit Jfr Anna Maria
           Elisabeth geb. Schakeln aus Päpinghausen
 ```
 
@@ -70,7 +70,7 @@ ANNO 1773
 1) [omitted]
 
 2) The 7th Nov. Johann Heinrich Kruckeberg
-          a widower from Berenbusch married Ilse Anna Maria
+          a widower from Berenbusch married the maiden Anna Maria
           Elisabeth geb. Schakel from Päpinghausen
 ```
 

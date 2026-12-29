@@ -47,7 +47,7 @@ Reconstructed from the Weiland pages in the Petzen folder. Each page lists the p
 * - 1770
   - [Johann Christian Weiland & Christina Ilsabei Steding](1770-johann-christian.md)
 * - 1774
-  - [Johann Heinrich Wilhelm Weiland & Ilse Anna Philippina Margaretha Rust](1774-johann-heinrich-wilhelm.md)
+  - [Johann Heinrich Wilhelm Weiland & Anna Philippina Margaretha Rust](1774-johann-heinrich-wilhelm.md)
 * - 1776
   - [Johann Heinrich Weiland of Evesen No. 21 — three marriages](1776-johann-heinrich-no21.md)
 * - 1781

@@ -1,4 +1,4 @@
-# Johann Heinrich Wilhelm Weiland & Ilse Anna Philippina Margaretha Rust
+# Johann Heinrich Wilhelm Weiland & Anna Philippina Margaretha Rust
 
 Prospective family group reconstructed from the Petzen parish records in this folder. Entries marked *(possible)* rest on indirect evidence; see the notes.
 
@@ -15,7 +15,7 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - bap. 7 Sep 1755; bur. 7 Mar 1784, aged 28½
   - [PET-B-1755c](../PET-B-1755c.md), [PET-D-1784a](../PET-D-1784a.md)
 * - Mother
-  - Ilse Anna Philippina Margaretha Rust, daughter of Otto Rust of Petzen No. 6
+  - Anna Philippina Margaretha Rust, daughter of Otto Rust of Petzen No. 6
   - m. 24 Apr 1774
   - [PET-M-1774a](../PET-M-1774a.md)
 * - Child
