@@ -1635,12 +1635,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-B-1680a.md
 
-**"Krüs:er" is "Krüger" (innkeeper), not furrier; the same innkeeper is a sponsor in 1679 and
-1684.** "[Bradschader?]"
-remains uncertain. The last sponsor looks like "Dähne" rather than "Däher" (uncertain). Typos:
-"Thee dates", "followed my", "Getaufen".
-
-Update, 27 December: the typos "Thee dates" and "followed my" are gone.
+"[Bradschader?]" remains uncertain, perhaps "[Brandschader?]". Typo: "Getaufen".
 
 ### petzen/PET-D-1683a.md
 

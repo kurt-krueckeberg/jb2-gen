@@ -12,8 +12,8 @@
 * - Wolter Weilandt 
   - Peezen (Petzen)
   - Hans Hinrig Weilandt
-  - - Hans [Bradschader?], the furrier
-    - [Johann Däher?] of Peezen.
+  - - Hans [Bradschader?], the [innkeeper?]
+    - Johan Dähne of Peezen.
 ```
 
 ## Record
@@ -31,7 +31,7 @@ of the Petzen church register *Verzeichnis der Getaufen und Konfirmierten
 ```{div}
 :class: doc-text
 Wolter Weilandt zu Petzen, Söhnlein, Hans Hinrig getauft
-den 2[5?] Decemb:, gefattern, Hans [Bradschader?], der Krüs:er, und Johann Däher zu Petzen
+den 2[5?] Decemb:, gefattern, Hans [Bradschader?], der Krü[g]er, und Johan Dähne zu Petzen
 ```
 
 The date in this record is a Julian date, 10 days earlier than our current calendar.
@@ -43,7 +43,7 @@ Holy Roman Empire. For the details, see {ref}`petzen-julian-dates`.
 ```{div}
 :class: doc-text
 Wolter Weilandt of Petzen, [his] little son Hans Hinrig, was baptized on 2[5?]
-December. Sponsors: Hans [Bradschäder?], the furrier, and Johann Däher of
+December. Sponsors: Hans [Bradschäder?], the [innkeeper?], and Johan Dähne of
 Petzen.
 ```
 
