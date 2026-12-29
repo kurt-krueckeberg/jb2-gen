@@ -13,8 +13,8 @@ The 16 January 1776 burial of Anna Sophia Eleonore Weiland from Nordholtz is on
 ## Transliteration
 
 ```{record}
-2) d 16.  Jan. ist beerdigt Anna Sophia Philippina Eleonora Weilands, des Johann Heinrich
-          Wilhelm Weilands aus Nordholtz eheleibl. Tochter. Sie ist an den Schürckgen in der 11. Woche
+2) d 16.  Jan. ist beerdigt Anna Soph[ia] Phil[ippina] Eleon[ora] Weilands, des Johann Heinrich
+          Wilh[elm] Weilands aus Nordholtz eheleibl. Tochter. Sie ist an den Schürckgen in der 11. W[oche]
           gestorben.
 ```
 
@@ -22,7 +22,7 @@ The 16 January 1776 burial of Anna Sophia Eleonore Weiland from Nordholtz is on
 
 ```{div}
 "class: doc-text
-2) On Jan[uary] 16, Anna Sophia Philippina Eleonora Weiland was buried, the legitimate daughter of Johann Heinrich Wilhelm Weiland of Nordholz. She died of a febrile illness in her 11th week of life. 
+2) On January 16, Anna Sophia Philippina Eleonora Weiland was buried, the legitimate daughter of Johann Heinrich Wilhelm Weiland of Nordholz. She died of a febrile illness in her 11th week of life. 
 ```
 
 ## Citation
