@@ -27,7 +27,7 @@ Translation
 ```{div}
 :class: doc-text
 31 The 24th October the little son of Heinrich Bleeck from Evesen\
-     baptized. godfather [his?] Father in Mei[ßen]
+     baptized. godfather [his?] Father in Mei[ssen]
 ```
 
 ## Citation
