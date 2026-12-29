@@ -46,22 +46,22 @@ Translation of page header: **Born and Baptized in the year 1839**.
   - Heinrich Friederich
     Christian Bleeke
   - Achtzehnten (18)
-    Julÿ Abends zehn
+    Julÿ Ab[en]ds zehn
     (10) Uhr in Leeteln
   - Ehelich
   - Christian Friede-
-    rich Bleeke E[in]
+    rich Bleeke Einl.
     beÿ No. 13 in Leeteln
   - Christine Luise
     geb. Krücke-
-    berg aus Beeren-
+    berg von Beeren-
     busch
   - Leeteln
   - Ein und
-    zwanzigten
+    zwanzigst[en]
     (21) Julÿ
   - Schütz
-  - 1) Heinrich [Röseme]
+  - 1) Heinrich Rösene[r]
     2) Heinrich Rödenbeck
     3) Friederich Heine
     4) Heinrich Steinkamper
@@ -91,7 +91,7 @@ Translation of page header: **Born and Baptized in the year 1839**.
   - Leeteln
   - Twenty first (21) July
   - Schütz
-  - 1) Heinrich [Röseme]
+  - 1) Heinrich Rösene[r]
     2) Heinrich Rödenbeck
     3) Friederich Heine
     4) Heinrich Steinkamper
