@@ -4,7 +4,7 @@
 
 The 8 November 1747 burial of Charlotta Louisa Weiland from Evesen is on {ref}`image 167 <PET-D-1747d>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
-```{figure} images/petzen-band1b-img167-weiland2.png
+```{figure} images/petzen-band1b-img167-weiland3.png
 :class: image-override
 ```
 
