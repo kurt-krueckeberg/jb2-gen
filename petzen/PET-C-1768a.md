@@ -14,7 +14,7 @@ Confirmation of Ilse Margaretha Weilands of Berenbusch
 ## Transliteration
 
 ```{div}
-:class: doc-tex
+:class: doc-text
 Ilsa Margaretha Weilands aus Berenbusch
 ```
 
