@@ -4,7 +4,6 @@
 
 **Claude is unsure of these**
 
-- PET-M-1773a: "Ilse Anna Maria Elisabeth" → "Jfr (maiden) Anna Maria Elisabeth"?
 - PET-D-1805a: "[geb.] Krückeberg" → "verehl.", her married name? Also "[Mann]" → "Maurer", mason.
 - PET-B-1680a: 21 December → 25 December?
 

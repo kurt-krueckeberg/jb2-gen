@@ -886,10 +886,7 @@ Update, 27 December, pull request 15: small corrections made on this page.
 
 ### petzen/PET-M-1773a.md
 
-**"Ilse" most likely reads "Jfr." (*Jungfer*, an unmarried woman's title): "mit Jfr Anna Maria
-Elisabeth geb. Schækeln".** This would affect the bride's name in the tables, Record section
-and translation; please check on the full-size image. "Wittwer" is written above a crossed-out
-word ("Ehemann"). Image has "copuliret".
+"Wittwer" is written above a crossed-out word ("Ehemann"). Image has "copuliret" and "Schækeln".
 
 ### petzen/PET-B-1775b.md
 
