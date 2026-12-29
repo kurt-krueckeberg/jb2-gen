@@ -15,8 +15,6 @@ The 7 April 1747 burial of Unnamed Stillborn Weiland daughter from Evesen is on 
 Eodem dessen Sohn Harm Henrich Weiland ein todtgeborene Töchterlein beerdigen lassen.
 ```
 
-
-
 ## Translation
 
 ```{div}
@@ -29,5 +27,7 @@ On the same day [April 7], his son Harm Henrich Weiland had a stillborn little d
 (PET-D-1747c)=
 
 "Archion Protestant Kirchenbücher Portal", database 
-with images, *Archion* (<https://www.archion.de/p/8c493ba9b4/> : 11 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 167 of 239
+with images, *Archion* (<https://www.archion.de/p/c55cd16c0a/> : 11 September 2026), path:
+Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen
+Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getrauten und Gestorbenen 1641-1784,
+image 167 of 239
