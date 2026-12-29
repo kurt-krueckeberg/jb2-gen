@@ -14,15 +14,15 @@ Confirmation of Ilse Margaretha Weilands of Berenbusch
 ## Transliteration
 
 ```{div}
-:class: doc-text
-Friederich Wilhelm Weiland aus Berenbusch
+:class: doc-tex
+Ilsa Margaretha Weilands aus Berenbusch
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-Friederich Wilhelm Weiland of Berenbusch
+Ilsa Margaretha Weilands of Berenbusch
 ```
 
 ## Citation
