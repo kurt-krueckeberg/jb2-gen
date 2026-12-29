@@ -2,8 +2,11 @@
 
 ## 2. To check in Archion
 
-- Image number, text or file name: PET-D-1712a (132 or 131), PET-D-1764a (188 or 189), PET-D-1767a
-  (192 or 194), PET-C-1755a (313 or 310).
+- Image number, text or file name:
+  - PET-D-1712a (132 or 131)
+  - PET-D-1764a (188 or 189)
+  - PET-D-1767a (192 or 194)
+  - PET-C-1755a (313 or 310)
 
 ## 3. Open questions
 
