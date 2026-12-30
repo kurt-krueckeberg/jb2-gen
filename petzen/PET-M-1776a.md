@@ -3,7 +3,7 @@
 ## Record
 
 The May 5, 1776 marriage of Johann Heinrich Weiland from Evesen No. 21 to Sophia Elisabeth
-Aßweh from Peezen no. 6 is on {ref}`image 62 <PET-M-1776a>` of the Petzen
+Asweh from Peezen is on {ref}`image 62 <PET-M-1776a>` of the Petzen
 "Verzeichnis der Getrauten und Gestorbenen, 1641-1784".
 
 ```{figure} images/petzen-band1b-img62.jpg
