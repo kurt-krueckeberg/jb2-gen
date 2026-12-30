@@ -2,30 +2,19 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Johann Heinrich Weiland
-:header-rows: 1
-
-* - Name
-  - "Father"
-  - Residence
-* - 
-  - 
-  - 
-```
-
 ```{list-table} Decedent Facts
 :header-rows: 1
 
 * - Fact
   - Details
-* - 
-  - 
-* - 
-  - 
-* - 
-  - 
-* - 
-  - 
+* - **Status**
+  - Head of the household (Hausherr)
+* - **Cause of death**
+  - Consumption (tuberculosis)
+* - **Age at Death**
+  - 52
+* - **Residence**
+  - no. 21 Evesen
 ```
 
 ## Record
