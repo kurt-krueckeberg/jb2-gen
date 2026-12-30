@@ -55,7 +55,7 @@
 :header-rows: 1
 
 * - Facts
-* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 27 [uncertain, possibly 21] in Röcke: see [their 1812 marriage](PET-M-1812c.md).
+* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 21 in Röcke: see [their 1812 marriage](PET-M-1812c.md).
 
 ```
 
