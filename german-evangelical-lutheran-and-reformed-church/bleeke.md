@@ -78,12 +78,9 @@ The church registers can be downloaded as PDFs:
 
 These links relate to the North German Lutheran Church:
 
-- [Moellman family collection L188](https://www.in.gov/library/finding-aid/L188_Moellmann_Family_Collection.pdf) from:
-
-  Rare Books and Manuscripts  
-  140 North Senate Avenue  
-  Indianapolis, Indiana, 46204  
-  317-232-3671
+- [Moellmann family papers 1825-1909](https://evergreen.lib.in.us/eg/opac/record/20642698?locg=73) from:/
+  Indiana State Library/ 
+  315 W. Ohio St., Indianapolis, IN 46202
 
 - [Third Protestant Memorial Church](https://sites.google.com/site/ucwalks/points-of-interest/third-protestant-memorial-church) background, from University of Cincinnati Historical Walking Tour.
 
