@@ -21,7 +21,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
 * - An Zahl
   - Nahmen des Bräutigams
   - Ortschaft
-  - Nr
+  - Nro
   - Nahmen der Braut
   - Ortschaft
   - No.
