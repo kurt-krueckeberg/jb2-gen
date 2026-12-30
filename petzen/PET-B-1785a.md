@@ -30,7 +30,7 @@
 ```{important}
 The baptismal sponsor is Philippine Marie Beuke of Meinsen. In 1802 a
 Philippine Dorothea Beucken, also of Meinsen, [married Johann Heinrich
-Krückeberg](PET-M-1802a.md). We know from the [death record of Philippine Dorothea,
+Krückeberg](PET-M-1802b.md). We know from the [death record of Philippine Dorothea,
 geb. Beuke, Krückeberg](PET-D-1819a.md) that she was 54 when she died, meaning she would have
 been around 21 in 1785.
 

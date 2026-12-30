@@ -59,6 +59,14 @@ year 1802 is written above entry number 1:
   - 21
 ```
 
+```{note}
+The bride was likely the widow of Johann Heinrich Weiland of Evesen No. 21. He [died on 21 April
+1801](PET-D-1801b.md), eleven months before this marriage. His third wife, whom he [married on 17
+October 1790](PET-M-1790d.md), was also named Anna Margaretha, also came from Meissen, and this
+record places the widow in the same house, Evesen No. 21. It is not proven, because his wife is
+called Harren in 1790, while this record gives the widow's birth name as Vogt.
+```
+
 ## Citation
 
 (PET-M-1802a)=
