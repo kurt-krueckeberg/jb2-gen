@@ -15,6 +15,9 @@ For those transliteration/translation markdown pages that currently don't have t
 
 Kurt should review logs/petzen-kirchenbuecher-log.md, for the things it says to do.
 
+Review bleeke/bleeke-church-records and decide whethter to revise it, and how it and 
+frille/explanatory-notes.md should be organized with respect to this project?
+
 ## 4. Decide about myst.yml Issues
 
 This section of myst.yml does not concern church records. It should likely go in another
