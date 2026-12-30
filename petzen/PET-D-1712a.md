@@ -31,4 +31,4 @@ On 29 April, Hans Weÿlandt’s wife from Evesen, Anna Catharina Bormans, was bu
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/25679545ef/> : 15 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 132 of 239
+Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 131 of 239
