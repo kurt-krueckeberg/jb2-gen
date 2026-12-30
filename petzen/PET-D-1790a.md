@@ -1,4 +1,4 @@
-# 1790 Catharine Elisabeth Weiland of Evesn no. 21 Death
+# 1790 Catharina Elisabeth Weiland of Evesn no. 21 Death
 
 ## Family Relationship and Other Facts
 
@@ -6,9 +6,11 @@
 :header-rows: 0
 
 * - **Decedent**
-  - Catharine Elisabeth Weiland
+  - Catharina Elisabeth Weiland
 * - **Burial Date**
   - 20 May 1790
+* - **Age at Death**
+  - 40
 * - **Residence**
   - Evesen No. 21
 * - **Husband**
@@ -19,17 +21,20 @@
 
 ## Record
 
+The May 20, 1790 burial of Catharina Elisabeth Weiland is on {ref}`image 223 <PET-D-1790a>`,
+of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
+
 ```{figure} images/petzen-band2-img223-weiland.jpg
 :class: image-override
 
 Death of Catharine Elisabeth Weiland nee Bornemann
 ```
 
-## Transliteraion
+## Transliteration
 
 ```{record}
 16)  d 20t Maj: ist begraben Catharina Elisabeth Weilandts des Johann Heinrich Weilandts
-     aus Evesen No 21.Ehefrau. Sie ist gestorben an dem hitzigen Fieber
+     aus Evesen No 21. Ehefrau. Sie ist gestorben an dem hitzigen Fieber
      ihres Alters 40 Jahr
 ```
 
