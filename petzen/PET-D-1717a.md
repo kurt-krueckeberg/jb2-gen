@@ -11,11 +11,9 @@ Getrauten und Gestorbenen 1641-1784".
 ```
 
 ```{important}
-Adjacent dead-and-burial records show a number of individuals died of 
+Several adjacent dead-and-burial records show a number of individuals died of 
 dysentery ("der weisen Ruhr") 
 ```
-
-**TODO:** Count how many.
 
 ## Transliteration
 
