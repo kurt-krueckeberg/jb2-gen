@@ -14,11 +14,10 @@
 * - **Husband**
   - Johann Heinrich Weiland, Evesen no. 21
 * - **Cause of Death**
-  - ???? 
+  - acute (hot) fever
 ```
 
 ## Record
-
 
 ```{figure} images/petzen-band2-img223-weiland.jpg
 :class: image-override
@@ -30,17 +29,17 @@ Death of Catharine Elisabeth Weiland nee Bornemann
 
 ```{record}
 16) d 20t  May: ist begraben Catharine Elisabeth Weilands des Johann Heinrich Weilands
-           aus Evesen No. 21 Ehefrau. Sie ist gestorben an den Hetzigen Fieber.
+           aus Evesen No. 21 Ehefrau. Sie ist gestorben an den hitzigen Fieber.
 ```
 
 ## Translation
 
 ```{div}
 :class: doc-text
-16) On May 20{sup}`th` Catharine Elisabeth Weilands was buried, the wife of Johann Heinrich Weiland
-    of Evesen No. 21. She died as a result of ???
+16) On May 20th Catharina Elisabeth Weiland was buried, the wife of Johann
+    Heinrich Weiland of Evesen No. 21. She died of an acute (hot) fever,
+    aged 40 years.
 ```
-
 
 ## Citation
 
