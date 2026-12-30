@@ -55,7 +55,7 @@
 :header-rows: 1
 
 * - Facts
-* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 27 [uncertain, possibly 21] in Röcke: see [their 1812 marriage](PET-M-1812c.md).
+* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 21 in Röcke: see [their 1812 marriage](PET-M-1812c.md).
 
 ```
 
@@ -107,7 +107,7 @@ The continuation of marriage entry onto page 29:
   - von dem zeitigen Prediger
   - In Gegenwart der Beichtenden u. des Küsters Crömer
   - der Bräutigam hat vor 19 Jahren mit der Braut eine uneheliche Tochter gezeugt, Namens Philippine, die
-    noch jetzt am Leben ist. später verehel: Wilkening Nr: 27 [uncertain, possibly 21] in Röcke
+    noch jetzt am Leben ist. später verehel: Wilkening Nr: 21 in Röcke
 ```
 
 ```{note}
@@ -133,7 +133,7 @@ Röcke. He struck out her details and wrote those of Marie Elisabeth Raulfing ab
   - and married the 21{sup}`th` Sept. in the church at Petzen
   - by the current pastor
   - in the presence of the communicants and the parish clerk Crömer
-  - The groom fathered an illegitimate daughter with the bride 19 years ago, named Philippine, who is still living. Later married Wilkening, No. 27 [uncertain, possibly 21] in Röcke. 
+  - The groom fathered an illegitimate daughter with the bride 19 years ago, named Philippine, who is still living. Later married Wilkening, No. 21 in Röcke. 
 ```
 
 ## Citation
