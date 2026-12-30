@@ -15,7 +15,7 @@ Aßweh from Peezen no. 6 is on {ref}`image 62 <PET-M-1776a>` of the Petzen
 ```{div}
 :class: doc-text
 4) d 5t Maj: ist copulirt Johann Heinrich Weiland aus Evesen No. 21 mit
-Sophia Elisabeth Aßwehs aus Peezen.
+Sophia Elisabeth Aswehs aus Peezen.
 ```
 
 ## Translation
@@ -23,7 +23,7 @@ Sophia Elisabeth Aßwehs aus Peezen.
 ```{div}
 :class: doc-text
 4) On May 5th: Johann Heinrich Weiland from Evesen No. 21 married
-Sophia Elisabeth Aßweh from Peezen.
+Sophia Elisabeth Asweh from Peezen.
 ```
 
 ## Citation
