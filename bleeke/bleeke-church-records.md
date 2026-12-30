@@ -134,7 +134,7 @@ These links relate to the North German Lutheran Church:
   Indianapolis, Indiana, 46204  
   317-232-3671
 
-- [Third Protestant Memorial Church](https://sites.google.com/site/ucwalks/points-of-interest/third-protestant-memorial-church) background, from UC Historical Walking Tour.
+- [Third Protestant Memorial Church](https://sites.google.com/site/ucwalks/points-of-interest/third-protestant-memorial-church) background, from University of Cincinnati Historical Walking Tour.
 
 - [Genealogy of Some German Evangelical Churches in Cincinnati, Ohio Compiled from Cincinnati City Directories and various Church Records and Histories by Robert C. Rau 10 Feb 1992](https://hcgsohio.org/upload/files/Local%20Records/Church%20Records/Rau_GENEALOGY_OF_SOME_GERMAN_EVANGELICAL_Churches_in_Cincy_and_history.pdf) from Hamilton County, Ohio, Genealogical Society's website.
 
