@@ -2,7 +2,6 @@
 
 ## 4. Missing files
 
-- `vol2-page17.jpg`, for german-evangelical-lutheran-and-reformed-church/index.md
 - The pedigree PDF, for petzen/prospective-pedigree.md
 
 
