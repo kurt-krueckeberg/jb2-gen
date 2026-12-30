@@ -32,66 +32,75 @@ project:
           children:
             - file: root/significance-of-nachträge.md
         - file: calendar/1700-calendar-switch.md
+        - file: frille/explanatory-notes.md
+          title: Explanatory Notes for Frille Parish
+        - file: petzen/explanatory-notes.md
         - file: petzen/becker.md
           children:
             - file: petzen/PET-B-1677a.md
         - file: bleeke/bleeke-church-records.md
+          title: Bleeke
           children:
-            - file: frille/explanatory-notes.md
-            - file: frille/FRI-B-1739a.md
-            - file: frille/FRI-B-1760a.md
-            - file: frille/FRI-B-1767a.md
-            - file: frille/FRI-M-1792a.md
-            - file: frille/FRI-M-1793a.md
-            - file: frille/FRI-B-1794a.md
-            - file: frille/FRI-D-1795a.md
-            - file: frille/FRI-B-1797a.md
-            - file: frille/FRI-D-1800a.md
-            - file: frille/FRI-B-1800a.md
-            - file: frille/FRI-B-1804a.md
-            - file: frille/FRI-M-1820a.md
-            - file: frille/FRI-M-1820b.md
-            - file: frille/FRI-M-1826a.md
-            - file: frille/carl-f-bleeke-children.md
-              title: Carl Friedrich Bleeke's (1794) Children
+            - file: frille/bleeke.md
+              title: Frille
               children:
-                - file: frille/FRI-B-1820a.md
-                - file: frille/FRI-B-1823a.md
-                - file: frille/FRI-B-1826a.md
-                - file: frille/FRI-B-1828a.md
-                - file: frille/FRI-B-1830a.md
-                - file: frille/FRI-B-1833a.md
-                - file: frille/FRI-B-1835a.md
-                - file: >-
-                    german-evangelical-lutheran-and-reformed-church/CIN-B-1837b.md
-            - file: frille/jhp-children.md
-              title: Johann Heinrich Philipp Bleeke's (1797) Children
+                - title: Explanatory Notes for Frille Parish
+                  url: /frille/explanatory-notes
+                - file: frille/FRI-B-1739a.md
+                - file: frille/FRI-B-1760a.md
+                - file: frille/FRI-B-1767a.md
+                - file: frille/FRI-M-1792a.md
+                - file: frille/FRI-M-1793a.md
+                - file: frille/FRI-B-1794a.md
+                - file: frille/FRI-D-1795a.md
+                - file: frille/FRI-B-1797a.md
+                - file: frille/FRI-D-1800a.md
+                - file: frille/FRI-B-1800a.md
+                - file: frille/FRI-B-1804a.md
+                - file: frille/FRI-M-1820a.md
+                - file: frille/FRI-M-1820b.md
+                - file: frille/FRI-M-1826a.md
+                - file: frille/carl-f-bleeke-children.md
+                  title: Carl Friedrich Bleeke's (1794) Children
+                  children:
+                    - file: frille/FRI-B-1820a.md
+                    - file: frille/FRI-B-1823a.md
+                    - file: frille/FRI-B-1826a.md
+                    - file: frille/FRI-B-1828a.md
+                    - file: frille/FRI-B-1830a.md
+                    - file: frille/FRI-B-1833a.md
+                    - file: frille/FRI-B-1835a.md
+                - file: frille/jhp-children.md
+                  title: Johann Heinrich Philipp Bleeke's (1797) Children
+                  children:
+                    - file: frille/FRI-B-1818a.md
+                    - file: frille/FRI-B-1821a.md
+                    - file: frille/FRI-B-1823b.md
+                    - file: frille/FRI-B-1825a.md
+                    - file: frille/FRI-D-1825a.md
+                    - file: frille/FRI-B-1828b.md
+                    - file: frille/FRI-B-1831a.md
+                    - file: frille/FRI-B-1833c.md
+                - file: frille/christian-f-bleeke-children.md
+                  title: Christian Friedrich Bleeke's (1800) Children
+                  children:
+                    - file: frille/FRI-B-1827a.md
+                    - file: frille/FRI-B-1830b.md
+                    - file: frille/FRI-B-1833b.md
+                    - file: frille/FRI-B-1836a.md
+                    - file: frille/FRI-B-1839a.md
+                    - file: frille/FRI-B-1841a.md
+                    - file: frille/FRI-B-1843a.md
+            - file: german-evangelical-lutheran-and-reformed-church/bleeke.md
+              title: Cincinnati
               children:
-                - file: frille/FRI-B-1818a.md
-                - file: frille/FRI-B-1821a.md
-                - file: frille/FRI-B-1823b.md
-                - file: frille/FRI-B-1825a.md
-                - file: frille/FRI-D-1825a.md
-                - file: frille/FRI-B-1828b.md
-                - file: frille/FRI-B-1831a.md
-                - file: frille/FRI-B-1833c.md
-                - file: >-
-                    german-evangelical-lutheran-and-reformed-church/CIN-B-1837a.md
-                - file: >-
-                    german-evangelical-lutheran-and-reformed-church/CIN-C-1840a.md
-            - file: frille/christian-f-bleeke-children.md
-              title: Christian Friedrich Bleeke's (1800) Children
-              children:
-                - file: frille/FRI-B-1827a.md
-                - file: frille/FRI-B-1830b.md
-                - file: frille/FRI-B-1833b.md
-                - file: frille/FRI-B-1836a.md
-                - file: frille/FRI-B-1839a.md
-                - file: frille/FRI-B-1841a.md
-                - file: frille/FRI-B-1843a.md
+                - file: german-evangelical-lutheran-and-reformed-church/CIN-B-1837a.md
+                - file: german-evangelical-lutheran-and-reformed-church/CIN-B-1837b.md
+                - file: german-evangelical-lutheran-and-reformed-church/CIN-C-1840a.md
         - file: petzen/petzen-blecken.md
           children:
-            - file: petzen/explanatory-notes.md
+            - title: Explanatory Notes for Petzen Parish
+              url: /petzen/explanatory-notes
             - file: petzen/PET-B-1710a.md
             - file: petzen/PET-B-1712a.md
             - file: petzen/PET-B-1714a.md
@@ -133,94 +142,101 @@ project:
         - file: buchholz/kleinschmidt.md
           children:
             - file: buchholz/BUC-B-1804a.md
-        - file: petzen/krückeberg.md
+        - file: krückeberg/krückeberg-church-records.md
+          title: Krückeberg
           children:
-            - title: Explanatory Notes for Petzen Parish
-              url: /petzen/explanatory-notes
-            - file: petzen/PET-B-1696a.md
-            - file: petzen/PET-M-1727a.md
-            - file: petzen/PET-B-1728a.md
-            - file: petzen/PET-B-1731a.md
-            - file: petzen/PET-B-1733a.md
-            - file: petzen/PET-D-1734a.md
-            - file: petzen/PET-B-1736a.md
-            - file: petzen/PET-B-1739a.md
-            - file: petzen/PET-D-1741a.md
-            - file: petzen/PET-D-1741b.md
-            - file: petzen/PET-B-1741a.md
-            - file: petzen/PET-D-1742a.md
-            - file: petzen/PET-B-1744a.md
-            - file: petzen/PET-B-1746b.md
-            - file: petzen/PET-D-1747a.md
-            - file: petzen/PET-B-1750a.md
-            - file: petzen/PET-C-1755a.md
-            - file: petzen/PET-D-1757a.md
-            - file: petzen/PET-C-1757a.md
-            - file: petzen/PET-D-1757b.md
-            - file: petzen/PET-M-1758a.md
-            - file: petzen/PET-B-1759a.md
-            - file: petzen/PET-D-1759a.md
-            - file: petzen/PET-M-1761a.md
-            - file: petzen/PET-C-1764a.md
-            - file: petzen/PET-B-1765c.md
-            - file: petzen/PET-B-1767a.md
-            - file: petzen/PET-D-1771a.md
-            - file: petzen/PET-D-1773a.md
-            - file: petzen/PET-D-1773b.md
-            - file: petzen/PET-M-1773a.md
-            - file: petzen/PET-B-1775b.md
-            - file: petzen/PET-C-1778a.md
-            - file: petzen/PET-B-1779b.md
-            - file: petzen/PET-C-1781a.md
-            - file: petzen/PET-B-1782a.md
-            - file: petzen/PET-C-1789a.md
-            - file: petzen/PET-M-1790a.md
-            - file: petzen/PET-M-1790c.md
-            - file: petzen/PET-B-1791a.md
-            - file: petzen/PET-C-1792a.md
-            - file: petzen/PET-B-1792a.md
-            - file: petzen/PET-B-1793a.md
-            - file: petzen/PET-D-1794a.md
-            - file: petzen/PET-M-1794a.md
-            - file: petzen/PET-C-1795a.md
-            - file: petzen/PET-B-1798a.md
-            - file: petzen/PET-B-1798b.md
-            - file: petzen/PET-D-1801a.md
-            - file: petzen/PET-M-1802b.md
-            - file: petzen/PET-M-1803a.md
-            - file: petzen/PET-B-1803a.md
-            - file: petzen/PET-B-1803b.md
-            - file: petzen/PET-B-1803c.md
-            - file: petzen/PET-C-1805a.md
-            - file: petzen/PET-D-1805a.md
-            - file: petzen/PET-C-1806a.md
-            - file: petzen/PET-B-1806a.md
-            - file: petzen/PET-B-1807a.md
-            - file: petzen/PET-C-1811a.md
-            - file: petzen/PET-C-1811b.md
-            - file: petzen/PET-B-1812a.md
-            - file: petzen/PET-M-1812b.md
-            - file: petzen/PET-M-1812a.md
-            - file: petzen/PET-C-1816a.md
-            - file: petzen/PET-M-1816a.md
-            - file: petzen/PET-C-1817a.md
-            - file: petzen/PET-C-1817b.md
-            - file: petzen/PET-D-1819a.md
-            - file: petzen/PET-C-1820a.md
-            - file: petzen/PET-C-1821a.md
-            - file: petzen/PET-D-1822a.md
-            - file: petzen/PET-D-1822b.md
-            - file: petzen/PET-M-1822a.md
-            - file: petzen/PET-M-1826a.md
-        - file: frille/krückeberg.md
-          children:
-            - title: 1826 Marriage of Christian Friedrich Bleeke to Luise Eleonore Krückeberg
-              url: /frille/fri-m-1826a
-            - file: frille/FRI-M-1833a.md
-        - file: wallensen/krückeberg.md
-          title: Krückeberg (Söst/Immanuel)
-          children:
-            - file: wallensen/WAL-B-1822a.md
+            - file: petzen/krückeberg.md
+              title: Petzen
+              children:
+                - title: Explanatory Notes for Petzen Parish
+                  url: /petzen/explanatory-notes
+                - file: petzen/PET-B-1696a.md
+                - file: petzen/PET-M-1727a.md
+                - file: petzen/PET-B-1728a.md
+                - file: petzen/PET-B-1731a.md
+                - file: petzen/PET-B-1733a.md
+                - file: petzen/PET-D-1734a.md
+                - file: petzen/PET-B-1736a.md
+                - file: petzen/PET-B-1739a.md
+                - file: petzen/PET-D-1741a.md
+                - file: petzen/PET-D-1741b.md
+                - file: petzen/PET-B-1741a.md
+                - file: petzen/PET-D-1742a.md
+                - file: petzen/PET-B-1744a.md
+                - file: petzen/PET-B-1746b.md
+                - file: petzen/PET-D-1747a.md
+                - file: petzen/PET-B-1750a.md
+                - file: petzen/PET-C-1755a.md
+                - file: petzen/PET-D-1757a.md
+                - file: petzen/PET-C-1757a.md
+                - file: petzen/PET-D-1757b.md
+                - file: petzen/PET-M-1758a.md
+                - file: petzen/PET-B-1759a.md
+                - file: petzen/PET-D-1759a.md
+                - file: petzen/PET-M-1761a.md
+                - file: petzen/PET-C-1764a.md
+                - file: petzen/PET-B-1765c.md
+                - file: petzen/PET-B-1767a.md
+                - file: petzen/PET-D-1771a.md
+                - file: petzen/PET-D-1773a.md
+                - file: petzen/PET-D-1773b.md
+                - file: petzen/PET-M-1773a.md
+                - file: petzen/PET-B-1775b.md
+                - file: petzen/PET-C-1778a.md
+                - file: petzen/PET-B-1779b.md
+                - file: petzen/PET-C-1781a.md
+                - file: petzen/PET-B-1782a.md
+                - file: petzen/PET-C-1789a.md
+                - file: petzen/PET-M-1790a.md
+                - file: petzen/PET-M-1790c.md
+                - file: petzen/PET-B-1791a.md
+                - file: petzen/PET-C-1792a.md
+                - file: petzen/PET-B-1792a.md
+                - file: petzen/PET-B-1793a.md
+                - file: petzen/PET-D-1794a.md
+                - file: petzen/PET-M-1794a.md
+                - file: petzen/PET-C-1795a.md
+                - file: petzen/PET-B-1798a.md
+                - file: petzen/PET-B-1798b.md
+                - file: petzen/PET-D-1801a.md
+                - file: petzen/PET-M-1802b.md
+                - file: petzen/PET-M-1803a.md
+                - file: petzen/PET-B-1803a.md
+                - file: petzen/PET-B-1803b.md
+                - file: petzen/PET-B-1803c.md
+                - file: petzen/PET-C-1805a.md
+                - file: petzen/PET-D-1805a.md
+                - file: petzen/PET-C-1806a.md
+                - file: petzen/PET-B-1806a.md
+                - file: petzen/PET-B-1807a.md
+                - file: petzen/PET-C-1811a.md
+                - file: petzen/PET-C-1811b.md
+                - file: petzen/PET-B-1812a.md
+                - file: petzen/PET-M-1812b.md
+                - file: petzen/PET-M-1812a.md
+                - file: petzen/PET-C-1816a.md
+                - file: petzen/PET-M-1816a.md
+                - file: petzen/PET-C-1817a.md
+                - file: petzen/PET-C-1817b.md
+                - file: petzen/PET-D-1819a.md
+                - file: petzen/PET-C-1820a.md
+                - file: petzen/PET-C-1821a.md
+                - file: petzen/PET-D-1822a.md
+                - file: petzen/PET-D-1822b.md
+                - file: petzen/PET-M-1822a.md
+                - file: petzen/PET-M-1826a.md
+            - file: frille/krückeberg.md
+              title: Frille
+              children:
+                - title: Explanatory Notes for Frille Parish
+                  url: /frille/explanatory-notes
+                - title: 1826 Marriage of Christian Friedrich Bleeke to Luise Eleonore Krückeberg
+                  url: /frille/fri-m-1826a
+                - file: frille/FRI-M-1833a.md
+            - file: wallensen/krückeberg.md
+              title: Wallensen (Söst/Immanuel)
+              children:
+                - file: wallensen/WAL-B-1822a.md
         - file: petzen/möller.md
           children:
             - title: Explanatory Notes for Petzen Parish
@@ -236,39 +252,47 @@ project:
         - file: petzen/schwier.md
           children:
             - file: frille/FRI-B-1798a.md
-        - file: frille/vahlsing.md
+        - file: vahlsing/vahlsing-church-records.md
+          title: Vahlsing
           children:
-            - file: frille/FRI-B-1694a.md
-            - file: frille/FRI-D-1757a.md
-        - file: petzen/vahlsing.md
-          children:
-            - title: Explanatory Notes for Petzen Parish
-              url: /petzen/explanatory-notes
-            - file: petzen/PET-M-1700a.md
-            - file: petzen/PET-B-1701a.md
-            - file: petzen/PET-B-1703a.md
-            - file: petzen/PET-B-1706a.md
-            - file: petzen/PET-B-1709a.md
-            - file: petzen/PET-B-1712b.md
-            - file: petzen/PET-C-1713a.md
-            - file: petzen/PET-C-1716a.md
-            - file: petzen/PET-B-1716b.md
-            - file: petzen/PET-B-1720a.md
-            - file: petzen/PET-D-1725b.md
-            - file: petzen/PET-D-1725c.md
-            - file: petzen/PET-M-1728a.md
-            - file: petzen/PET-D-1731a.md
-            - file: petzen/PET-B-1731b.md
-            - file: petzen/PET-B-1732a.md
-            - file: petzen/PET-C-1746a.md
-            - file: petzen/PET-B-1747a.md
-            - file: petzen/PET-C-1749a.md
-            - file: petzen/PET-C-1758a.md
-            - file: petzen/PET-C-1760b.md
-            - file: petzen/PET-C-1782a.md
-        - file: wiedensahl/vahlsing.md
-          children:
-            - file: wiedensahl/WIED-B-1670a.md
+            - file: wiedensahl/vahlsing.md
+              title: Wiedensahl
+              children:
+                - file: wiedensahl/WIED-B-1670a.md
+            - file: frille/vahlsing.md
+              title: Frille
+              children:
+                - title: Explanatory Notes for Frille Parish
+                  url: /frille/explanatory-notes
+                - file: frille/FRI-B-1694a.md
+                - file: frille/FRI-D-1757a.md
+            - file: petzen/vahlsing.md
+              title: Petzen
+              children:
+                - title: Explanatory Notes for Petzen Parish
+                  url: /petzen/explanatory-notes
+                - file: petzen/PET-M-1700a.md
+                - file: petzen/PET-B-1701a.md
+                - file: petzen/PET-B-1703a.md
+                - file: petzen/PET-B-1706a.md
+                - file: petzen/PET-B-1709a.md
+                - file: petzen/PET-B-1712b.md
+                - file: petzen/PET-C-1713a.md
+                - file: petzen/PET-C-1716a.md
+                - file: petzen/PET-B-1716b.md
+                - file: petzen/PET-B-1720a.md
+                - file: petzen/PET-D-1725b.md
+                - file: petzen/PET-D-1725c.md
+                - file: petzen/PET-M-1728a.md
+                - file: petzen/PET-D-1731a.md
+                - file: petzen/PET-B-1731b.md
+                - file: petzen/PET-B-1732a.md
+                - file: petzen/PET-C-1746a.md
+                - file: petzen/PET-B-1747a.md
+                - file: petzen/PET-C-1749a.md
+                - file: petzen/PET-C-1758a.md
+                - file: petzen/PET-C-1760b.md
+                - file: petzen/PET-C-1782a.md
         - file: petzen/vogt.md
           children:
             - file: petzen/PET-M-1812d.md
