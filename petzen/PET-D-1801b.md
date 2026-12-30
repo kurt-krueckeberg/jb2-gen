@@ -69,15 +69,15 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
     Weeks
   - died
   - buried
-* - 15 
-  - Johann Heinrich Weiland, 
+* - 15
+  - Johann Heinrich Weiland, master of the house
+  - Evesen
+  - 21
+  - Consumption (tuberculosis)
+  - 52
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - 21
+  - 24
 ```
 
 ## Citation
