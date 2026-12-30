@@ -1,5 +1,24 @@
 # 1779 Sophia Elisabeth Weiland of Evesen Burial
 
+## Family Relationships and Other Facts
+
+```{flat-table}
+:header-rows: 0
+
+* - **Decedent**
+  - Sophia Elisabeth Weiland
+* - **Burial Date**
+  - 21 April 1779
+* - **Age at Death**
+  - 27 years, 27 weeks
+* - **Residence**
+  - Evesen
+* - **Husband**
+  - Johann Heinrich Weiland of Evesen
+* - **Cause of Death**
+  - consumption (tuberculosis)
+```
+
 ## Record
 
 The 21 April 1779 burial of Sophia Elisabeth Weiland from Evesen is on {ref}`image 223 <PET-D-1779d>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
