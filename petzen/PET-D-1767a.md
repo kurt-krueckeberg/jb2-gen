@@ -2,7 +2,8 @@
 
 ## Record
 
-The 20 April 1767 burial of Herman Heinrich Weiland from Evesen No. 21 is on {ref}`image 192 <PET-D-1767a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 20 April 1767 burial of Herman Heinrich Weiland from Evesen No. 21 is on
+{ref}`image 194 <PET-D-1767a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img194-weiland.png
 :class: image-override
@@ -30,4 +31,4 @@ On April 20, Hermann Heinrich Weiland of Evesen, No. 21, was buried here. His il
 
 "Archion Protestant Kirchenbücher Portal", database 
 with images, *Archion* (<https://www.archion.de/p/2fb6efc2d2/> : 13 September 2026), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 192 of 239
+Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 194 of 239
