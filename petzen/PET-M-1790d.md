@@ -28,10 +28,9 @@ The marriage of Johann Heinrich Weiland shown occurred on 17 October 1790:
 
 ## Transliteration 
 
-```{div}
-:class: doc-text
-14) d[en] 17ten October ist copulirt Johann Heinrich Weilandt aus Evesen
-    No. 21 mit Jfr Anna Margaretha Harren aus Meißen No 1
+```{record}
+14) d 17ten October  ist copulirt Johann Heinrich Weilandt aus Evesen
+                     No. 21 mit Jfr Anna Margaretha Harren aus Meißen No 1
 ```
 
 ```{note}
@@ -43,8 +42,8 @@ Meinsen near Bückeburg.
 
 ```{div}
 :class: doc-text
-14) the 17th October Johann Heinrich Weiland from Evesen
-     No. 21 was married to maiden Anna Margaretha Harren from Meissen No. 1
+14) On 17{sup}`th` October Johann Heinrich Weiland from Evesen
+No. 21 was married to maiden Anna Margaretha Harren from Meissen No. 1
 ```
 
 ## Citation
@@ -52,6 +51,6 @@ Meinsen near Bückeburg.
 (PET-M-1790d)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion*
-(<https://www.archion.de/p/5f390837f1/> : 22 September 2023), path: Niedersachsen >
+(<https://www.archion.de/p/e63c1de461/> : 22 September 2023), path: Niedersachsen >
 Niedersächsisches Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827 > Image 6 of 357
