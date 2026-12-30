@@ -12,16 +12,16 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - Sources
 * - Father
   - Johann Heinrich Weiland of Evesen No. 21 ('at the sand pit')
-  - bap. 15 Jul 1749; conf. 1763
-  - [PET-B-1749a](../PET-B-1749a.md), [PET-C-1763a](../PET-C-1763a.md)
+  - bap. 15 Jul 1749; conf. 1763; d. 21 Apr 1801, bur. 24 Apr 1801, aged 52
+  - [PET-B-1749a](../PET-B-1749a.md), [PET-C-1763a](../PET-C-1763a.md), [PET-D-1801b](../PET-D-1801b.md)
 * - Mother (1st)
   - Sophia Elisabeth Aßweh of Petzen
   - m. 5 May 1776; bur. 21 Apr 1779, aged 27
   - [PET-M-1776a](../PET-M-1776a.md), [PET-D-1779d](../PET-D-1779d.md)
 * - Mother (2nd)
   - Anna Catharina Elisabeth Bornemann of Petzen No. 5
-  - m. 28 Nov 1779
-  - [PET-M-1779a](../PET-M-1779a.md)
+  - m. 28 Nov 1779; bur. 20 May 1790, aged 40
+  - [PET-M-1779a](../PET-M-1779a.md), [PET-D-1790a](../PET-D-1790a.md)
 * - Mother (3rd)
   - Anna Margaretha Harren of Meissen No. 1
   - m. 17 Oct 1790
@@ -60,7 +60,6 @@ Prospective family group reconstructed from the Petzen parish records in this fo
 
 - Johann Christoph Ludewig's mother, Catharina Elisabeth Bornemann of Petzen No. 5, became the second wife; the 1779 marriage notes premarital relations. He appears as godfather in 1790 as 'Johann Christoph Ludowig Weiland of Evesen No. 21'.
 - The 1776 baptism places the father 'at the sand pit'; the 1776 marriage and the 1778 baptism give Evesen No. 21 — the same house as [Herman Henrich Sr.](1720-herman-henrich-sr.md) and [Jr.](1746-herman-henrich-jr.md).
-- The 1790 marriage page's facts table gives the groom's house as No. 24; its translation gives No. 21.
 - The 1802 bride of Albrecht Weiland is 'widow Anne Marg. Weyland née Vogt' of No. 21. If 'Harren' or 'Vogt' is a misreading, she may be Johann Heinrich's third wife and widow — see [1802 marriage](1802-albrecht.md).
 
 [All prospective Weiland families](index.md)
