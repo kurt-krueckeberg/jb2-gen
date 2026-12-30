@@ -2,7 +2,8 @@
 
 ## Record
 
-The 29 April 1712 burial of Anna Catharina Weÿlandt from Evesen is on {ref}`image 132 <PET-D-1712a>` of the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
+The 29 April 1712 burial of Anna Catharina Weÿlandt from Evesen is on {ref}`image 131 <PET-D-1712a>` of
+the Petzen *Verzeichnis der Getrauten und Gestorbenen 1641-1784*.
 
 ```{figure} images/petzen-band1b-img131-weiland2.png
 :class: image-override
