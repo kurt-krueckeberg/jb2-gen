@@ -10,9 +10,12 @@ are included:
   - Families
 * - Buchholz
   - * [Kleinschmidt](../buchholz/kleinschmidt.md)
+* - Cincinnati
+  - * [Bleeke](../german-evangelical-lutheran-and-reformed-church/bleeke.md)
 * - Frille
-  - * [Bleeke](../bleeke/bleeke-church-records.md)
+  - * [Bleeke](../frille/bleeke.md)
     * [Luise Eleonore Krückeberg marriage](../frille/FRI-M-1826a.md)
+    * [Vahlsing](../frille/vahlsing.md)
 * - Kleinenbremen
   - * [Drinkuth](../kleinenbremen/KLE-B-1778a.md)
 * - Petzen
