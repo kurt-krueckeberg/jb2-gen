@@ -23,6 +23,9 @@ than our current calendar. Schaumburg-Lippe adopted the Gregorian calendar in 17
 February 18, 1700, was followed by March 1, 1700, skipping the dates of February 19 through
 February 28.
 
+For more about the change, and how to calculate an age across it, see
+[](../calendar/1700-calendar-switch.md).
+
 (petzen-house-numbers)=
 ### Village and House Number of the Father
 

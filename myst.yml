@@ -28,13 +28,16 @@ project:
     - file: church-records/index.md
       title: Original Church Records
       children:
-        - file: root/nachträge.md
+        - file: church-records/explanatory-notes.md
           children:
-            - file: root/significance-of-nachträge.md
-        - file: calendar/1700-calendar-switch.md
-        - file: frille/explanatory-notes.md
-          title: Explanatory Notes for Frille Parish
-        - file: petzen/explanatory-notes.md
+            - file: root/nachträge.md
+              children:
+                - file: root/significance-of-nachträge.md
+            - file: calendar/1700-calendar-switch.md
+            - file: frille/explanatory-notes.md
+              title: Frille Parish
+            - file: petzen/explanatory-notes.md
+              title: Petzen Parish
         - file: petzen/becker.md
           children:
             - file: petzen/PET-B-1677a.md
