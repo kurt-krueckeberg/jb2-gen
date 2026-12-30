@@ -55,14 +55,16 @@
 :header-rows: 1
 
 * - Facts
-* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named Philippine and is still alive. She later married Wilkening, no. 21 in Röcke: see [their 1812 marriage](PET-M-1812c.md).
+* - The groom fathered a daughter out of wedlock with the bride 19 years ago, who is named
+    Philippine and is still alive. She later married Wilkening, no. 21 in Röcke: see [their
+    1812 marriage](PET-M-1812c.md).
 
 ```
 
 ```{note}
-A Maria Elisabeth Raulfing also had a daughter, Philippine Eleonore, [baptized on April 12, 1784](PET-B-1784a.md).
-That record calls the father only "Heinrich Weiland", a farm servant in Peezen. He is probably this groom, but the
-record does not prove it unequivocally.
+A Maria Elisabeth Raulfing also had a daughter, Philippine Eleonore, [baptized on April 12,
+1784](PET-B-1784a.md). That record calls the father only "Heinrich Weiland", a farm servant in
+Peezen. He is probably this groom, but the record does not prove it unequivocally.
 ```
 
 ## Record
