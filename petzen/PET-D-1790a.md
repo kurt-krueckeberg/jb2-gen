@@ -25,11 +25,12 @@
 Death of Catharine Elisabeth Weiland nee Bornemann
 ```
 
-## Translation
+## Transliteraion
 
 ```{record}
-16) d 20t  May: ist begraben Catharine Elisabeth Weilands des Johann Heinrich Weilands
-           aus Evesen No. 21 Ehefrau. Sie ist gestorben an den hitzigen Fieber.
+16)  d 20t Maj: ist begraben Catharina Elisabeth Weilandts des Johann Heinrich Weilandts
+     aus Evesen No 21.Ehefrau. Sie ist gestorben an dem hitzigen Fieber
+     ihres Alters 40 Jahr
 ```
 
 ## Translation
