@@ -78,7 +78,7 @@ The church registers can be downloaded as PDFs:
 
 These links relate to the North German Lutheran Church:
 
-- [Moellmann family papers 1825-1909](https://evergreen.lib.in.us/eg/opac/record/20642698?locg=73) from:
+- [Moellmann family papers 1825-1909](https://evergreen.lib.in.us/eg/opac/record/20642698?locg=73) at:
   Indiana State Library 
   315 W. Ohio St., Indianapolis, IN 46202
 
