@@ -6,8 +6,8 @@ The entry for the marriage of Albrecht Weyland is on
 {ref}`image 12, page 18, on Archion <PET-M-1802a>` of Petzen Kirchenbuch "Verzeichnis der Getauften,
 Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
-On 28 March 1802 Albrecht Weyland married On 28 March 1802 Albrecht Weyland married the widow
-Anne Margaretha Weiland, née Vogt.  The marriage of Albrecht Weyland is entry 6 on page 18. The
+On 28 March 1802 Albrecht Weyland married the widow
+Anne Margaretha Weiland, née Vogt. The marriage is entry 6 on page 18. The
 year 1802 is written above entry number 1:
 
 ```{figure} images/petzen-band2-img12-left.jpg
