@@ -31,7 +31,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
   - Pezen
   - Einlieger
   - Wittwe Anne Marg[aretha] Weyland
-      gebor: Vogt aus Meißen
+    gebor[en] Vogt aus Meißen
   - Evesen
   - 21
 ```
