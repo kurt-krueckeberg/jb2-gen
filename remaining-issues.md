@@ -1,10 +1,5 @@
 # Remaining issues
 
-## 3. Open questions
-
-- PET-M-1802a: is the bride the widow of Johann Heinrich Weiland of Evesen No. 21 (PET-M-1790d)?
-  Both brides are an Anna Margaretha from Meissen, but one is born Vogt, the other is called Harren.
-
 ## 4. Missing files
 
 - `vol2-page17.jpg`, for german-evangelical-lutheran-and-reformed-church/index.md
