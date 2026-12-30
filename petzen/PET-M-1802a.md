@@ -13,7 +13,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
 :class: image-override
 ```
 
-## Transliteration and Translation
+## Transliteration
 
 ```{list-table} Marriage entry number 6, page 18
 :header-rows: 1
@@ -35,6 +35,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
   - Evesen
   - 21
 ```
+## Translation
 
 ```{list-table} Marriage entry number 6, page 18
 :header-rows: 1
