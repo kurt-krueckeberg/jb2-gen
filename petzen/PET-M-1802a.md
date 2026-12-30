@@ -30,7 +30,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
     Jggs: Albrecht Weyland
   - Pezen
   - Einlieger
-  - Wittwe Anne Marg: Weyland
+  - Wittwe Anne Marg[aretha] Weyland
       gebor: Vogt aus Meißen
   - Evesen
   - 21
@@ -52,7 +52,7 @@ entry 6 on page 18. The year 1802 is written above entry number 1:
     bachelor:  Albrecht Weyland
   - Petzen
   - lodger
-  - Widow Anne Marg: Weyland
+  - Widow Anne Margaretha Weyland
     born: Vogt from Meissen
   - Evesen
   - 21
