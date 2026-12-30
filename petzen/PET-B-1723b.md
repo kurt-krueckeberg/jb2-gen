@@ -50,5 +50,5 @@ Translation
 images, *Archion* ,(<https://www.archion.de/p/451cbf1454/> : 30 May 2026)
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784, image 132 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 131 of 322
 
