@@ -39,7 +39,7 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Transliteration
 
-```{list-table} Sophie Marie Krückeberg Death/Burial Record
+```{list-table} Johann Heinrich Weiland Death/Burial Record
 :header-rows: 1
 
 * - Anzahl
@@ -47,21 +47,21 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - Ortschaft
   - N.
   - Krankheit
-  - Alter
+  - Alter\
     Jahre
-  - Alter
+  - Alter\
     Woch[e]
   - gest.
   - begr.
-* - 
+* - 15 
+  - Johann Heinrich Weiland, Hausherr
+  - Evesen
+  - 21
+  - Schwindsucht
+  - 52
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - 21 
+  - 24
 ```
 
 ## Translation
@@ -74,14 +74,14 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
   - Locality
   - N.
   - Illness
-  - Age
+  - Age\
     Years
-  - Age
+  - Age\
     Weeks
   - died
   - buried
-* - 
-  - 
+* - 15 
+  - Johann Heinrich Weiland, 
   - 
   - 
   - 
