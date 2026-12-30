@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Sophie Marie Krückeberg
+```{list-table} Johann Heinrich Weiland
 :header-rows: 1
 
 * - Name
