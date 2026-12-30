@@ -1,4 +1,4 @@
-# 1790 Catharina Elisabeth Weiland of Evesn no. 21 Death
+# 1790 Catharina Elisabeth Weiland of Evesen no. 21 Death
 
 ## Family Relationship and Other Facts
 
@@ -27,7 +27,7 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 ```{figure} images/petzen-band2-img223-weiland.jpg
 :class: image-override
 
-Death of Catharine Elisabeth Weiland nee Bornemann
+Death of Catharina Elisabeth Weiland nee Bornemann
 ```
 
 ## Transliteration
