@@ -1,0 +1,53 @@
+# 1790 Catharine Elisabeth Weiland of Evesn no. 21 Death
+
+## Family Relationship and Other Facts
+
+```{flat-table}
+:header-rows: 0
+
+* - **Decedent**
+  - Catharine Elisabeth Weiland
+* - **Burial Date**
+  - 20 May 1790
+* - **Residence**
+  - Evesen No. 21
+* - **Husband**
+  - Johann Heinrich Weiland, Evesen no. 21
+* - **Cause of Death**
+  - ???? 
+```
+
+## Record
+
+
+```{figure} images/petzen-band2-img223-weiland.jpg
+:class: image-override
+
+Death of Catharine Elisabeth Weiland nee Bornemann
+```
+
+## Translation
+
+```{record}
+16) d 20t  May: ist begraben Catharine Elisabeth Weilands des Johann Heinrich Weilands
+           aus Evesen No. 21 Ehefrau. Sie ist gestorben an den Hetzigen Fieber.
+```
+
+## Translation
+
+```{div}
+:class: doc-text
+16) On May 20{sup}`th` Catharine Elisabeth Weilands was buried, the wife of Johann Heinrich Weiland
+    of Evesen No. 21. She died as a result of ???
+```
+
+
+## Citation
+
+(PET-D-1790a)=
+
+"Archion Protestant Kirchenbücher Portal", database with images, *Archion* (<https://www.archion.de/p/cb030cf7e3/> : 30 Dec.
+2026), path: Niedersachsen > Niedersächsisches Landesarchiv  Kirchenbücher der
+Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der Getauften,
+Konfirmierten, Getrauten und Gestorbenen 1785-1827 > Image 223 of 357
+
