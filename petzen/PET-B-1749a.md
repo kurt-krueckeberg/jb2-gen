@@ -27,8 +27,9 @@ Petzen Parish, 1641-1784".
 ## Transliteration
 
 ```{record}
-d 15t  Julii Johann Henrich Weiland des Herman Henrich Weilands junioris
-       Sohn zu Eversen getauft, Gevatt. Fahlsing, Busche Alday
+d 15t  Julii Johann Henrich Weiland
+       des Herman Henrich Weilands junioris Sohn zu Eversen
+       getauft, Gevatt. Fahlsing, Busche, Aldag,
 ```
 
 ## Translation
