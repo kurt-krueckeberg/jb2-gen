@@ -44,8 +44,6 @@ project:
             - file: frille/bleeke.md
               title: Frille
               children:
-                - title: Explanatory Notes for Frille Parish
-                  url: /frille/explanatory-notes
                 - file: frille/FRI-B-1739a.md
                 - file: frille/FRI-B-1760a.md
                 - file: frille/FRI-B-1767a.md
@@ -99,8 +97,6 @@ project:
                 - file: german-evangelical-lutheran-and-reformed-church/CIN-C-1840a.md
         - file: petzen/petzen-blecken.md
           children:
-            - title: Explanatory Notes for Petzen Parish
-              url: /petzen/explanatory-notes
             - file: petzen/PET-B-1710a.md
             - file: petzen/PET-B-1712a.md
             - file: petzen/PET-B-1714a.md
