@@ -155,9 +155,6 @@ each preceded by the following single-letter abbreviations:
 
 ### "H." Abbreviation
 
-**TODO:** This explanation is best left just in the markdown file in which it appears and not 
-in this file.
-
 ```{note}
 **H.** before the groom's name most likely stands for *Herr* (Mr.). At this time
 it was a title of respect, not given to everyone, and suggests a man of some
