@@ -66,7 +66,7 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Translation
 
-```{list-table} Sophie Marie Krückeberg Death/Burial Record
+```{list-table} Johann Heinrich Weiland Death/Burial Record
 :header-rows: 1
 
 * - Num.
