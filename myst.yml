@@ -236,39 +236,47 @@ project:
         - file: petzen/schwier.md
           children:
             - file: frille/FRI-B-1798a.md
-        - file: frille/vahlsing.md
+        - file: vahlsing/vahlsing-church-records.md
+          title: Vahlsing
           children:
-            - file: frille/FRI-B-1694a.md
-            - file: frille/FRI-D-1757a.md
-        - file: petzen/vahlsing.md
-          children:
-            - title: Explanatory Notes for Petzen Parish
-              url: /petzen/explanatory-notes
-            - file: petzen/PET-M-1700a.md
-            - file: petzen/PET-B-1701a.md
-            - file: petzen/PET-B-1703a.md
-            - file: petzen/PET-B-1706a.md
-            - file: petzen/PET-B-1709a.md
-            - file: petzen/PET-B-1712b.md
-            - file: petzen/PET-C-1713a.md
-            - file: petzen/PET-C-1716a.md
-            - file: petzen/PET-B-1716b.md
-            - file: petzen/PET-B-1720a.md
-            - file: petzen/PET-D-1725b.md
-            - file: petzen/PET-D-1725c.md
-            - file: petzen/PET-M-1728a.md
-            - file: petzen/PET-D-1731a.md
-            - file: petzen/PET-B-1731b.md
-            - file: petzen/PET-B-1732a.md
-            - file: petzen/PET-C-1746a.md
-            - file: petzen/PET-B-1747a.md
-            - file: petzen/PET-C-1749a.md
-            - file: petzen/PET-C-1758a.md
-            - file: petzen/PET-C-1760b.md
-            - file: petzen/PET-C-1782a.md
-        - file: wiedensahl/vahlsing.md
-          children:
-            - file: wiedensahl/WIED-B-1670a.md
+            - file: wiedensahl/vahlsing.md
+              title: Wiedensahl
+              children:
+                - file: wiedensahl/WIED-B-1670a.md
+            - file: frille/vahlsing.md
+              title: Frille
+              children:
+                - title: Explanatory Notes for Frille Parish
+                  url: /frille/explanatory-notes
+                - file: frille/FRI-B-1694a.md
+                - file: frille/FRI-D-1757a.md
+            - file: petzen/vahlsing.md
+              title: Petzen
+              children:
+                - title: Explanatory Notes for Petzen Parish
+                  url: /petzen/explanatory-notes
+                - file: petzen/PET-M-1700a.md
+                - file: petzen/PET-B-1701a.md
+                - file: petzen/PET-B-1703a.md
+                - file: petzen/PET-B-1706a.md
+                - file: petzen/PET-B-1709a.md
+                - file: petzen/PET-B-1712b.md
+                - file: petzen/PET-C-1713a.md
+                - file: petzen/PET-C-1716a.md
+                - file: petzen/PET-B-1716b.md
+                - file: petzen/PET-B-1720a.md
+                - file: petzen/PET-D-1725b.md
+                - file: petzen/PET-D-1725c.md
+                - file: petzen/PET-M-1728a.md
+                - file: petzen/PET-D-1731a.md
+                - file: petzen/PET-B-1731b.md
+                - file: petzen/PET-B-1732a.md
+                - file: petzen/PET-C-1746a.md
+                - file: petzen/PET-B-1747a.md
+                - file: petzen/PET-C-1749a.md
+                - file: petzen/PET-C-1758a.md
+                - file: petzen/PET-C-1760b.md
+                - file: petzen/PET-C-1782a.md
         - file: petzen/vogt.md
           children:
             - file: petzen/PET-M-1812d.md
