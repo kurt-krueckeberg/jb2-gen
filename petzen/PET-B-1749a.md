@@ -1,6 +1,6 @@
 # 1749 Johann Henrich Weiland of Evesen Baptism
 
-```{list-table} July 15, 1749 baptism of Johann Henrich Weiland
+```{flat-table} July 15, 1749 baptism of Johann Henrich Weiland
 :header-rows: 1
 
 * - Infant
