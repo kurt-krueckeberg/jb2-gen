@@ -36,7 +36,7 @@ had sexual relations before marriage.
 (PET-M-1779a)=
 
 "Archion Protestant Kirchenbücher Portal", database
-with images, *Archion* (<https://www.archion.de/p/5b2b64ee56/[>: 11 August 2026),
+with images, *Archion* (<https://www.archion.de/p/5b2b64ee56/>: 11 August 2026),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher der
 Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen > Verzeichnis der
 Getrauten und Gestorbenen, 1641-1784 > Image 64 of 239
