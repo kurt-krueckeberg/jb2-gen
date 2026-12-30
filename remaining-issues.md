@@ -4,7 +4,6 @@
 
 - The pedigree PDF, for petzen/prospective-pedigree.md
 
-
 ## 5. Ask Calude to do These Things, Too.
 
 - Scan other folders than just frille and petzen that have church records and proofread them,
