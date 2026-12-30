@@ -177,9 +177,6 @@ This is {note} is found in:
 
 ## Latin Terms
 
-
-**TODO:** Are these only found in marriage records?
-
 Each bride's name is followed by a Latin phrase, often abbreviated. The first
 word describes the groom, and the word after *cum* (with) describes the bride:
 
