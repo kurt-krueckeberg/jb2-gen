@@ -84,4 +84,4 @@ These links relate to the North German Lutheran Church:
 
 - [Genealogy of Some German Evangelical Churches in Cincinnati, Ohio Compiled from Cincinnati City Directories and various Church Records and Histories by Robert C. Rau 10 Feb 1992](https://hcgsohio.org/upload/files/Local%20Records/Church%20Records/Rau_GENEALOGY_OF_SOME_GERMAN_EVANGELICAL_Churches_in_Cincy_and_history.pdf) from Hamilton County, Ohio, Genealogical Society's website.
 
-- An article entitled “History of the German Evangelical Churches in Cincinnati,” by Robert C. Rau, appeared in the March 1989 issue of *The German Immigrant*.
+- “History of the German Evangelical Churches in Cincinnati,” by Robert C. Rau, appeared in the March 1989 issue of *The German Immigrant*.
