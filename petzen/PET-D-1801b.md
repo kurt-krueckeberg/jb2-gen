@@ -8,7 +8,7 @@
 * - Fact
   - Details
 * - **Status**
-  - Head of the household (Hausherr)
+  - Master of the house (Hausherr)
 * - **Cause of death**
   - Consumption (tuberculosis)
 * - **Age at Death**
