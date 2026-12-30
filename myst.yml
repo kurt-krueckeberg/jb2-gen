@@ -500,8 +500,8 @@ project:
             - file: petzen/PET-M-1790b.md
             - file: petzen/PET-M-1790d.md
             - file: petzen/PET-B-1790a.md
-            - file: petzen/PET-D-1790a.md
             - file: petzen/PET-C-1790a.md
+            - file: petzen/PET-D-1790a.md
             - file: petzen/PET-M-1790e.md
             - file: petzen/PET-D-1801b.md
             - file: petzen/PET-M-1802a.md
