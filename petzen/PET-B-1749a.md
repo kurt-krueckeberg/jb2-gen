@@ -26,18 +26,16 @@ Petzen Parish, 1641-1784".
 
 ## Transliteration
 
-```{div}
-:class: doc-text
-d 15t Julii Johann Henrich Weiland des Herman Henrich Weilands junioris
-Sohn zu Eversen getauft, Gevatt. Fahlsing, Busche Alday
+```{record}
+d 15t  Julii Johann Henrich Weiland des Herman Henrich Weilands junioris
+       Sohn zu Eversen getauft, Gevatt. Fahlsing, Busche Alday
 ```
 
 ## Translation
 
-```{div}
-:class: doc-text
-15 July — Johann Henrich Weiland, son of Herman Henrich Weiland junior of Evesen, was baptized. Sponsors:
-Fahlsing, Busche, Aldag.
+```{record}
+15 July  Johann Henrich Weiland, son of Herman Henrich Weiland junior of Evesen, was baptized. Sponsors:
+         Fahlsing, Busche, Aldag.
 ```
 
 ## Citation
