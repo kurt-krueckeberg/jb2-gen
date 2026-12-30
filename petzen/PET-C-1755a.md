@@ -13,7 +13,7 @@
 
 ## Confirmation Record 
 
-The confirmation is the penultimate entry on {ref}`image 313 <PET-C-1755a>`, on the left page
+The confirmation is the penultimate entry on {ref}`image 310 <PET-C-1755a>`, on the left page
 (the pages are unnumbered) of the Petzen Kirchenbuch "Verzeichnis der Getauften und Konfirmierten
 1641-1784".
 
@@ -53,5 +53,5 @@ Charlotte Dieckmans, daughter of an Einlieger, Röcke
 with images, *Archion* (<https://www.archion.de/p/881666c669/>: 30 October
 2023), path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
-Verzeichnis der Getauften und Konfirmierten 1641-1784, image 313 of 322
+Verzeichnis der Getauften und Konfirmierten 1641-1784, image 310 of 322
 
