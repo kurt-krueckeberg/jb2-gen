@@ -43,6 +43,9 @@ directive, actually need an image:
 | Weiland  | PET-C-1783a.md |
 | Weiland  | PET-C-1784a.md |
 
+## 1b. Create family graphical chart for chain of migration familes
+
+See `yml-family-char/chart.yml`.
 
 ## 2. Create "Family Relationships and Other Facts"?
 
@@ -55,6 +58,7 @@ Use these example markdown files as examples of what should be done:
 - 
 - 
 - 
+
 ## 3. Ask Calude to do These Things, Too.
 
 - Scan other folders than just frille and petzen that have church records and proofread them,
