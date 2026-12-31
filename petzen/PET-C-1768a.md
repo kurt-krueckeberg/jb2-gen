@@ -30,6 +30,6 @@ Ilsa Margaretha Weilands of Berenbusch
 (PET-C-1768a)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion*
-(<https://www.archion.de/p/88fcbde3e9/> : 26 August), path: Niedersachsen > Niedersächsisches
+(<https://www.archion.de/p/88fcbde3e9/> : 26 August 2026), path: Niedersachsen > Niedersächsisches
 Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe >
 Petzen > Verzeichnis der Getauften und Konfirmierten 1641-1784, image 315 of 322
