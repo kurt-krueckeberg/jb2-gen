@@ -592,7 +592,6 @@ project:
     - file: next-todo/index.md
       title: Next Research Plans
       children:
-        - file: next-todo/weiland-cluster-research.md
         - file: next-todo/weiland-family-group-sheets.md
         - file: next-todo/jfweiland-married-1769-questions.md
 site:

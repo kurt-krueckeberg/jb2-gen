@@ -1,26 +1,5 @@
 # Create Family Group Sheet for Fridrich Wilhelm Weiland, born 1777
 
-In the [Weiland FamilySearch.org
-tree](https://www.familysearch.org/en/tree/pedigree/portrait/GSBH-MC5),
-Friderich Wilhelm Weiland, born in 1777, married in 1804, has three wives
-
-```{figure} images/wives-of-fw-weiland-1777.jpg
-:class: image-override
-
-The three "identical" individuals as wives of Friderich Wilhelm Weiland
-```
-
-in the family search tree, although he was only married once--I believe. 
-
-In the family search tree, two of the wives have practically the same name
-and probably should be merged. The only difference appears to be in form
-and spelling of  their names. One has abbreviated given names, like "Marg."
-instead of Margaretha.
-
-I probably should go all through the Petzen register baptisms for 1785-1724
-and look for all the baptisms to Friderich Wilhelm Weiland and his wife. I
-believe I've already done this and put all of them on gen.krueckeberg.org.
-
 Next I can compare the perspective family group for Friderich Wilhelm
 Weiland to the PDF that Steve put together which is listed below under
 Sources.
@@ -97,21 +76,6 @@ Sources below.
 ### Beverly Jenkins Booklet 
 
 [Beverly Jenkin's Weiland Family History](family-history-of-weilands-beverly-jenkins.pdf).
-
-
-### An email from Steve
-
-> Today I was given permission to share these pages from Beverly’s booklet. (Mel — this is a niece of Lynford Weiland from Monmouth High School.) My sister Deborah in Decatur helped me get Bev’s contact info about two months ago. Beverly (b. 1968) has two jobs and is quite busy.
-
-> Her family’s account begins with Heinrich Wilhelm Weiland (“Henry”) — the ancestor of the Decatur Weilands. Henry, his wife Sophia Piehl, and three children immigrated from Germany in 1849 on the ship “Orion” and arrived in NYC on Nov 5, 1949.
-
-> This is the same ship that brought Johann Heinrich Krueckeberg and family to NYC. I’m sure that “Henry” Weiland also knew our ancestor Carl Friedrich Krückeberg.
-
-> I’ve highlighted sections in Bev's booklet showing additional connections between the Weilands, Krueckebergs and Bleekes. Many of the connections are baptismal sponsors from the time they were together at St Cosmos St Damian in Petzen, Germany.
-
-> The pedigree diagrams show “Henry’s” parents as Friedrich Wilhelm Weiland and Katharina Hahn — however these two are not mentioned in Beverly’s booklet. Beverly does mention Louise Dorothea Weiland (Carl Friedrich Krückeberg’s wife) and her parents (Fr Wm Weiland and Anna Drinckuth), but she wasn’t able to confirm how the three of them were connected to her line. Beverly also mention Caroline Sophie Weiland (married to Johann Heinrich Krückeberg).
-
-> Mel and I have speculated that there was one Fr Wm Weiland and that he had two wives (Hahn and Drinkuth). One more mystery — Carl Friedrich Krückeberg’s "Certificate of the Emigrant" states that his wife Louise Dorothea Weiland was the third of three daughters.
 
 ### Friedrich Wilhelm Weiland PDFs from Steve
 
