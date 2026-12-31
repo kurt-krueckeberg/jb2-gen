@@ -589,10 +589,6 @@ project:
             - file: petzen/PET-B-1810a.md
     - file: derived-church-records/FS-CFK.md
       title: Derived Church Records
-    - file: next-todo/index.md
-      title: Next Research Plans
-      children:
-        - file: next-todo/jfweiland-married-1769-questions.md
 site:
   options:
     folders: true
