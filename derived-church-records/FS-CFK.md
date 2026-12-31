@@ -161,13 +161,14 @@ L. Schwerdtmann of Bergkirchen.
 "Philippine Leonore, née Bleeken" is inaccurate. It should be "Philippine Leonore, née Werkmeister".
 ```
 
-Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familienschein** as **family record**.
-"Familienschein des Auswanderers" thus translates as: **Emigrant’s Family Record**.
+Ernest Thode’s *German-English Genealogical Dictionary*, defines **Familienschein** as **family
+record**.
 
-At the bottom of the document is the name of an official who is "von Bergkirchen" ("from Bergkirchen"). Bergkirchen is
-22 miles distant from Petzen.
+At the bottom of the document is the name of an official who is "von Bergkirchen" ("from
+Bergkirchen"). Bergkirchen is 22 miles distant from Petzen.
 
-[^melvin-p4]: Melvin E. W. Krueckeberg, The Union Township Krueckebergs (Krückeberg) from Germany to Adams
-County, Indiana, 1850 to June 29, 2008 ([no place of publication]: privately printed, 2008), 4;
-spiral-bound volume made available at the Krueckeberg family reunion, Union Township Hall,
-Adams County, Indiana, 29 June 2008; copy held by Kurt Krueckeberg, Fort Wayne, Indiana, 2026 
+[^melvin-p4]: Melvin E. W. Krueckeberg, The Union Township Krueckebergs (Krückeberg) from
+Germany to Adams County, Indiana, 1850 to June 29, 2008 ([no place of publication]:
+privately printed, 2008), 4; spiral-bound volume made available at the Krueckeberg family
+reunion, Union Township Hall, Adams County, Indiana, 29 June 2008; copy held by Kurt
+Krueckeberg, Fort Wayne, Indiana, 2026 
