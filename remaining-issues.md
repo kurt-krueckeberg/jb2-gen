@@ -76,7 +76,7 @@ JB2 project, maybe in jb2-ancestry.
         - file: records/emigration/wilhelm-weiland-aug-25-1849-emigration-notice.md
 ```
 
-## 6. For PDF/Book add basic intro
+## 6. Add basic intro
 
-The will list the three Bleeke familes, the two Krückeberg families, and there proven
-relationships. Don't include anzthing not easily proven.
+The will list the three Bleeke familes, the two Krückeberg families, the Weilands and their proven
+relationships. Don't include anything not  proven or other than highly certain.
