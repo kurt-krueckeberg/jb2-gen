@@ -70,18 +70,3 @@ History](storage-4-current-research/weiland-family-history-by-beverly-jenkins.pd
 > The pedigree diagrams show “Henry’s” parents as Friedrich Wilhelm Weiland and Katharina Hahn — however these two are not mentioned in Beverly’s booklet. Beverly does mention Louise Dorthea Weiland (Carl Friedrich Krückeberg’s wife) and her parents (Fr Wm Weiland and Anna Drinckuth), but she wasn’t able to confirm how the three of them were connected to her line. Beverly also mention Caroline Sophie Weiland (married to Johann Heinrich Krückeberg).
 > Mel and I have speculated that there was one Fr Wm Weiland and that he had two wives (Hahn and Drinkuth). One more mystery — Carl Friedrich Krückeberg’s "Certificate of the Emigrant" states that his wife Louise Dorothea Weiland was the third of three daughters.
 
-### Friedrich Wilhelm Weiland PDFs from Steve
-
-<storage-4-current-research/friedrich-wilhelm-weiland-evesen-no-20.pdf>
-<storage-4-current-research/friedrich-wilhelm-weiland-pedigree.pdf>
-
-### Email Conversations re Weiland Ancesry
-
-Here are links to email conversations concerning the ancestry of the Weiland family:
-
-- <https://mail.google.com/mail/mu/mp/24/#cv/search/Jenkins/1929b6f98625b31d>
-- <https://mail.google.com/mail/mu/mp/24/#cv/search/Jenkins/1929b6f98625b31d>
-- <https://mail.google.com/mail/mu/mp/24/#cv/search/Jenkins/1929b6ca8e398eac>
-- <https://mail.google.com/mail/mu/mp/24/#cv/search/Jenkins/18baaf66dd3669db>
-- <https://mail.google.com/mail/mu/mp/24/#cv/search/Beverly%20Jenkins/173acc83c95ae3f6>
-
