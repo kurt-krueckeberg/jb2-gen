@@ -52,7 +52,7 @@ For those transliteration/translation markdown pages that currently don't have t
 ## 3. Ask Calude to do These Things, Too.
 
 - Scan other folders than just frille and petzen that have church records and proofread them,
-  too, in like manner, checking grammar, properly formatting, and correctness.
+  too, in like manner, checking grammar, properly formatting, and correctness of the trabsliteration.
 - Scan all folders to ensure there are no TODO remaining in the markdown files that are
   included in myst.yml.
 
