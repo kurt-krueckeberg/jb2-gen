@@ -31,6 +31,6 @@ Wilhelm, buried, [age] 2 years, 16 [weeks?].
 (PET-D-1745a)=
 
 "Archion Protestant Kirchenbücher Portal", database with images, *Archion*
-(<https://www.archion.de/p/c2e13e71bf/> : ), path: Niedersachsen > Niedersächsisches
+(<https://www.archion.de/p/c2e13e71bf/> : 30 Dec. 2026 ), path: Niedersachsen > Niedersächsisches
 Landesarchiv > Kirchenbücher der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe >
 Petzen > Verzeichnis der Getrauten und Gestorbenen 1641-1784, image 163 of 239
