@@ -2,9 +2,8 @@
 
 ## 1. Supply Images for These Markdown Files
 
-These 34 confirmation records have transliteration and translation sections but no `{figure}`
-directive. I checked them against the current files on main, and all are in the `petzen`
-folder.
+Decide if these 34 confirmation records that have transliteration and translation sections but no `{figure}`
+directive, actually need an image:
 
 | Surname | File name |
 |---|---|
@@ -47,8 +46,15 @@ folder.
 
 ## 2. Create "Family Relationships and Other Facts"?
 
-For those transliteration/translation markdown pages that currently don't have them.
+For those markdown files that have transliteration/translation markdown pages, and that
+currently don't have a h2 section of "Family Relationships and Other Facts", add such a section
+as the first h2 section that gives in table form the
 
+Use these example markdown files as examples of what should be done:
+
+- 
+- 
+- 
 ## 3. Ask Calude to do These Things, Too.
 
 - Scan other folders than just frille and petzen that have church records and proofread them,
