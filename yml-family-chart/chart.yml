@@ -1,0 +1,55 @@
+people:
+
+  jobstk-1765:
+    name: Jobst Heinrich Krückeberg
+    family: Krückeberg
+    born: 1765
+
+  jhk-1806:
+    name: Johann Heinrich Krückeberg
+    family: Krückeberg
+    born: 12 Aug 1806
+    birthplace: No. 10 Berenbusch
+    emigrated: 1849
+
+  christine-1796:
+    name: Christine Luise Krückeberg
+    family: Krückeberg
+    born: 1796
+
+  christianf-bleeke:
+    name: Christian Friedrich Bleeke
+    family: Bleeke
+  
+  ldw-1811:
+    name: Lousie Dorothee Weiland
+    born: 2 January 1811
+    family: Weiland
+    birthplace: no. 20 Evesen
+    emigrated: 1850
+
+families:
+
+  - husband: jobstk-1765
+    children:
+      - jhk-1806
+      - id: christine-1796
+        proven: false
+
+  - husband: hw-weiland
+    wife: ??
+    married: about ???
+
+  - husband: jhp-bleeke
+    wife:
+    married: about ???
+
+  - husband: carlfried-bleeke
+    wife: 
+    married: 
+
+  - husband: christianf-bleeke
+    wife: christine-1796
+    married: about 1820
+
+
