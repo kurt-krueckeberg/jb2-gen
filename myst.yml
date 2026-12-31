@@ -28,7 +28,7 @@ project:
     - file: church-records/index.md
       title: Original Church Records
       children:
-        - file: church-records/explanatory-notes.md
+        - title: "Explantory Notes"
           children:
             - file: root/nachträge.md
               children:
