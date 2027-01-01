@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Groom Details
+```{flat-table} Groom Details
 :header-rows: 1
 
 * - Name
@@ -26,7 +26,7 @@
   - Evesen, No. 21
 ```
 
-```{list-table} Bride's Details
+```{flat-table} Bride's Details
 :header-rows: 1
 
 * - Name
@@ -51,7 +51,7 @@
   - Schein
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Facts
@@ -83,7 +83,7 @@ The continuation of marriage entry onto page 29:
 ```
 
 
-```{list-table} Column headers and marriage entry No. 3
+```{flat-table} Column headers and marriage entry No. 3
 :header-rows: 1
 
 * - No.
@@ -117,7 +117,7 @@ The clerk first entered another bride: Anna Marie Bahe, aged 29, first legitimat
 Röcke. He struck out her details and wrote those of Marie Elisabeth Raulfing above them.
 ```
 
-```{list-table} column headers and marriage entry No. 3
+```{flat-table} column headers and marriage entry No. 3
 :header-rows: 1
 
 * - No.

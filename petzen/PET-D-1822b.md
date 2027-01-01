@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Jobst Heinrich Krückeberg Facts
+```{flat-table} Jobst Heinrich Krückeberg Facts
 :header-rows: 1
 
 * - Fact
@@ -30,14 +30,14 @@
   - Lutheran
 ```
 
-```{list-table} Wife Facts
+```{flat-table} Wife Facts
 :header-rows: 1
 
 * - Facts
 * - Died 8 [May?] 1849
 ```
 
-```{list-table} Survivor Facts
+```{flat-table} Survivor Facts
 :header-rows: 1
 
 * - Survivors
@@ -110,7 +110,7 @@ Page 655:
 
 ## Transliteration and Translation of Pages 654 and 655
 
-```{list-table} entry 14, in year 1822, for Johann Heinrich Krückeberg
+```{flat-table} entry 14, in year 1822, for Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - Zahl
@@ -131,7 +131,7 @@ Page 655:
   - die Witve starb d 8. [Mai?] 1849
 ```
 
-```{list-table} entry 14, in year 1822, for Johann Heinrich Krückeberg
+```{flat-table} entry 14, in year 1822, for Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - No.

@@ -17,7 +17,7 @@ Getrauten und Gestorbenen 1785-1827*.
 
 ## Transliteration and Translation
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Nro.
@@ -39,7 +39,7 @@ Getrauten und Gestorbenen 1785-1827*.
   - 1 Wittver. 1 Sohn und 2. Töchter
 ```
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - No.

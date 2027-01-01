@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant
@@ -19,7 +19,7 @@
   - lodger at No. 7 Röcke
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Sponsors
@@ -28,7 +28,7 @@
     - midwife Steinman’s daughter, Nammen.
 ```
 
-```{list-table} Other facts
+```{flat-table} Other facts
 :header-rows: 1
 
 * - Fact

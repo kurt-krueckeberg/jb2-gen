@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} December 13, 1744, baptism of Catharina Margareta Weiland 
+```{flat-table} December 13, 1744, baptism of Catharina Margareta Weiland 
 :header-rows: 1
 
 * - Infant
@@ -13,7 +13,7 @@
   - Ostermeiers place in Nordholz
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

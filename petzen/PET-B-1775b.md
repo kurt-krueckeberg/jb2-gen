@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Father
@@ -17,7 +17,7 @@
   - 10 Sep. 1775
 ```
 
-```{list-table} Godmother
+```{flat-table} Godmother
 :header-rows: 1
 
 * - Name

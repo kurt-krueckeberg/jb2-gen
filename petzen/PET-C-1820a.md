@@ -5,7 +5,7 @@ top-right column of confirmed **Knaben** (boys). He is listed first.
 
 ## Family Relationship and Other Facts
 
-```{list-table} Name of Confirmant
+```{flat-table} Name of Confirmant
 :header-rows: 1
 
 * - Name

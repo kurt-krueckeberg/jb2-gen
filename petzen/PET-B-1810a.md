@@ -13,7 +13,7 @@ Gestorbenen 1785-1827.
 
 ## Transliteration and Translation
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Zahl
@@ -56,7 +56,7 @@ Gestorbenen 1785-1827.
     in Evesen
 ```
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - no.

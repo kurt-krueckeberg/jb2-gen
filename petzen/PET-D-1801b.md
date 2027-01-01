@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Decedent Facts
+```{flat-table} Decedent Facts
 :header-rows: 1
 
 * - Fact
@@ -28,7 +28,7 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Transliteration
 
-```{list-table} Johann Heinrich Weiland Death/Burial Record
+```{flat-table} Johann Heinrich Weiland Death/Burial Record
 :header-rows: 1
 
 * - Anzahl
@@ -55,7 +55,7 @@ of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Translation
 
-```{list-table} Johann Heinrich Weiland Death/Burial Record
+```{flat-table} Johann Heinrich Weiland Death/Burial Record
 :header-rows: 1
 
 * - Num.

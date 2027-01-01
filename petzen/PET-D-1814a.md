@@ -23,7 +23,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Transliteration and Translation
 
-```{list-table} 26 January 1814 Death and 31 January Burial
+```{flat-table} 26 January 1814 Death and 31 January Burial
 :header-rows: 1
 
 * - Zahl
@@ -49,7 +49,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 **Ilse** is a shortened form of Ilsabey, a regional form of Elisabeth. For more on these names,
 see {ref}`petzen-ilsabey`.
 
-```{list-table} 26 January 1814 Death and 31 January Burial
+```{flat-table} 26 January 1814 Death and 31 January Burial
 :header-rows: 1
 
 * - Num.

@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table} July 25, 1784, marriage of Johann Friderich Wilhelm Bünte-Weiland 
+```{flat-table} July 25, 1784, marriage of Johann Friderich Wilhelm Bünte-Weiland 
 :header-rows: 1
 
 * - Groom

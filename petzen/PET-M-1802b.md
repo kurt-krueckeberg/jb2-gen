@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 11 April 1802 Marriage of Widower Johann Heinrich Krückeberg
+```{flat-table} 11 April 1802 Marriage of Widower Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - 
@@ -62,7 +62,7 @@ wording another marriage record where **geschwächt** is clearer, that of
 For what it means, see {ref}`petzen-geschwaecht`.
 ```
 
-```{list-table} Johann Heinrich Krückeberg Marriage, on 11 April 1802, entry number 10, page 19:
+```{flat-table} Johann Heinrich Krückeberg Marriage, on 11 April 1802, entry number 10, page 19:
 :header-rows: 1
 
 * - Zahl
@@ -81,7 +81,7 @@ For what it means, see {ref}`petzen-geschwaecht`.
   - Einliegerin
 ```
 
-```{list-table} Johann Heinrich Krückeberg Marriage, on 11 April 1802, entry number 10, page 19:
+```{flat-table} Johann Heinrich Krückeberg Marriage, on 11 April 1802, entry number 10, page 19:
 :header-rows: 1
 
 * - Num

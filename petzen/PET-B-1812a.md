@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} December 2, 1812 Birth
+```{flat-table} December 2, 1812 Birth
 :header-rows: 1
 
 * - Name
@@ -19,7 +19,7 @@
   - 2nd girl
 ```
 
-```{list-table} Family Facts
+```{flat-table} Family Facts
 :header-rows: 1
 
 * - 
@@ -39,7 +39,7 @@
   - Lutheran
 ```
 
-```{list-table} Nachträge for Caroline Dorothee Krückeberg
+```{flat-table} Nachträge for Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Marriage Date
@@ -48,7 +48,7 @@
   - 14 Dec. 1869
 ```
 
-```{list-table} Nachträge for Carl Friedrich Gottlieb Krückeberg, father of Caroline Dorothee Krückeberg
+```{flat-table} Nachträge for Carl Friedrich Gottlieb Krückeberg, father of Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Baptism
@@ -57,14 +57,14 @@
   - [13 Mar. 1803](PET-M-1803a.md)
 ```
 
-```{list-table} Nachträge for Philippine Leonore geb. Bleeke, mother of Caroline Dorothee Krückeberg
+```{flat-table} Nachträge for Philippine Leonore geb. Bleeke, mother of Caroline Dorothee Krückeberg
 :header-rows: 1
 
 * - Baptism
 * - [4 May 1783](PET-B-1783c.md)
 ```
 
-```{list-table} Baptismal Sponsors
+```{flat-table} Baptismal Sponsors
 :header-rows: 1
 
 * - Name
@@ -109,7 +109,7 @@ because it did not exist until circa 1810, when Jobst Heinrich Krückeberg was g
 new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor Krückeberg in Evesen](xref:nla/146/doc1).
 ```
 
-```{list-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245
+```{flat-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245
 
 * - **Zahl**
   - **Name des Kindes**
@@ -178,7 +178,7 @@ new Stätte no. 18 Berenbusch. See [Document 1: Petition submitted by the tailor
     in Röcke
 ```
 
-```{list-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245
+```{flat-table} 244 Geboren im Kirchspiele Petzen (Births in the Parish of Petzen) im Jahr 1812 245
 
 * - **Number**
   - **Child’s Name**

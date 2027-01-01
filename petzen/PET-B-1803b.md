@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Role
@@ -16,7 +16,7 @@
   - no. 19 Evesen
 ```
 
-```{list-table} Child’s Birth Date and Place and Baptism Dates
+```{flat-table} Child’s Birth Date and Place and Baptism Dates
 :header-rows: 1
 
 * - Name
@@ -29,7 +29,7 @@
   - 31 July 1803
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
@@ -57,7 +57,7 @@ Portion of baptism record on page 159
 
 ## Transliteration and Translation of Entry 23
 
-```{list-table} birth of Sophie Caroline Krückeberg in 1803
+```{flat-table} birth of Sophie Caroline Krückeberg in 1803
 :header-rows: 1
 
 * - No
@@ -82,7 +82,7 @@ Portion of baptism record on page 159
   - Soph: Ernestine Wilharm aus Evesen
 ```
 
-```{list-table} birth of Sophie Caroline Krückeberg in 1803
+```{flat-table} birth of Sophie Caroline Krückeberg in 1803
 :header-rows: 1
 
 * - No.

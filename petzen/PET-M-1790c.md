@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship Facts for October 12, 1790 Marriage
+```{flat-table} Family Relationship Facts for October 12, 1790 Marriage
 :header-rows: 1
 
 * - 
@@ -19,14 +19,14 @@
   - no. 41 Meinsen
 ```
 
-```{list-table} Nachträge for Jobst Heinrich Krückeberg
+```{flat-table} Nachträge for Jobst Heinrich Krückeberg
 :header-rows: 1
 
 * - Death Date
 * - [21 Oct. 1822](PET-D-1822b.md)
 ```
 
-```{list-table} Nachträge for Philippine Christine Eleonore Tegtmeyer
+```{flat-table} Nachträge for Philippine Christine Eleonore Tegtmeyer
 :header-rows: 1
 
 * - Death Date

@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - Master carpenter
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

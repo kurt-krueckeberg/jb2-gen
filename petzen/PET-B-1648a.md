@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} August 13, 1648, baptism
+```{flat-table} August 13, 1648, baptism
 :header-rows: 1
 
 * - Infant
@@ -11,7 +11,7 @@
   - Hans Weiland
 ```
 
-```{list-table} Baptism sponsors
+```{flat-table} Baptism sponsors
 :header-rows: 1
 
 * - Name

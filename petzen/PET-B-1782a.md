@@ -7,7 +7,7 @@ The **"n"** on "Schäkeln" may be a inflected ending appended to the actual name
 ("Schäkel").
 ```
 
-```{list-table} Infant Johanna Sophie Charlotte Krückeberg’s Family
+```{flat-table} Infant Johanna Sophie Charlotte Krückeberg’s Family
 :header-rows: 1
 
 * - Baptism Date
@@ -20,7 +20,7 @@ The **"n"** on "Schäkeln" may be a inflected ending appended to the actual name
   - Anna Maria Elisabeth geb. Schäkel
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

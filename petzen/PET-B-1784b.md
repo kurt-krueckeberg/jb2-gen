@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} October 31, 1784, baptism of Lowisa Charlotta Weiland
+```{flat-table} October 31, 1784, baptism of Lowisa Charlotta Weiland
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - lodge in Peezen
 ``` 
 
-```{list-table} Baptism Sponsor 
+```{flat-table} Baptism Sponsor 
 :header-rows: 1
 
 * - Name
@@ -24,7 +24,7 @@
   - Peezen
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Fact

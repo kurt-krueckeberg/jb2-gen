@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 19 April 1789 Confirmant Christina Krückeberg Facts
+```{flat-table} 19 April 1789 Confirmant Christina Krückeberg Facts
 :header-rows: 1
 
 * - Confirmed on

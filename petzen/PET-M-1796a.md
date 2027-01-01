@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table} Family Relationship Facts for May 8, 1796
+```{flat-table} Family Relationship Facts for May 8, 1796
 :header-rows: 1
 
 * - 
@@ -19,7 +19,7 @@
 **†** — The village name is ambiguous. Evesen appears to be struck through,
 and Berenbusch is my best guess for what is written underneath it.
 
-```{list-table} Facts
+```{flat-table} Facts
 :header-rows: 1
 
 * - Name
@@ -49,7 +49,7 @@ the 4th marriage of 1796:
 
 ## Transliteration and Translation
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Anzahl
@@ -72,7 +72,7 @@ the 4th marriage of 1796:
   - 11
 ```
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - Num.

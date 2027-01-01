@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} April 12, 1784, baptism of Philippine Eleonore Weiland of Peezen 
+```{flat-table} April 12, 1784, baptism of Philippine Eleonore Weiland of Peezen 
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - Maria Elisabeth Raulfing 
 ``` 
 
-```{list-table} Facts
+```{flat-table} Facts
 :header-rows: 1
 
 * - Fact
@@ -23,7 +23,7 @@
 * - Father: Knecht = servant; farmhand; laborer; apprentice
 ```
 
-```{list-table} Baptism Sponsor 
+```{flat-table} Baptism Sponsor 
 :header-rows: 1
 
 * - Name

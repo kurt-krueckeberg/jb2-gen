@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Father
@@ -58,7 +58,7 @@ page 420, entry 13, of the Petzen "Verzeichnis der Getauften, Konfirmierten, Get
 
 ## Transliteration and Translation of Entry 13
 
-```{list-table} Transliteration of Column Headers and Entry 13
+```{flat-table} Transliteration of Column Headers and Entry 13
 :header-rows: 1
 
 * - Zahl
@@ -77,7 +77,7 @@ page 420, entry 13, of the Petzen "Verzeichnis der Getauften, Konfirmierten, Get
   - 
 ```
 
-```{list-table} Transliteration of Column Headers and Entry 13
+```{flat-table} Transliteration of Column Headers and Entry 13
 :header-rows: 1
 
 * - Number

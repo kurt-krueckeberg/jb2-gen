@@ -1,6 +1,6 @@
 # 1748 Anna Maria Weiland of Nordholtz Baptism
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Father

@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant
@@ -13,7 +13,7 @@
   - Petzen
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name 

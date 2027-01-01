@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} March 17, 1811, marriage of Philippine Louise Weiland
+```{flat-table} March 17, 1811, marriage of Philippine Louise Weiland
 :header-rows: 1
 
 * - Groom 
@@ -15,7 +15,7 @@
   - 25
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Fact
@@ -39,7 +39,7 @@ to Carl Mensching is on {ref}`image 26 <PET-M-1811a>` of the Petzen *Verzeichnis
 
 ## Transliteration
 
-```{list-table} 
+```{flat-table} 
 :header-rows: 1
 
 * - Zahl
@@ -83,7 +83,7 @@ the bride. For more on this word, see {ref}`petzen-geschwaecht`.
 
 ## Translation
 
-```{list-table} Marriage entry 2
+```{flat-table} Marriage entry 2
 :header-rows: 1
 
 * - Number

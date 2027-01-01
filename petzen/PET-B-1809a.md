@@ -11,7 +11,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
 
 ```
 
-```{list-table} Wilhelmine Leonore Weiland
+```{flat-table} Wilhelmine Leonore Weiland
 :header-rows: 1
 
 * - Zahl
@@ -57,7 +57,7 @@ The birth and baptism of Wilhelmine Leonore Weiland is on {ref}`image 108, pages
     Röcke
 ```
 
-```{list-table} Wilhelmine Leonore Weiland
+```{flat-table} Wilhelmine Leonore Weiland
 :header-rows: 1
 
 * - Number

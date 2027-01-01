@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Child
@@ -19,7 +19,7 @@
   - #19 Evesen
 ```
 
-```{list-table} Nachtrag for Christine Louise
+```{flat-table} Nachtrag for Christine Louise
 :header-rows: 1
 
 * - Marriage Date
@@ -28,7 +28,7 @@
   - Sep 11, 1878
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
@@ -71,7 +71,7 @@ is the third entry from the top.
 The dates of her marriage and death, written below her name, have been displayed separately
 ```
 
-```{list-table} birth of Christine Louise Krückeberg in 1798
+```{flat-table} birth of Christine Louise Krückeberg in 1798
 :header-rows: 1
 
 * - An
@@ -104,7 +104,7 @@ Transliteration of dates written below her name
  gest. 11.9.1878
 ```
 
-```{list-table} Birth of Christine Louise Krückeberg in 1798
+```{flat-table} Birth of Christine Louise Krückeberg in 1798
 :header-rows: 1
 
 * - On

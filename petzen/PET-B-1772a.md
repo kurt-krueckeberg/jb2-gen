@@ -16,7 +16,7 @@
   - Christina Ilsabei née Steding
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Baptism Sponsors

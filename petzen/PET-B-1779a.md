@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant

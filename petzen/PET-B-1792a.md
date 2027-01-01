@@ -4,7 +4,7 @@
 
 The baptism of Philippine Caroline Christine Kruckebergen 1792, page 105.
 
-```{list-table} 1792 Philippine Caroline Christine Kruckeberg Baptism
+```{flat-table} 1792 Philippine Caroline Christine Kruckeberg Baptism
 :header-rows: 1
 
 * - Child
@@ -23,7 +23,7 @@ The baptism of Philippine Caroline Christine Kruckebergen 1792, page 105.
   - 3 Feb. 1792
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
@@ -35,7 +35,7 @@ The baptism of Philippine Caroline Christine Kruckebergen 1792, page 105.
   - Evesen
 ```
 
-```{list-table} Nachträge for Philippine Caroline Christine Kruckeberg
+```{flat-table} Nachträge for Philippine Caroline Christine Kruckeberg
 :header-rows: 1
 
 * - Fact

@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship Facts
+```{flat-table} Family Relationship Facts
 :header-rows: 1
 
 * - Father
@@ -30,7 +30,7 @@ in 1780, and they had a daughter, Philippine Eleonore Werkmeister, who was
 Friedrich Krückeberg’s mother.
 ```
 
-```{list-table} Child Facts
+```{flat-table} Child Facts
 :header-rows: 1
 
 * - Name
@@ -48,7 +48,7 @@ Friedrich Krückeberg’s mother.
   - 1st son
 ```
 
-```{list-table} Father Carl Friedrich Gottlieb Krückeberg Facts
+```{flat-table} Father Carl Friedrich Gottlieb Krückeberg Facts
 :header-rows: 1
 
 * - Name
@@ -62,7 +62,7 @@ Friedrich Krückeberg’s mother.
   - Lutheran
 ```
 
-```{list-table} Mother Philippine Lenore geb. Werkmeister/Bleeken Facts
+```{flat-table} Mother Philippine Lenore geb. Werkmeister/Bleeken Facts
 :header-rows: 1
 
 * - Name
@@ -73,7 +73,7 @@ Friedrich Krückeberg’s mother.
   - Lutheran
 ```
 
-```{list-table} Baptismal Sponsor
+```{flat-table} Baptismal Sponsor
 :header-rows: 1
 
 * - Name
@@ -186,7 +186,7 @@ Translation of Header for Pages 186 and 187
 
 ## Transliteration and Translation of Entry 20
 
-```{list-table} Carl Friedrich Krückeberg Baptism
+```{flat-table} Carl Friedrich Krückeberg Baptism
 :header-rows: 1
 
 * - N.
@@ -221,7 +221,7 @@ As mentioned above, the maiden name **Bleeken** is in error in the church regist
 [here](xref:ancestry/ancestry/proof-arg-philippine-eleonore-werkmeister).
 ```
 
-```{list-table} Carl Friedrich Krückeberg Baptism
+```{flat-table} Carl Friedrich Krückeberg Baptism
 :header-rows: 1
 
 * - N.

@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table} Confirmand
+```{flat-table} Confirmand
 :header-rows: 1
 
 * - Name

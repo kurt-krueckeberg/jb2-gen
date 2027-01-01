@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Decedent
+```{flat-table} Decedent
 :header-rows: 1
 
 * - Name
@@ -15,7 +15,7 @@
   - Lutheran
 ```
 
-```{list-table} Decedent Facts
+```{flat-table} Decedent Facts
 :header-rows: 1
 
 * - Place of Death
@@ -47,7 +47,7 @@ around 31 December 1743; no corresponding December 1743 birth or baptism
 entry for a Johann Henrich Krückeberg has been found.
 ```
 
-```{list-table} Survivors’s Facts
+```{flat-table} Survivors’s Facts
 :header-rows: 1
 
 * - Survivors
@@ -128,7 +128,7 @@ living on a Leibzucht or life estate[-in ending is feminine] (Online
 source)
 ```
 
-```{list-table} entry 1, in year 1822, for Johann Heinrich Krückeberg
+```{flat-table} entry 1, in year 1822, for Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - Zahl
@@ -149,7 +149,7 @@ source)
   - 
 ```
 
-```{list-table} entry 1, in year 1822, for Johann Heinrich Krückeberg
+```{flat-table} entry 1, in year 1822, for Johann Heinrich Krückeberg
 :header-rows: 1
 
 * - No.

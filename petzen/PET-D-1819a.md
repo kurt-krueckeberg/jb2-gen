@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} late Philippine Dorothee Krückeberg
+```{flat-table} late Philippine Dorothee Krückeberg
 :header-rows: 1
 
 * - Decedent
@@ -19,7 +19,7 @@
   - Jan. 9, 1819
 ```
 
-```{list-table} Facts
+```{flat-table} Facts
 :header-rows: 1
 
 * - Fact
@@ -102,7 +102,7 @@ labor, or they might have been "living in" as hired hands or with family.
 
 :::
 
-```{list-table} death record #1 for 1819
+```{flat-table} death record #1 for 1819
 :header-rows: 1
 
 * - Zahl
@@ -126,7 +126,7 @@ labor, or they might have been "living in" as hired hands or with family.
   - 
 ```
 
-```{list-table} death record #1 for 1819
+```{flat-table} death record #1 for 1819
 :header-rows: 1
 
 * - Number

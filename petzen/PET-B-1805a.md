@@ -46,7 +46,7 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Transliteration 
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Nro
@@ -73,7 +73,7 @@ Petzen Kirchenbuch volume "Verzeichnis der Getauften, Konfirmierten, Getrauten u
 
 ## Translation
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - No

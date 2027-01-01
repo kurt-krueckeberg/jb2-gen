@@ -24,7 +24,7 @@ no. 11 Evesen.
 
 ## Transliteration and Translation
 
-```{list-table} Anne Marie Philippine Wilharm
+```{flat-table} Anne Marie Philippine Wilharm
 :header-rows: 1
 
 * - Anzahl
@@ -49,7 +49,7 @@ no. 11 Evesen.
   - Apr. 14
 ```
 
-```{list-table} 11 April 1797 Death Record fo Anne Marie Philippine Wilharm
+```{flat-table} 11 April 1797 Death Record fo Anne Marie Philippine Wilharm
 :header-rows: 1
 
 * - Number

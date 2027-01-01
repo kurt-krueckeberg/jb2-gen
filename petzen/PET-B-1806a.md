@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship Facts
+```{flat-table} Family Relationship Facts
 :header-rows: 1
 
 * - Father
@@ -15,7 +15,7 @@
   - No. 10 Bärenbusch
 ```
 
-```{list-table} Child Johann Heinrich Krückeberg Facts
+```{flat-table} Child Johann Heinrich Krückeberg Facts
 :header-rows: 1
 
 * - Name
@@ -28,7 +28,7 @@
   - 4th child, 1st son
 ```
 
-```{list-table} Father Jobst Heinrich Krückeberg Facts
+```{flat-table} Father Jobst Heinrich Krückeberg Facts
 :header-rows: 1
 
 * - Name
@@ -41,7 +41,7 @@
   - Lutheran
 ```
 
-```{list-table} Mother Christine Philippine Lenore Tegtmeier Facts
+```{flat-table} Mother Christine Philippine Lenore Tegtmeier Facts
 :header-rows: 1
 
 * - Name
@@ -52,7 +52,7 @@
   - Lutheran
 ```
 
-```{list-table} Baptismal Sponsor
+```{flat-table} Baptismal Sponsor
 :header-rows: 1
 
 * - Name
@@ -138,7 +138,7 @@ Pages 176-177 Header
 
 ## Transliteration and Translation of Entry 22
 
-```{list-table} 176 Getaufte im Kirchspiele Petzen im Jahr 1806 177
+```{flat-table} 176 Getaufte im Kirchspiele Petzen im Jahr 1806 177
 
 * - **N.**
   - **Name des Kindes**
@@ -170,7 +170,7 @@ Pages 176-177 Header
   - Carl Friedrich Gottlieb Krückeberg Einlieger in Bärenbusch C Friedrich Tegtmeier aus Meinsen
 ```
 
-```{list-table} 176 Baptisms in the Petzen Parish in the year 1806 177
+```{flat-table} 176 Baptisms in the Petzen Parish in the year 1806 177
 
 * - **N.**
   - **Child’s Name**

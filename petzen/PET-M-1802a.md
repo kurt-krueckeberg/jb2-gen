@@ -16,7 +16,7 @@ year 1802 is written above entry number 1:
 
 ## Transliteration
 
-```{list-table} Marriage entry number 6, page 18
+```{flat-table} Marriage entry number 6, page 18
 :header-rows: 1
 
 * - An Zahl
@@ -38,7 +38,7 @@ year 1802 is written above entry number 1:
 ```
 ## Translation
 
-```{list-table} Marriage entry number 6, page 18
+```{flat-table} Marriage entry number 6, page 18
 :header-rows: 1
 
 * - On No

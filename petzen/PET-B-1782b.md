@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Friderich Wilhelm Weiland baptism on March 24, 1782 
+```{flat-table} Friderich Wilhelm Weiland baptism on March 24, 1782 
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - lodgers/renters in Peezen
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

@@ -2,7 +2,7 @@
 
 ## Family and Other Relationship Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Child
@@ -15,14 +15,14 @@
   - 27 Aug. 1760
 ```
 
-```{list-table} Sponsor
+```{flat-table} Sponsor
 :header-rows: 1
 
 * - Name
 * - Johann Harm[Herman] Hoff
 ```
 
-```{list-table} Nachtrag (Addendum)
+```{flat-table} Nachtrag (Addendum)
 :header-rows: 1
 
 * - Event

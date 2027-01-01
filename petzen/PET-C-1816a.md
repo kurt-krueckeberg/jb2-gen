@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 21 April 1816 Confirmant Facts
+```{flat-table} 21 April 1816 Confirmant Facts
 :header-rows: 1
 
 * - Name

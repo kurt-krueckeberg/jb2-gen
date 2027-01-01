@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table}
+```{flat-table}
 * - Infant
   - Residence
   - Likely Father

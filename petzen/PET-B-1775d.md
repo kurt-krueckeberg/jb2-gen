@@ -18,14 +18,14 @@
   - Gerd’s Farm, Petzen No. 5
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Fact
 * - child begotten out of wedlock in fornication
 ```
 
-```{list-table} Baptism Sponsor
+```{flat-table} Baptism Sponsor
 :header-rows: 1
 
 * - Sponsors

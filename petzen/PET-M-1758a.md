@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Marriage Information
+```{flat-table} Marriage Information
 :header-rows: 1
 
 * - 

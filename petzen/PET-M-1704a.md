@@ -2,7 +2,7 @@
 
 ## Family and Other Relationships and Facts
 
-```{list-table} 15 October 1704 Marriage
+```{flat-table} 15 October 1704 Marriage
 :header-rows: 1
 
 * - Groom

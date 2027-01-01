@@ -2,7 +2,7 @@
 
 ## Family and Other Relationships
 
-```{list-table} Family Facts
+```{flat-table} Family Facts
 :header-rows: 1
 
 * - Father
@@ -15,7 +15,7 @@
   - Steinman's place in Nammen
 ```
 
-```{list-table} Baptism sponsors
+```{flat-table} Baptism sponsors
 :header-rows: 1
 
 * - Name

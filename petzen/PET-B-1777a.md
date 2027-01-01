@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Infant
@@ -17,7 +17,7 @@
   - no. 20 Evesen
 ```
 
-```{list-table} Baptismal Sponsors
+```{flat-table} Baptismal Sponsors
 :header-rows: 1
 
 * - Name

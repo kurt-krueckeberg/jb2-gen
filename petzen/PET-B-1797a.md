@@ -2,7 +2,7 @@
 
 ## Family and Other Relationships
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Child
@@ -17,7 +17,7 @@
   - no. 11 Evesen
 ```
 
-```{list-table} Sponsor
+```{flat-table} Sponsor
 :header-rows: 1
 
 * - Name
@@ -53,7 +53,7 @@ The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>
 
 ## Transliteration and Translation
 
-```{list-table} birth of Hans Heinrich Wilharm on 10 April 1797
+```{flat-table} birth of Hans Heinrich Wilharm on 10 April 1797
 :header-rows: 1
 
 * - Anzahl
@@ -78,7 +78,7 @@ The birth record of Hans Heinrich Wilharm occurs on {ref}`image 68 <PET-B-1797a>
   - Johann Heinrich Bruns von Nr. 10 in Evesen
 ```
 
-```{list-table} birth of Hans Heinrich Wilharm on 10 April 1797
+```{flat-table} birth of Hans Heinrich Wilharm on 10 April 1797
 :header-rows: 1
 
 * - Number

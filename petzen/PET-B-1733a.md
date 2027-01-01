@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Baptism Facts and Relationships
+```{flat-table} Baptism Facts and Relationships
 :header-rows: 1
 
 * - Baptism Date

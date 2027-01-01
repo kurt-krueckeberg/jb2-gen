@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Confirmand’s Family Group
+```{flat-table} Confirmand’s Family Group
 :header-rows: 1
 
 * - Child
@@ -31,7 +31,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ## Transliterations and Translations
 
-```{list-table} 438 Verzeichnis der am Sonntage Quasimodogeniti 1811 in der Kirche zu Petzen Confirmirten Kinder aus dem Fürstl. Schaumb. Lipp. 439
+```{flat-table} 438 Verzeichnis der am Sonntage Quasimodogeniti 1811 in der Kirche zu Petzen Confirmirten Kinder aus dem Fürstl. Schaumb. Lipp. 439
 
 * - **Zahl**
   - **Namen des Kindes**
@@ -54,7 +54,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - 
 ```
 
-```{list-table} 438 List of the children confirmed on Sunday Quasimodogeniti 1811 in the Church at Petzen from Princely Schaumburg Lippe 439
+```{flat-table} 438 List of the children confirmed on Sunday Quasimodogeniti 1811 in the Church at Petzen from Princely Schaumburg Lippe 439
 
 * - **No.**
   - **Name of the Child**

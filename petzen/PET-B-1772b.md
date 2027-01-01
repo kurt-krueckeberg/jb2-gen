@@ -18,7 +18,7 @@
   - Anna Christina, née Nerge
 ```
 
-```{list-table} Baptism Sponsor
+```{flat-table} Baptism Sponsor
 :header-rows: 1
 
 * - Sponsors

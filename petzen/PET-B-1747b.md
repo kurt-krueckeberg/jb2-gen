@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Relationships and Family Facts
+```{flat-table} Relationships and Family Facts
 :header-rows: 1
 
 * - Child

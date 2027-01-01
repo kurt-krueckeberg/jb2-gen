@@ -5,7 +5,7 @@ Anna Dorothea Elisabeth Krückeberg of Behrenbusch was [buried on 9 December 174
 
 ## Family Relationship and Other Facts
 
-```{list-table} Dorothea Elisabeth Krückeberg
+```{flat-table} Dorothea Elisabeth Krückeberg
 :header-rows: 1
 
 * - Name
@@ -17,7 +17,7 @@ Anna Dorothea Elisabeth Krückeberg of Behrenbusch was [buried on 9 December 174
     (see explanation below)
 ```
 
-```{list-table} Baptism godmother
+```{flat-table} Baptism godmother
 :header-rows: 1
 
 * - Name

@@ -16,7 +16,7 @@
   - Nordholtz
 ```
 
-```{list-table} Baptismal Sponsors
+```{flat-table} Baptismal Sponsors
 :header-rows: 1
 
 * - Name

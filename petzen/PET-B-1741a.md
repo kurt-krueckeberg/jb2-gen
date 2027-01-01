@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Sophia Maria Kruekeberg
+```{flat-table} Sophia Maria Kruekeberg
 :header-rows: 1
 
 * - Name

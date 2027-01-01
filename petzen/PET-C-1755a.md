@@ -1,6 +1,6 @@
 # 1755 Sophie Maria Krückeberg Confirmation
 
-```{list-table} Confirmant Facts
+```{flat-table} Confirmant Facts
 :header-rows: 1
 
 * - Name

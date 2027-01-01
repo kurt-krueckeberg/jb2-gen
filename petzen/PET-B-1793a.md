@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 1793 Philippina Eleonora Kruckebergen Baptism
+```{flat-table} 1793 Philippina Eleonora Kruckebergen Baptism
 :header-rows: 1
 
 * - Child
@@ -20,7 +20,7 @@
   - #19 Evesen
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
