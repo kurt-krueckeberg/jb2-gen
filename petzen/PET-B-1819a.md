@@ -2,37 +2,61 @@
 
 ## Family Relationships and Other Facts
 
-```{flat-table}
+```{list-table} January 11, 1819 Birth
 :header-rows: 1
 
-* - Child
-  - Father
-  - Mother
-  - Residence
-  - Sponsor
-* - Carl Friedrich Ernst Weiland
-  - Friedrich Wilhelm Weiland,\
-    Evesen no. 20
-  - Catharine Marie née Drinckuths,\
-    from Wülpke no. 1
-  - Evesen no. 20
-  - Heinrich Rösener,\
-    Evesen no. 18
-```
-
-```{flat-table} Facts about Carl Friedrich Ernst Weiland
-:header-rows: 1
-
-* - Birth Date
+* - Name
+  - Birth Date
+  - Birth Time
+  - Birth Place
   - Baptism Date
+  - Baptism Place
   - Birth Order
   - Sex Birth Order
-  - Death
-* - 11 Jan. 1819, 8 a.m.
+* - Carl Friedrich Ernst Weiland
+  - 11 Jan. 1819
+  - 8 a.m.
+  - Evesen
   - 14 Jan. 1819
+  - in the church
   - 7th child
   - 3rd son
-  - 8 Mar. 1849 in Petershagen
+```
+
+```{list-table} Family Facts
+:header-rows: 1
+
+* -
+  - Name
+  - Residence
+  - Birth Origin
+  - Religion
+* - **Father**
+  - Friedrich Wilhelm Weiland
+  - no. 20 Evesen
+  - no. 20 Evesen
+  - Lutheran
+* - **Mother**
+  - Catharine Marie née Drinckuths
+  - no. 20 Evesen
+  - no. 1 Wülpke
+  - Lutheran
+```
+
+```{list-table} Nachtrag for Carl Friedrich Ernst Weiland
+:header-rows: 1
+
+* - Death
+* - 8 Mar. 1849 in Petershagen
+```
+
+```{list-table} Baptismal Sponsor
+:header-rows: 1
+
+* - Name
+  - Residence
+* - Heinrich Rösener
+  - no. 18 Evesen
 ```
 
 ## Record
