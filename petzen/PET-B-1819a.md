@@ -115,7 +115,7 @@ right page
   - Friedrich Wilhelm
     Weiland n. 20 in Evesen
     Luth. Conf.
-  - Anne Catharine geb.
+  - Catharine Marie geb.
     Drinckuths aus n. 1 in
     Wülpke. Luth. Conf.
   - wohnen
@@ -160,7 +160,7 @@ right page
   - Friedrich Wilhelm
     Weiland n. 20 in Evesen
     Luth. Conf.
-  - Anne Catharine born
+  - Catharine Marie born
     Drinckuths from n. 1 in
     Wülpke, Luth. Conf.
   - live at
