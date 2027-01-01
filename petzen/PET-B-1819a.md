@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} January 11, 1819 Birth
+```{flat-table} January 11, 1819 Birth
 :header-rows: 1
 
 * - Name
@@ -23,7 +23,7 @@
   - 3rd son
 ```
 
-```{list-table} Family Facts
+```{flat-table} Family Facts
 :header-rows: 1
 
 * -
@@ -43,15 +43,16 @@
   - Lutheran
 ```
 
-```{list-table} Nachtrag for Carl Friedrich Ernst Weiland
+```{flat-table} Nachtrag for Carl Friedrich Ernst Weiland
 :header-rows: 1
 
 * - Death
 * - 8 Mar. 1849 in Petershagen
 ```
 
-```{list-table} Baptismal Sponsor
+```{flat-table} Baptismal Sponsor
 :header-rows: 1
+:width: 60%
 
 * - Name
   - Residence
