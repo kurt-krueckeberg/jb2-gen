@@ -1,4 +1,4 @@
-# 1815 Stillborn son of Friedrich Wilhelm Weiland and Anne Catharine of No. 20 Evesen Born
+# 1813 Stillborn son of Friedrich Wilhelm Weiland and Anne Catharine of No. 20 Evesen Born
 
 ## Family Relationships and Other Facts
 
