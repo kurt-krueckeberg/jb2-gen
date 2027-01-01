@@ -65,6 +65,20 @@ We know that there is only one marraige record for Friedrich/Friderich Wilhelm W
 Petzen Kirchenbuch for the years 1785-1827, that of his marraige to 2 December 1804 marraige to 
 Catharine Margarethe Drinkuth of Kleinenbremen, where she lived before her marriage.	
 
+
+Furthmore, i There is no burial record for Catharine Margarethe Drinkuth in this same volume.
+
+Please examine how her name and place or origin are described in these Petzen records:
+
+-
+-
+
+She sometimes has the surname of "Hahn", whic also appears in the Immanuel biograph of her son
+Heinrich Wilehlem Weiland (1812? - 18??) where his parenta are descriibes as ....INCLUDE THE
+SOURCE.o
+
+I belive Han is likely a Hausname because her birth record states Niederhan.
+
 ### Preliminary Findings
 
 - The "first" wife of Friderich Wilhelm Weiland, whom he married in 1804, has the
