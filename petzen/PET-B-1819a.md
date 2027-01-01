@@ -109,7 +109,7 @@ right page
     3{sup}`ten` Sohn
   - ist geboren d.
     11{sup}`ten` Jan. Morgens
-    in Evesen
+    8 Uhr in Evesen
   - u. wurde getauft
     d. 14{sup}`ten.` Jan. in der Kirche
   - Friedrich Wilhelm
@@ -152,8 +152,8 @@ right page
     Weiland
   - the 7{sup}`th` child and
     3{sup}`rd` son
-  - born the morning of
-    11{sup}`th` Jan. in
+  - born on 11{sup}`th` Jan.
+    at 8 in the morning in
     Evesen
   - was baptized
     on 14{sup}`th` Jan. in the church
