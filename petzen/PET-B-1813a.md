@@ -14,7 +14,7 @@
   - Friedrich Wilhelm Weiland, Evesen no. 20
   - Anne Catharine born Drinckuth from Wülpke
   - Evesen, #20
-  - 2 January 1815 
+  - 11 Oct. 1813
 ```
 
 ```{flat-table}
@@ -30,7 +30,8 @@
 
 ## Record
 
-The birth of a stillborn son of Friedrich Wilhelm Weiland is entry 267 on {ref}`image 128, pages 250-251 <PET-B-1813a>`.
+The birth of a stillborn son of Friedrich Wilhelm Weiland is entry 26 on
+{ref}`image 128, pages 250-251 <PET-B-1813a>`.
 
 ```{figure} images/petzen-band2-img128-weiland-left.jpg
 :class: image-override
