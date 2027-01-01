@@ -31,6 +31,9 @@ Prospective family group reconstructed from the Petzen parish records in this fo
   - b. 2 Jan, bap. 6 Jan 1811
   - [PET-B-1811a](../PET-B-1811a.md)
 * - Child
+  - stillborn son (4th child, 1st son)
+  - b. 11 Oct. 1813; buried 13 OCt. 1813
+* - Child
   - stillborn daughter (5th child)
   - b. 2 Jan 1815
   - [PET-B-1815a](../PET-B-1815a.md)
