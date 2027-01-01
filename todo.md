@@ -1,23 +1,69 @@
 # TODO
 
-## Friderich Wilhelm Weiland 
+## Friderich Wilhelm Weiland, Evesne no. 20: Wife is Drinkuth and Hahn
 
-In the familysearch.org tree, Friderich Wilhelm Weiland, born in 1777, married in 1804, has
-three wives in the family search tree, although he was only married once--I believe. 
+### Claude Question:
 
-In the family search tree, two of the wives have practically the same name and probably should
-be merged. The only difference appears to be in form and spelling of  their names. One has
-abbrevuated given names, like "Marg." instead of Margaretha.
+Please look at the sole markdown file in the kleinenbremen folder, KLE-B-1778a,md. This is the
+baptism record of "Catherina Elisebet Drinkuth". Her surname is not given only her given names.
+In the column "Nahme des Eltern" the name of the father is given as Johann Henirch Drinkuth
+Niederhahne. I believe Niederhahne is likely the Hausname. 
 
-I probably should go all through the Petzen in last volume from 1785 to 1724 and double check
-all the baptisms to  Friderich Wilhelm Weiland and hus wife.
+In 1804 this infant daughter born in 1778, Catharine Elisbet Drinkuth, will later marry
+Friderich Wilhelm Weiland, who was born in 1777 at Evesen no. 20. The marriage reocrd is
+petzen/PET-M-1804b.md. They will have seven children, alhouthg two will be stillborn, and the
+first will die very young. They are shown below in a makrdown list-table are their 7 children.
+They are shown along with their FamilySearch tree ids and their moths's name as it appears in
+the baptism record:
 
-Then once I get clear in my mind the exact name of his wife and the children that were born to
-him after his marriage in 1804 up to the close of the last p e t z e n Church register, which
-ends in 1824, then I can alter the familysearch.org tree.
+```{list-table}
+:header-rows: 1
 
-Also use the Immanuel Lutheran bio of Heinrich Wilhelm Weiland, which should list his parents,
-but not his siblings.  Also use Beverly Jenkins family document. 
+* - Child's name
+  - Life span
+  - FamilySearch Id
+  - Markdown file
+  - Mother's Name in Markdwon file
+* - Philippine Caroline Weiland
+  - 1805–1807
+  - GX7T-Z11
+  - petzen/PET-B-1805a.md
+  - Catharine Hahnen, Lutherischer Confession, von Nro. 1 in Wülpe 
+* - Caroline Sophie Weiland
+  - 1808–1879
+  - G8S2-4Y5
+  - petzen/pet-b-1808a.md
+  - Catharine Elisabeth Weilands geb [D]öpking aus n. 1. in Wülpke, Luth. Conf
+* - Louise Dorothee Weiland
+  - 1811–1865
+  - GW9L-KSF
+  - petzen/pet-b-1811a.md
+  - Anne Catherine geb. Drinckuths. Luth. Conf.
+* - Stillborn Male Weiland
+  - 1813–1813
+  - GGSX-MMF
+  - petzen/PET-B-1813a.md
+  - Anne Cathrine geb. Drinckuths aus Wülpke Luth. Conf. 
+* - Stillborn Female Weiland
+  - 1815–1815
+  - GBP2-CD1
+  - TODO
+  -
+* - Heinrich Wilhelm "Henry" Weiland
+  - 1815–1874
+  - GSW7-L4K
+  - TODO
+  -
+* - Carl Friedrich Ernst Weiland
+  - 1819–1849
+  - G1N2-5BL
+  - TODO
+  -
+``` 
+
+We know that there is only one marraige record for Friedrich/Friderich Wilhelm Weiland in the 
+Petzen Kirchenbuch for the years 1785-1827, that of his marraige to 2 December 1804 marraige to 
+Catharine Margarethe Drinkuth of Kleinenbremen, where she lived before her marriage.	
 
 ### Preliminary Findings
 
