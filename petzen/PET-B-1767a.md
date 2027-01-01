@@ -4,7 +4,7 @@
 
 The baptism of Johann Heinrich Wilhelm Kruckeberg occurred on July 5, 1767.
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Role
@@ -18,7 +18,7 @@ The baptism of Johann Heinrich Wilhelm Kruckeberg occurred on July 5, 1767.
   - Berenbusch
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Name
@@ -27,7 +27,7 @@ The baptism of Johann Heinrich Wilhelm Kruckeberg occurred on July 5, 1767.
   - 5 Jul. 1767
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name

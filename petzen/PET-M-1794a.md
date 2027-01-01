@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 1794 Birth
+```{flat-table} 1794 Birth
 :header-rows: 1
 
 * - Daughter
@@ -13,7 +13,7 @@
   - no. 10 in Bärenbusch when she marries in 1812
 ```
 
-```{list-table} Nachträge for Bride Marie Philippine Krückeberg
+```{flat-table} Nachträge for Bride Marie Philippine Krückeberg
 :header-rows: 1
 
 * - Birth
@@ -48,7 +48,7 @@ Page 48 portion
 Page 49 portion
 ```
 
-```{list-table} Marriage entry No. 3.
+```{flat-table} Marriage entry No. 3.
 :header-rows: 1
 
 * - Zahl
@@ -96,7 +96,7 @@ Page 49 portion
 inherited the entire farm. A **Leibzüchter** was a person on a life estate. For more on these
 terms, see {ref}`petzen-hinterlassen-anerbe`.
 
-```{list-table} Marriage entry No. 3.
+```{flat-table} Marriage entry No. 3.
 :header-rows: 1
 
 * - No.

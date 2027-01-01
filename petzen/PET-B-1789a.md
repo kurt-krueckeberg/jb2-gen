@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant
@@ -17,7 +17,7 @@
   - Johann Friederich Alfmeyer, steward on farm no. 2
 ```
 
-```{list-table} Other facts
+```{flat-table} Other facts
 :header-rows: 1
 
 * - Fact

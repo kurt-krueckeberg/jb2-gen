@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Child
@@ -54,7 +54,7 @@ Portion of baptism record on page 159
 
 ## Transliteration
 
-```{list-table} birth of Christine Philippine Krückeberg in 1803
+```{flat-table} birth of Christine Philippine Krückeberg in 1803
 :header-rows: 1
 
 * - No
@@ -83,7 +83,7 @@ Portion of baptism record on page 159
 
 ## Translation
 
-```{list-table} birth of Christine Philippine Krückeberg in 1803
+```{flat-table} birth of Christine Philippine Krückeberg in 1803
 :header-rows: 1
 
 * - No.

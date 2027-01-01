@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
  
-```{list-table} Baptism of Hans Heinrich Weiland on March 23, 1783
+```{flat-table} Baptism of Hans Heinrich Weiland on March 23, 1783
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - Evesen No. 21
 ```
 
-```{list-table} Baptism Sponsor 
+```{flat-table} Baptism Sponsor 
 :header-rows: 1
 
 * - Name

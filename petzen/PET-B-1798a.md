@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Child
@@ -19,7 +19,7 @@
   - 18 Jan. 1798
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
@@ -57,7 +57,7 @@ page 135 entry 12
 **Aldag** is no doubt the same as **Ahldag**, a very common family name in the Petzen parish.
 ```
 
-```{list-table} birth of Anne Christine Eleonore Krückeberg in 1798
+```{flat-table} birth of Anne Christine Eleonore Krückeberg in 1798
 :header-rows: 1
 
 * - Anzahl

@@ -2,7 +2,7 @@
 
 ## Family Information
 
-```{list-table} Confirmand Information
+```{flat-table} Confirmand Information
 :header-rows: 1
 
 * - Name

@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Sophie Marie Krückeberg
+```{flat-table} Sophie Marie Krückeberg
 :header-rows: 1
 
 * - Name
@@ -14,7 +14,7 @@
   - no. 10 Berenbusch
 ```
 
-```{list-table} Decedent Facts
+```{flat-table} Decedent Facts
 :header-rows: 1
 
 * - Fact
@@ -58,7 +58,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
 
 ### Transliteration and Translation
 
-```{list-table} Sophie Marie Krückeberg Death/Burial Record
+```{flat-table} Sophie Marie Krückeberg Death/Burial Record
 :header-rows: 1
 
 * - Anzahl
@@ -85,7 +85,7 @@ Konfirmierten, Getrauten und Gestorbenen 1785-1827".
   - März 19
 ```
 
-```{list-table} Sophie Marie Krückeberg Death/Burial Record
+```{flat-table} Sophie Marie Krückeberg Death/Burial Record
 :header-rows: 1
 
 * - Num.

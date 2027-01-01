@@ -16,7 +16,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ## Transliteration
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Nro.
@@ -41,7 +41,7 @@ der Getauften, Konfirmierten, Getrauten und Gestorbenen 1785-1827*.
 
 ## Translation
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - No.

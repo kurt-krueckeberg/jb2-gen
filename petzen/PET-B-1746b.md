@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Father
@@ -13,7 +13,7 @@
   - Bernbusch
 ```
 
-```{list-table} Godmother
+```{flat-table} Godmother
 :header-rows: 1
 
 * - Name

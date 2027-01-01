@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Decedent Facts
+```{flat-table} Decedent Facts
 :header-rows: 1
 
 * - Fact
@@ -29,7 +29,7 @@ Getrauten und Gestorbenen 1785-1827".
 
 ### Transliteration and Translation
 
-```{list-table} Heinrich Töns Werkmeister Death/Burial Record
+```{flat-table} Heinrich Töns Werkmeister Death/Burial Record
 :header-rows: 1
 
 * - Anzahl
@@ -56,7 +56,7 @@ Getrauten und Gestorbenen 1785-1827".
     9
 ```
 
-```{list-table} Heinrich Töns Werkmeister Death/Burial Record
+```{flat-table} Heinrich Töns Werkmeister Death/Burial Record
 :header-rows: 1
 
 * - Num.

@@ -9,7 +9,7 @@ Johann Heinrich Jäger married Philippine Christine Krückeberg on 15 October 18
 Anerbe, the designated heir of the family property or farmland, which gave him a certain social
 and financial standing in the village.
 
-```{list-table} Married Couple
+```{flat-table} Married Couple
 :header-rows: 1
 
 * - 
@@ -37,7 +37,7 @@ and financial standing in the village.
   - Lutheran
 ```
 
-```{list-table} Johann Heinrich Jäger Facts
+```{flat-table} Johann Heinrich Jäger Facts
 :header-rows: 1
 
 * - Fact
@@ -82,7 +82,7 @@ Transliteration Header for pages 736 and 737
 736            Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)               im Jahr (in the year) 1826                      737
 ```
 
-```{list-table} Marriage entry No. 8.
+```{flat-table} Marriage entry No. 8.
 :header-rows: 1
 
 * - Zahl
@@ -103,7 +103,7 @@ Transliteration Header for pages 736 and 737
   - [empty]
 ```
 
-```{list-table} Marriage entry No. 8.
+```{flat-table} Marriage entry No. 8.
 :header-rows: 1
 
 * - No.

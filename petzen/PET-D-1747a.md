@@ -5,7 +5,7 @@ On 11 February 1739 Johann Wilhelm Kruckeberg was [baptized](PET-B-1739a.md). Th
 
 ## Family Group and Other Facts
 
-```{list-table} Family Relationship Information
+```{flat-table} Family Relationship Information
 :header-rows: 1
 
 * - 

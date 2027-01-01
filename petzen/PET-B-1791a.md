@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship of Infant Friderich Wilhelm Krückeberg
+```{flat-table} Family Relationship of Infant Friderich Wilhelm Krückeberg
 :header-rows: 1
 
 * - Name
@@ -17,7 +17,7 @@
   - Evesen
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name

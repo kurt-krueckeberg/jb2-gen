@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table} May 11, 1684, baptism of Johan Tönnis Weiland of Petzen
+```{flat-table} May 11, 1684, baptism of Johan Tönnis Weiland of Petzen
 :header-rows: 1
 
 * - Infant

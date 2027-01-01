@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Johann Heinrich Krückeberg Confirmation Facts
+```{flat-table} Johann Heinrich Krückeberg Confirmation Facts
 
 * - Confirmant
   - Date of Quasimodogeniti Sunday

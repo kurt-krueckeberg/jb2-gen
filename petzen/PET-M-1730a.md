@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Marriage Date
@@ -17,7 +17,7 @@
   - Evesen
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Fact

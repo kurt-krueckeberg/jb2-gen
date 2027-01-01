@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} 14 Feb. 1751 Baptism of Anna Sophia Maria Weiland
+```{flat-table} 14 Feb. 1751 Baptism of Anna Sophia Maria Weiland
 :header-rows: 1
 
 * - Infant

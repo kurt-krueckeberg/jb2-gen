@@ -2,7 +2,7 @@
 
 ## Family Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Marriage Date
@@ -17,7 +17,7 @@
   - Pezen 
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Name

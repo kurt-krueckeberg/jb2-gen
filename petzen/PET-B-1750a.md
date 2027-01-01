@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Family Information
+```{flat-table} Family Information
 :header-rows: 1
 
 * - Child Baptized
@@ -15,7 +15,7 @@
   - linen weaver
 ```
 
-```{list-table} Godfather
+```{flat-table} Godfather
 :header-rows: 1
 
 * - Name

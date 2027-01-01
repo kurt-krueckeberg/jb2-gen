@@ -4,7 +4,7 @@ On 12 May 1822 Philippine Louise Eleonore Krückeberg, daughter of Johann Heinri
 
 ## Family Relationship and Other Facts
 
-```{list-table} 12 May 1822 Marriage
+```{flat-table} 12 May 1822 Marriage
 :header-rows: 1
 
 * - 
@@ -39,7 +39,7 @@ The bride's house number is given with her father's name, although she may still
 lived at that house herself. For how church records of this time identified people, see
 {ref}`petzen-house-numbers`.
 
-```{list-table} Bride Philippine Louise Eleonore Krückeberg’s Father Facts
+```{flat-table} Bride Philippine Louise Eleonore Krückeberg’s Father Facts
 :header-rows: 1
 
 * - Name
@@ -52,7 +52,7 @@ lived at that house herself. For how church records of this time identified peop
   - Lutheran
 ```
 
-```{list-table} Groom Friedrich Wilhelm Drifftmeier Facts
+```{flat-table} Groom Friedrich Wilhelm Drifftmeier Facts
 :header-rows: 1
 
 * - Person
@@ -92,7 +92,7 @@ Pages 722 and 723 header
 722                Copulierte im Kirchspiel Petzen (Marriages in the Parish Petzen)             im Jahr (in the year) 1822                      723
 ```
 
-```{list-table} Marriage entry No. 6.
+```{flat-table} Marriage entry No. 6.
 :header-rows: 1
 
 * - Zahl
@@ -126,7 +126,7 @@ people and too little land to go around.
 
 :::
 
-```{list-table} Marriage entry No. 6.
+```{flat-table} Marriage entry No. 6.
 :header-rows: 1
 
 * - No.

@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} December 16, 1770, baptism of Christina Margaretha Weiland
+```{flat-table} December 16, 1770, baptism of Christina Margaretha Weiland
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - Christina née Steding
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Sponsors

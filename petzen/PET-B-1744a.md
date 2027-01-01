@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Johann Henrich Baptism
+```{flat-table} Johann Henrich Baptism
 :header-rows: 1
 
 * - Name
@@ -11,7 +11,7 @@
   - 19 Jan. 1744
 ```
 
-```{list-table} Godfathers
+```{flat-table} Godfathers
 :header-rows: 1
 
 * - Name

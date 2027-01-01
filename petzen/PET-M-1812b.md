@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 23 February 1812 Marriage
+```{flat-table} 23 February 1812 Marriage
 :header-rows: 1
 
 * - 
@@ -32,14 +32,14 @@
   - 
 ```
 
-```{list-table} Nachträge for Groom Friedrich Wilhelm Watermann
+```{flat-table} Nachträge for Groom Friedrich Wilhelm Watermann
 :header-rows: 1
 
 * - Birth
 * - 29 Feb. 1792
 ```
 
-```{list-table} Nachträge for Bride Philippine Caroline Krückeberg
+```{flat-table} Nachträge for Bride Philippine Caroline Krückeberg
 :header-rows: 1
 
 * - Birth
@@ -50,7 +50,7 @@
   - 26 Oct. 1870
 ```
 
-```{list-table} Bride Philippine Caroline Krückeberg’s Father Facts
+```{flat-table} Bride Philippine Caroline Krückeberg’s Father Facts
 :header-rows: 1
 
 * - Name
@@ -89,7 +89,7 @@ Transliteration of page header
 48                Copulierte im Kirchspiel Petzen                     im Jahr 1812                      49
 ```
 
-```{list-table} Marriage entry No. 1.
+```{flat-table} Marriage entry No. 1.
 :header-rows: 1
 
 * - Zahl
@@ -114,7 +114,7 @@ Transliteration of page header
   - [empty]
 ```
 
-```{list-table} Marriage entry No. 1.
+```{flat-table} Marriage entry No. 1.
 :header-rows: 1
 
 * - No.

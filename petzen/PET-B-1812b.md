@@ -2,7 +2,7 @@
 
 ## Family and Other Information
 
-```{list-table} Birth Information
+```{flat-table} Birth Information
 :header-rows: 1
 
 * - Birthdate
@@ -16,7 +16,7 @@
     3{sup}`rd` son 
 ```
 
-```{list-table} Parentage
+```{flat-table} Parentage
 :header-rows: 1
 
 * - Father
@@ -30,7 +30,7 @@
     from Röcke
 ```
 
-```{list-table} Baptism sponsors
+```{flat-table} Baptism sponsors
 :header-rows: 1
 
 * - Name

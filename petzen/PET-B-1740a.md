@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table} Sophie Elisabeth Weiland Baptism
+```{flat-table} Sophie Elisabeth Weiland Baptism
 :header-rows: 1
 
 * - Baptism Date

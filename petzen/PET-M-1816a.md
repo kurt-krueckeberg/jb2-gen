@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} December 1, 1816, Marriage of Christine Louise Krückeberg
+```{flat-table} December 1, 1816, Marriage of Christine Louise Krückeberg
 :header-rows: 1
 
 * - 
@@ -45,7 +45,7 @@
   - 
 ```
 
-```{list-table} Nachträge for Groom Johann Heinrich Klöpper
+```{flat-table} Nachträge for Groom Johann Heinrich Klöpper
 :header-rows: 1
 
 * - Event
@@ -56,7 +56,7 @@
   - 25 Dec. 1853
 ```
 
-```{list-table} Nachträge for Bride Christine Louise Krückeberg
+```{flat-table} Nachträge for Bride Christine Louise Krückeberg
 :header-rows: 1
 
 * - Event
@@ -67,7 +67,7 @@
   - 11 Sept. 1878
 ```
 
-```{list-table} Facts for Groom’s Father
+```{flat-table} Facts for Groom’s Father
 :header-rows: 1
 
 * - Name
@@ -76,7 +76,7 @@
   - no. 22 in Röcke
 ```
 
-```{list-table} Facts for Bride’s Late Father
+```{flat-table} Facts for Bride’s Late Father
 :header-rows: 1
 
 * - Name
@@ -124,7 +124,7 @@ The address of the bride is not actually given, only the address of her late fat
 Maiden Christine Louise Krückebergs, the surviving daughter of the late Johann Heinrich Krückeberg n. 19 in Evesen
 ```
 
-```{list-table} Marriage entry No. 8.
+```{flat-table} Marriage entry No. 8.
 :header-rows: 1
 
 * - Zahl
@@ -152,7 +152,7 @@ Maiden Christine Louise Krückebergs, the surviving daughter of the late Johann 
   - [empty]
 ```
 
-```{list-table} Marriage entry No. 1.
+```{flat-table} Marriage entry No. 1.
 :header-rows: 1
 
 * - No.

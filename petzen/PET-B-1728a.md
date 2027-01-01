@@ -4,7 +4,7 @@
 
 The baptism of a Johann Friedrich Krückeberg, born in Berenbusch, occurred 7 July 1728.
 
-```{list-table} July 7, 1728 Baptism of Johann Friedrich Krückeberg
+```{flat-table} July 7, 1728 Baptism of Johann Friedrich Krückeberg
 :header-rows: 1
 
 * - Relationship/
@@ -18,7 +18,7 @@ The baptism of a Johann Friedrich Krückeberg, born in Berenbusch, occurred 7 Ju
   - Berenbusch
 ```
 
-```{list-table} Godfathers
+```{flat-table} Godfathers
 :header-rows: 1
 
 * - Name

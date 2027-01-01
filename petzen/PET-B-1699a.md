@@ -2,7 +2,7 @@
 
 ## Family and Other Facts
 
-```{list-table} 9 May 1699 Baptism of Anna Elisabeth Weilandt
+```{flat-table} 9 May 1699 Baptism of Anna Elisabeth Weilandt
 :header-rows: 1
 
 * - Infant

@@ -1,6 +1,6 @@
 # 1749 Johann Henrich Weiland of Nammen Baptism
 
-```{list-table} 29 September 1749 Baptism of Johann Henrich Weiland
+```{flat-table} 29 September 1749 Baptism of Johann Henrich Weiland
 :header-rows: 1
 
 * - Infant

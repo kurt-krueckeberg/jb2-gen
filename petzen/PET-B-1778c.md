@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Details of 4 Oct. 1778 baptism 
+```{flat-table} Details of 4 Oct. 1778 baptism 
 :header-rows: 1
 
 * - Infant

@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} May 10, 1812 Marriage
+```{flat-table} May 10, 1812 Marriage
 :header-rows: 1
 
 * - 
@@ -38,7 +38,7 @@ The house numbers are given with the fathers' names, although the bride and groo
 lived at those houses themselves. For how church records of this time identified people, see
 {ref}`petzen-house-numbers`.
 
-```{list-table} Nachträge for Groom Friedrich Wilhelm Raulfing
+```{flat-table} Nachträge for Groom Friedrich Wilhelm Raulfing
 :header-rows: 1
 
 * - Birth
@@ -47,7 +47,7 @@ lived at those houses themselves. For how church records of this time identified
   - 5 Dec. 1859
 ```
 
-```{list-table} Nachträge for Bride Marie Philippine Krückeberg
+```{flat-table} Nachträge for Bride Marie Philippine Krückeberg
 :header-rows: 1
 
 * - Birth
@@ -56,7 +56,7 @@ lived at those houses themselves. For how church records of this time identified
   - 14 Feb. 1866
 ```
 
-```{list-table} Facts for Groom Friedrich Wilhelm Raulfing’s Father
+```{flat-table} Facts for Groom Friedrich Wilhelm Raulfing’s Father
 :header-rows: 1
 
 * - Name
@@ -67,7 +67,7 @@ lived at those houses themselves. For how church records of this time identified
   - no. 13 Bärenbusch
 ```
 
-```{list-table} Facts for Bride Marie Philippine Krückeberg’s Father
+```{flat-table} Facts for Bride Marie Philippine Krückeberg’s Father
 :header-rows: 1
 
 * - Name

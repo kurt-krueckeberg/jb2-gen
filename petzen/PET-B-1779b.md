@@ -4,7 +4,7 @@
 
 Carl Friedrich Gottlieb Kruckeberg was baptized on April 18, 1779, in Petzen.
 
-```{list-table} Carl Friderich Gottlieb Kruckeberg
+```{flat-table} Carl Friderich Gottlieb Kruckeberg
 :header-rows: 1
 
 * - Infant
@@ -17,14 +17,14 @@ Carl Friedrich Gottlieb Kruckeberg was baptized on April 18, 1779, in Petzen.
   - Berenbusch
 ```
 
-```{list-table} Nachtrag for Carl Friedrich Gottlieb Kruckeberg
+```{flat-table} Nachtrag for Carl Friedrich Gottlieb Kruckeberg
 :header-rows: 1
 
 * - Death Date
 * - 13 May 1838
 ```
 
-```{list-table} Godfather
+```{flat-table} Godfather
 :header-rows: 1
 
 * - Name

@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 1794 Friderich Wilhelm Krückeberg Burial
+```{flat-table} 1794 Friderich Wilhelm Krückeberg Burial
 :header-rows: 1
 
 * - Child

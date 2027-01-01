@@ -2,7 +2,7 @@
 
 ## Family Information
 
-```{list-table} Family Relationship Information
+```{flat-table} Family Relationship Information
 :header-rows: 1
 
 * - 
@@ -19,7 +19,7 @@
   - 
 ```
 
-```{list-table} Godmothers
+```{flat-table} Godmothers
 :header-rows: 1
 
 * - Name

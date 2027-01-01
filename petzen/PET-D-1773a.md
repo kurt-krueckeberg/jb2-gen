@@ -2,7 +2,7 @@
 
 ## Family Group and Other Facts
 
-```{list-table} Family Relationship Information
+```{flat-table} Family Relationship Information
 :header-rows: 1
 
 * - 

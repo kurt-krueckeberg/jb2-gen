@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Confirmand’s Family Relationships
+```{flat-table} Confirmand’s Family Relationships
 :header-rows: 1
 
 * - Role
@@ -16,7 +16,7 @@
   - No. 19 Evesen
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Name
@@ -61,7 +61,7 @@ images.
 
 ## Transliteration and Translation of Entry 12
 
-```{list-table} Column Heading and Entry 12
+```{flat-table} Column Heading and Entry 12
 :header-rows: 1
 
 * - Zahl
@@ -80,7 +80,7 @@ images.
   - 
 ```
 
-```{list-table} Column Heading and Entry 12
+```{flat-table} Column Heading and Entry 12
 :header-rows: 1
 
 * - No.

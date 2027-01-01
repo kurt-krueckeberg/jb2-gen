@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Child
@@ -15,7 +15,7 @@
   - March 24, 1765
 ```
 
-```{list-table} Godfather
+```{flat-table} Godfather
 :header-rows: 1
 
 * - Name

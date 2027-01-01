@@ -16,7 +16,7 @@
   - lodge in Peezen
 ```
 
-```{list-table} Facts
+```{flat-table} Facts
 :header-rows: 1
 
 * - Fact

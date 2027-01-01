@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} 21 April 1811 Confirmant’s Family Group
+```{flat-table} 21 April 1811 Confirmant’s Family Group
 :header-rows: 1
 
 * - Role
@@ -19,7 +19,7 @@
   - no. 10 Berenbusch
 ```
 
-```{list-table} Child’s Birth and Confirmation Dates
+```{flat-table} Child’s Birth and Confirmation Dates
 :header-rows: 1
 
 * - Name
@@ -66,7 +66,7 @@ Translation of page header
 438   List of the children confirmed on Sunday Quasimodogeniti 1811 in the        Church at Petzen from Princely Schaumburg Lippe   439
 ```
 
-```{list-table} page 438 entries 19 and 20
+```{flat-table} page 438 entries 19 and 20
 :header-rows: 1
 
 * - Zahl
@@ -92,7 +92,7 @@ Translation of page header
   - 
 ```
 
-```{list-table} page 438 entries 19 and 20
+```{flat-table} page 438 entries 19 and 20
 :header-rows: 1
 
 * - No.

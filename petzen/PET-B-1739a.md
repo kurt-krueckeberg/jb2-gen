@@ -5,7 +5,7 @@ On 11 February 1739 Johann Wilhelm Krückeberg of Berenbusch was [buried](PET-D-
 
 ## Family Relationship and Other Facts
 
-```{list-table} Johann Wilhelm Kruckeberg
+```{flat-table} Johann Wilhelm Kruckeberg
 :header-rows: 1
 
 * - Baptism Date

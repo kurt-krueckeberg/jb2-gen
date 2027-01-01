@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Burial of Weiland daughter, age 6 weeks
+```{flat-table} Burial of Weiland daughter, age 6 weeks
 :header-rows: 1
 
 * - Father

@@ -16,7 +16,7 @@
   - Evesen No. 20
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

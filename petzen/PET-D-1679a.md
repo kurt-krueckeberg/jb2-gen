@@ -2,7 +2,7 @@
 
 ## Family Relationships
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Father

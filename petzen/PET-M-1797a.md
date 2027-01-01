@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Groom
@@ -17,7 +17,7 @@
   - 27 Aug. 1797
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Name
@@ -55,7 +55,7 @@ is found on {ref}`image 10 <PET-M-1797a>` of the
 
 ## Transliteration and Translation
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Anzahl
@@ -76,7 +76,7 @@ is found on {ref}`image 10 <PET-M-1797a>` of the
   - 11
 ```
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - Num.

@@ -2,7 +2,7 @@
 
 ## Family Relationship Facts
 
-```{list-table} Family Relationship Facts for August 8, 1790 Marriage
+```{flat-table} Family Relationship Facts for August 8, 1790 Marriage
 :header-rows: 1
 
 * - 

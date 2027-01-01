@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} Family Relationship
+```{flat-table} Family Relationship
 :header-rows: 1
 
 * - Child
@@ -22,7 +22,7 @@
   - 30 Jan 1803
 ```
 
-```{list-table} Baptism Sponsors
+```{flat-table} Baptism Sponsors
 :header-rows: 1
 
 * - Name
@@ -56,7 +56,7 @@ applies to her or the person in the entry following.
 
 ## Transliteration and Translation of Birth Entry 4
 
-```{list-table} birth of Sophie Wilhelmine in 1803
+```{flat-table} birth of Sophie Wilhelmine in 1803
 :header-rows: 1
 
 * - No
@@ -82,7 +82,7 @@ applies to her or the person in the entry following.
   - Fr Carol[ine] Aldag n. 4 Evesen
 ```
 
-```{list-table} birth of Sophie Wilhelmine in 1803
+```{flat-table} birth of Sophie Wilhelmine in 1803
 :header-rows: 1
 
 * - No.

@@ -18,7 +18,7 @@
   - November 10, 1776
 ```
 
-```{list-table} Sponsor
+```{flat-table} Sponsor
 :header-rows: 1
 
 * - Sponsors
@@ -27,7 +27,7 @@
 * - district officer Heisterberg of Röcke
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Fact

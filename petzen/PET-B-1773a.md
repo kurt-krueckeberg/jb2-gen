@@ -2,7 +2,7 @@
 
 ## Family Relationships
 
-```{list-table} Child of Johann Heinrich Bleke and Anna Maria Elisabeth Möller
+```{flat-table} Child of Johann Heinrich Bleke and Anna Maria Elisabeth Möller
 :header-rows: 1
 
 * - Child
@@ -17,7 +17,7 @@
   - Anna Maria Elisabeth Möller
 ```
 
-```{list-table} Sponsors
+```{flat-table} Sponsors
 :header-rows: 1
 
 * - Name

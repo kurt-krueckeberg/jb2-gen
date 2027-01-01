@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Marriage Information
+```{flat-table} Marriage Information
 :header-rows: 1
 
 * - 
@@ -21,7 +21,7 @@
   - Evesen
 ```
 
-```{list-table} Facts
+```{flat-table} Facts
 :header-rows: 1
 
 * - Name

@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} Marriage Information
+```{flat-table} Marriage Information
 :header-rows: 1
 
 * - 
@@ -21,7 +21,7 @@
   - Päpinghausen
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Person

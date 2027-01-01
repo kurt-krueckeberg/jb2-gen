@@ -2,7 +2,7 @@
 
 ## Family Relationship
 
-```{list-table} June 14, 1761, Marriage Information
+```{flat-table} June 14, 1761, Marriage Information
 :header-rows: 1
 
 * - 

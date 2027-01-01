@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
  
-```{list-table} Baptism of Sophia Christina Weiland on March 2, 1783
+```{flat-table} Baptism of Sophia Christina Weiland on March 2, 1783
 :header-rows: 1
 
 * - Infant
@@ -15,7 +15,7 @@
   - lodge/rent in Peezen
 ```
 
-```{list-table} Baptism Sponsor 
+```{flat-table} Baptism Sponsor 
 :header-rows: 1
 
 * - Name

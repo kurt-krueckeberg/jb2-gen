@@ -19,7 +19,7 @@ Thode’s define Hausfrau as:
   "wife; (modern) housewife; landlady"
 ```
 
-```{list-table} Birth and Baptism of Caroline Sophie Weiland, pages 192-193
+```{flat-table} Birth and Baptism of Caroline Sophie Weiland, pages 192-193
 :header-rows: 1
 
 * - Zahl
@@ -67,7 +67,7 @@ Thode’s define Hausfrau as:
 
 ## Translation
 
-```{list-table} Birth and Baptism of Caroline Sophie Weiland, pages 192-193
+```{flat-table} Birth and Baptism of Caroline Sophie Weiland, pages 192-193
 :header-rows: 1
 
 * - Number

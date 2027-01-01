@@ -2,7 +2,7 @@
 
 ## Family and Other Relationship Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Child
@@ -15,7 +15,7 @@
   - 
 ```
 
-```{list-table} Sponsor
+```{flat-table} Sponsor
 :header-rows: 1
 
 * - Name

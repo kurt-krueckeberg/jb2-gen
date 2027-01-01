@@ -2,7 +2,7 @@
 
 ## Family Relationship and Other Facts
 
-```{list-table} May 10, 1812 Marriage
+```{flat-table} May 10, 1812 Marriage
 :header-rows: 1
 
 * - 
@@ -32,7 +32,7 @@
   - 
 ```
 
-```{list-table} Other Facts
+```{flat-table} Other Facts
 :header-rows: 1
 
 * - Person
@@ -41,7 +41,7 @@
   - the bride already had a grown, illegitimate daughter
 ```
 
-```{list-table} Nachtrag
+```{flat-table} Nachtrag
 :header-rows: 1
 
 * - Name
@@ -63,7 +63,7 @@ Gestorbenen 1785-1827".
 
 ## Transliteration and Translation
 
-```{list-table} Marriage entry No. 3.
+```{flat-table} Marriage entry No. 3.
 :header-rows: 1
 
 * - Zahl
@@ -87,7 +87,7 @@ Gestorbenen 1785-1827".
   - die Braut hatte schon eine erwachsene uneheliche Tochter
 ```
 
-```{list-table} Marriage entry No. 3.
+```{flat-table} Marriage entry No. 3.
 :header-rows: 1
 
 * - No.

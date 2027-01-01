@@ -19,7 +19,7 @@ Furthermore, the given name Philippine is shared in common.
 
 ## Transliteration
 
-```{list-table} Transliteration
+```{flat-table} Transliteration
 :header-rows: 1
 
 * - Nro.
@@ -42,7 +42,7 @@ Furthermore, the given name Philippine is shared in common.
 
 ## Translation
 
-```{list-table} Translation
+```{flat-table} Translation
 :header-rows: 1
 
 * - No.

@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Burial of Unnamed Daughter of Krückeberg
+```{flat-table} Burial of Unnamed Daughter of Krückeberg
 :header-rows: 1
 
 * - Burial Date

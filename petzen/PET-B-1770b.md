@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Infant
@@ -19,7 +19,7 @@
   - No. 1 Berenbusch
 ```
 
-```{list-table}
+```{flat-table}
 :header-rows: 1
 
 * - Sponsor

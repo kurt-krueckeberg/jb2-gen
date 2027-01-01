@@ -2,7 +2,7 @@
 
 ## Family Relationships and Other Facts
 
-```{list-table} Burial of 
+```{flat-table} Burial of 
 :header-rows: 1
 
 * - Name 

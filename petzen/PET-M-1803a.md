@@ -4,7 +4,7 @@
 
 On March 13, 1803 Carl Friedrich Gottlieb Krückeberg married Philippine Eleonore Werkmeister in Petzen.
 
-```{list-table} Facts for March 13, 1803 Marriage
+```{flat-table} Facts for March 13, 1803 Marriage
 :header-rows: 1
 
 * - 
@@ -22,7 +22,7 @@ On March 13, 1803 Carl Friedrich Gottlieb Krückeberg married Philippine Eleonor
   - no. 11 Evesen
 ```
 
-```{list-table} Nachträge for Bride and Groom: Carl Friedrich Gottlieb Krückeberg
+```{flat-table} Nachträge for Bride and Groom: Carl Friedrich Gottlieb Krückeberg
 :header-rows: 1
 
 * - 
@@ -50,7 +50,7 @@ This marriage occurred on March 13, 1803. It is on {ref}`image 12, page 19, entr
 
 ## Transliteration of Page 19, Entry 4
 
-```{list-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
+```{flat-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
 :header-rows: 1
 
 * - Zahl
@@ -76,7 +76,7 @@ This marriage occurred on March 13, 1803. It is on {ref}`image 12, page 19, entr
 
 ## Translation of Page 19, Entry 4
 
-```{list-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
+```{flat-table} Carl Friedrich Gottlieb Krückeberg Marriage in 1803, image 12, page 19, entry 4
 :header-rows: 1
 
 * - Number
