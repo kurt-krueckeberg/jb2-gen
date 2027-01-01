@@ -1,5 +1,64 @@
 # 1819 Carl Friedrich Ernst Weiland of No. 20 Evesen Baptism
 
+## Family Relationships and Other Facts
+
+```{list-table} January 11, 1819 Birth
+:header-rows: 1
+
+* - Name
+  - Birth Date
+  - Birth Time
+  - Birth Place
+  - Baptism Date
+  - Baptism Place
+  - Birth Order
+  - Sex Birth Order
+* - Carl Friedrich Ernst Weiland
+  - 11 Jan. 1819
+  - 8 a.m.
+  - Evesen
+  - 14 Jan. 1819
+  - in the church
+  - 7th child
+  - 3rd son
+```
+
+```{list-table} Family Facts
+:header-rows: 1
+
+* -
+  - Name
+  - Residence
+  - Birth Origin
+  - Religion
+* - **Father**
+  - Friedrich Wilhelm Weiland
+  - no. 20 Evesen
+  - no. 20 Evesen
+  - Lutheran
+* - **Mother**
+  - Catharine Marie née Drinckuths
+  - no. 20 Evesen
+  - no. 1 Wülpke
+  - Lutheran
+```
+
+```{list-table} Nachtrag for Carl Friedrich Ernst Weiland
+:header-rows: 1
+
+* - Death
+* - 8 Mar. 1849 in Petershagen
+```
+
+```{list-table} Baptismal Sponsor
+:header-rows: 1
+
+* - Name
+  - Residence
+* - Heinrich Rösener
+  - no. 18 Evesen
+```
+
 ## Record
 
 The birth and baptism of Carl Friedrich Ernst Weiland is entry 2 on
@@ -50,13 +109,13 @@ right page
     3{sup}`ten` Sohn
   - ist geboren d.
     11{sup}`ten` Jan. Morgens
-    in Evesen
+    8 Uhr in Evesen
   - u. wurde getauft
     d. 14{sup}`ten.` Jan. in der Kirche
   - Friedrich Wilhelm
     Weiland n. 20 in Evesen
     Luth. Conf.
-  - Anne Catharine geb.
+  - Catharine Marie geb.
     Drinckuths aus n. 1 in
     Wülpke. Luth. Conf.
   - wohnen
@@ -93,15 +152,15 @@ right page
     Weiland
   - the 7{sup}`th` child and
     3{sup}`rd` son
-  - born the morning of
-    11{sup}`th` Jan. in
+  - born on 11{sup}`th` Jan.
+    at 8 in the morning in
     Evesen
   - was baptized
     on 14{sup}`th` Jan. in the church
   - Friedrich Wilhelm
     Weiland n. 20 in Evesen
     Luth. Conf.
-  - Anne Catharine born
+  - Catharine Marie born
     Drinckuths from n. 1 in
     Wülpke, Luth. Conf.
   - live at
