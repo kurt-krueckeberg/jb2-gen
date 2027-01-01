@@ -35,11 +35,11 @@
 
 The burial of stillborn son of Friedrich Wilhelm Weiland and Anna Cathrine
 nee Drinckuth was on 13 October 1813 and is found on
-{ref}`image 285 <PET-D-1813a>` of the [Archion](https://archion.de)
+{ref}`image 283 <PET-D-1813a>` of the [Archion](https://archion.de)
 images of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827".
 
-```{figure} images/petzen-band2-img285.jpg
+```{figure} images/petzen-band2-img283.jpg
 :class: image-override
 ```
 
