@@ -39,7 +39,7 @@ nee Drinckuth was on 13 October 1813 and is found on
 images of the Petzen Kirchenbuch "Verzeichnis der Getauften, Konfirmierten, Getrauten und
 Gestorbenen 1785-1827".
 
-```{figure} images/petzen-band2-img283.jpg
+```{figure} images/petzen-band2-img283-weiland.jpg
 :class: image-override
 ```
 
