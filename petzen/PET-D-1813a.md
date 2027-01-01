@@ -100,5 +100,5 @@ with images, *Archion* (<https://www.archion.de/p/33c6ce9644/> : 1 Jan. 2026),
 path: Niedersachsen > Niedersächsisches Landesarchiv > Kirchenbücher
 der Evangelisch-Lutherischen Landeskirche Schaumburg-Lippe > Petzen >
 Verzeichnis der Getauften, Konfirmierten, Getrauten und Gestorbenen
-1785-1827 > Image 285 of 357
+1785-1827 > Image 283 of 357
 
