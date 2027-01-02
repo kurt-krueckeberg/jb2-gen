@@ -17,7 +17,7 @@ mother was the only marriage listed for eithe of them between their marriage in 
 This reflects what the Iammanuel bio states Friedrich Wilhlem Weiland had only one wife who was
 the mother of all their children.
 
-However, the mother had two surnames.
+However, the mother is describe by two different maiden surnames.
 
 
 Please look at the sole markdown file in the kleinenbremen folder, KLE-B-1778a,md. This is the
