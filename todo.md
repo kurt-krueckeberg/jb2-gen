@@ -4,6 +4,22 @@
 
 ### Claude Question:
 
+The biography of Heinrich Wilhelm Weiland found in the 1850-1905 cchurch register of Immanuel
+Luterhan church, Decatur, Indiana, gives his parentage and details his baptism and
+confirmation:
+
+TODO: add it here
+
+We also have the marriage record of his parents and the birth and baptism records of his
+siblings. Thiis are in the Petzen.... We know that both his parent were alive at the end of
+1827 because there is no death or burial record for them. We know his father's marriage to his
+mother was the only marriage listed for eithe of them between their marriage in 1804 and 1827.
+This reflects what the Iammanuel bio states Friedrich Wilhlem Weiland had only one wife who was
+the mother of all their children.
+
+However, the mother had two surnames.
+
+
 Please look at the sole markdown file in the kleinenbremen folder, KLE-B-1778a,md. This is the
 baptism record of "Catherina Elisebet Drinkuth". Her surname is not given only her given names.
 In the column "Nahme des Eltern" the name of the father is given as Johann Henirch Drinkuth
